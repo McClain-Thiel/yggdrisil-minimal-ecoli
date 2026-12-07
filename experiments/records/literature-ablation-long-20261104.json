@@ -18,6 +18,17 @@
   },
   "literature_health_check": "runs/literature-ablation-long-preparation-20261104/literature-health-check.json",
   "max_genes_per_action": 100,
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 589,
+      "sha256": "6a8c5fecf640cb57bde4225872987a81893af59a48e4c45560f33f571c52389b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-long-20261104/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "preparation": "runs/literature-ablation-long-preparation-20261104/preparation.json",
   "preservation": "W&B data artifacts plus verified off-instance SQLite backups during execution; freeze all starting inputs and preserve every attempt.",
   "protocol": "benchmarks/literature_continuation.json",

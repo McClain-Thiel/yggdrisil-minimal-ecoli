@@ -27,6 +27,17 @@
   "id": "audit-smoke-20261026-151031",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/audit-smoke-20261026-151031",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 578,
+      "sha256": "bb42aef51c36348cec966758e4f4af0972dd79e2171cc1e9e342d5fcfcc65bef",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/audit-smoke-20261026-151031/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/audit-smoke-20261026-151031/results.json"
   ],

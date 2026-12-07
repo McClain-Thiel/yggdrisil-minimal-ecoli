@@ -37,6 +37,17 @@
   "id": "adk-migration-validation-20261026-233050",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/adk-migration-validation-20261026-233050",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 591,
+      "sha256": "f30dce4a704fea5e361594ae95c09829bc24f3a69cdd32b65b96b8977f0095db",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/adk-migration-validation-20261026-233050/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/adk-migration-validation-20261026-233050/summary.json"
   ],

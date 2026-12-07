@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-MAX_RECORD_BYTES = 200_000
+MAX_RECORD_BYTES = 1_000_000
 
 
 def encoded(value: Any) -> bytes:

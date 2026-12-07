@@ -124,6 +124,17 @@
   "model": "moonshotai/kimi-k3.1-pro",
   "monitor_automation_id": "monitor-kimi-genome-continuation",
   "monitor_status": "PAUSED",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 582,
+      "sha256": "c1db0ef327d8495a7066df00a9c560a4399b16d0f0b801e62c84c1a03192f589",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-kimi-long-20261104/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "prior_attempt": "runs/literature-ablation-kimi-deployment-20261104/process-failed-preflight.json",
   "process": "runs/literature-ablation-kimi-deployment-20261104/process.json",
   "provider_accounting": "runs/literature-ablation-kimi-deployment-20261104/provider-accounting.json",

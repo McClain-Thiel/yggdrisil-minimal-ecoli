@@ -28,6 +28,17 @@
   "id": "long-genomic-search-20261027-073319",
   "kind": "genomic_search",
   "local_root": "runs/long-genomic-search-20261027-073319",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 586,
+      "sha256": "48d60575c596547ee5f245e5e6bcf7e95653af738cc4175c788e926dcc0c8bdd",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/long-genomic-search-20261027-073319/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/long-genomic-search-20261027-073319/plan.json",
     "runs/long-genomic-search-20261027-073319/summary.json"

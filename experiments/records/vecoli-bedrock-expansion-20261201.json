@@ -1,0 +1,106 @@
+{
+  "by_method": {
+    "adaptive_literature": {
+      "n_runs": 5,
+      "pass_rate": 0.6,
+      "passed_all_3_seeds": 3,
+      "search_max_additional_deletions": 641,
+      "search_mean_additional_deletions": 550.6,
+      "total_bedrock_spend_usd": 140.77,
+      "validated_only_max_additional_deletions": 641,
+      "validated_only_mean_additional_deletions": 586.7,
+      "zero_imputed_mean_validated_deletions": 352
+    },
+    "frozen_dossier": {
+      "n_runs": 5,
+      "pass_rate": 0.4,
+      "passed_all_3_seeds": 2,
+      "search_max_additional_deletions": 1110,
+      "search_mean_additional_deletions": 754.8,
+      "total_bedrock_spend_usd": 115.97,
+      "validated_only_max_additional_deletions": 765,
+      "validated_only_mean_additional_deletions": 503.5,
+      "zero_imputed_mean_validated_deletions": 201.4
+    },
+    "no_retrieval": {
+      "n_runs": 5,
+      "pass_rate": 0.8,
+      "passed_all_3_seeds": 4,
+      "search_max_additional_deletions": 1114,
+      "search_mean_additional_deletions": 693.4,
+      "total_bedrock_spend_usd": 104.58,
+      "validated_only_max_additional_deletions": 1114,
+      "validated_only_mean_additional_deletions": 630.8,
+      "zero_imputed_mean_validated_deletions": 504.6
+    }
+  },
+  "cleanup": {
+    "deleted_volumes": [
+      "vol-00e36965d6e4db0a2",
+      "vol-07ca7d21bca0a11f2",
+      "vol-05f8ed9aa7a83553f"
+    ],
+    "shared_hosts_retained": [
+      "i-0cda00ffb3cacfc12"
+    ],
+    "status": "dedicated_workers_terminated",
+    "terminated_instances": [
+      "i-098625b8249bee660",
+      "i-0bc6c29b64a340a39",
+      "i-023295b452be7d366"
+    ]
+  },
+  "completed_at": "2026-12-01T23:31:16.758305+00:00",
+  "controls_verified": {
+    "calibrations_2gen": {
+      "101": 2,
+      "211": 2,
+      "307": 2
+    },
+    "mg1655_wave1": {
+      "101": 20,
+      "211": 20,
+      "307": 20
+    },
+    "mg1655_wave2": {
+      "101": 20,
+      "211": 20,
+      "307": 20
+    },
+    "starting_genome_root_wave1": {
+      "101": 20,
+      "211": 20,
+      "307": 20
+    }
+  },
+  "created_at": "2026-12-01T17:15:00+00:00",
+  "final_summary": {
+    "bytes": 41328,
+    "sha256": "2910f8f0df4b62be418d2ae6d310733d55f541275a259f48269c91bebc003a7b",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-bedrock-expansion-20261201/final-summary.json"
+  },
+  "id": "vecoli-bedrock-expansion-20261201",
+  "kind": "held_out_vecoli_validation",
+  "parent_experiment_id": "search-expansion-bedrock-20261201-v4",
+  "s3_prefix": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-bedrock-expansion-20261201/",
+  "simulation_seeds": [
+    101,
+    211,
+    307
+  ],
+  "status": "completed_verified_resources_removed",
+  "totals": {
+    "finalists_passing_all_3_seeds": 9,
+    "finalists_passing_partial_seeds": 2,
+    "finalists_passing_zero_seeds": 4,
+    "solver_fallback_generations_total": 0,
+    "total_completed_cell_cycles": 844,
+    "total_verified_s3_files": 14860,
+    "unique_finalists_tested": 15
+  },
+  "wandb_run_urls": [
+    "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/ec73b119c591",
+    "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/b2e3efbf3f8f",
+    "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/8a86877da59a"
+  ]
+}

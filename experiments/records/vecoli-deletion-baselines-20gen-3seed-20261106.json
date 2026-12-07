@@ -467,6 +467,17 @@
   "local_source_snapshot": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/vecoli-deletion-baselines-20gen-3seed-20261106/source",
   "maximum_cell_simulations": 720,
   "monitor_instructions": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/vecoli-deletion-baselines-20gen-3seed-20261106/monitor-instructions.json",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 597,
+      "sha256": "55eccdd43d56b3b4499aebc2c5576d37ff8044b060ce4517608cc843a1117d09",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/vecoli-deletion-baselines-20gen-3seed-20261106/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "parent_experiment_ids": [
     "deletion-baselines-20261106",
     "vecoli-kimi-continuation-20gen-3seed-20261106"

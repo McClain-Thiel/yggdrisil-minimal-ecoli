@@ -1,0 +1,532 @@
+{
+  "annotation_interpretation": {
+    "interpretation": "Cross-strain interaction-risk proxy; absence of a mapped pair does not establish safety.",
+    "mapped_evidence_rows": 62274,
+    "mapping": "Exact registry b-numbers, primary symbols, and NCBI gene IDs. Expanded historical synonyms were rejected because they create ambiguous mappings.",
+    "negative_evidence_rows": 97586,
+    "source_manifest_sha256": "054588c859f06dbf8638a7399d8417e81adfc16d1d4d277061e9a8b5ef6442a6",
+    "source_release": "BioGRID 5.0.263",
+    "source_strain": "E. coli K-12 W3110",
+    "source_taxon": "316407",
+    "target_strain": "E. coli K-12 MG1655",
+    "unique_mapped_pairs": 61947,
+    "unmapped_evidence_rows": 35312
+  },
+  "approval": {
+    "approved": true,
+    "approved_at": "2026-11-12T14:08:25.040467+00:00",
+    "approved_cap_usd": 2,
+    "experiment_id": "finalist-systems-biology-20261112",
+    "instance_type": "c7i.2xlarge",
+    "launch_request_sha256": "fe9f95033840e454625e32a63681391058541d0c5259d2edb1fffcb1049021ef",
+    "maximum_compute_hours": 2,
+    "maximum_instances": 1,
+    "scope": "All 25 frozen depth-matched finalists plus WT/common1030 controls; S3/W&B data preservation; verified cleanup of new worker and disk only",
+    "user_answer": "Approve $2 cap and run"
+  },
+  "cleanup": {
+    "approved_cap_usd": 2,
+    "compute_cost_upper_estimate_usd": 0.0963,
+    "cost_basis": "Conservative launch-to-cleanup-verification duration; actual stopping time was earlier. Excludes small S3/EBS/IP charges; not an AWS billing statement.",
+    "deleted_volume_ids": [
+      "vol-04c1636d39fb80941"
+    ],
+    "experiment_id": "finalist-systems-biology-20261112",
+    "instance_id": "i-0438ff88aea199e6a",
+    "instance_state": "terminated",
+    "remaining_experiment_instances": [],
+    "remaining_experiment_volumes": [],
+    "shared_instance_id": "i-0cda00ffb3cacfc12",
+    "shared_instance_state": "running",
+    "verified_at": "2026-11-12T14:24:43.522355+00:00"
+  },
+  "closure_receipt_s3": {
+    "bytes": 4600,
+    "sha256": "188611d6e5d73f4226c9571d4450ba6bd4ff9bca8d59fcd56d1ce78af05fded4",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/metadata/188611d6e5d73f4226c9571d4450ba6bd4ff9bca8d59fcd56d1ce78af05fded4.json"
+  },
+  "closure_s3_files": {
+    "annotation-interpretation.json": {
+      "bytes": 657,
+      "sha256": "ba6b7900e4dfcc22063dbc41d73e1d8408fd2f3bdf89cd0ffbba1130db09af87",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/ba6b7900e4dfcc22063dbc41d73e1d8408fd2f3bdf89cd0ffbba1130db09af87.json"
+    },
+    "cleanup.json": {
+      "bytes": 649,
+      "sha256": "f9a5393cfd5a21a0c53377ac6ec4991fd3a3ba58bab13a12ced9e9e45a71cc3d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/f9a5393cfd5a21a0c53377ac6ec4991fd3a3ba58bab13a12ced9e9e45a71cc3d.json"
+    },
+    "final-backup-receipt-s3.json": {
+      "bytes": 284,
+      "sha256": "029eb3bae7c17c2da324248912ca191ee48d8c97850a381869284dd55862615d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/029eb3bae7c17c2da324248912ca191ee48d8c97850a381869284dd55862615d.json"
+    },
+    "final-backup-receipt.json": {
+      "bytes": 1011,
+      "sha256": "05ce3fb96b035fd1f4a537221836addba3614b05d53df3a0c8ffb0a34acb15f8",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/05ce3fb96b035fd1f4a537221836addba3614b05d53df3a0c8ffb0a34acb15f8.json"
+    },
+    "independent-backup-verification.json": {
+      "bytes": 1128,
+      "sha256": "9b2d26adf39eed2ab9d24893260b32ed8fd1877be65a03fa2400368f21fe2c51",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/9b2d26adf39eed2ab9d24893260b32ed8fd1877be65a03fa2400368f21fe2c51.json"
+    },
+    "method-summary.csv": {
+      "bytes": 513,
+      "sha256": "1d7a97261e1234d214692d5840aa3462cc1d90ca178061c6c546a2738473a001",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/1d7a97261e1234d214692d5840aa3462cc1d90ca178061c6c546a2738473a001.csv"
+    },
+    "preparation-attempts.json": {
+      "bytes": 541,
+      "sha256": "cea5834b0978a946071b52b05dbe7fae2bfa57050c81461c6716ee447d0d6fbb",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/cea5834b0978a946071b52b05dbe7fae2bfa57050c81461c6716ee447d0d6fbb.json"
+    },
+    "preservation.log": {
+      "bytes": 2580,
+      "sha256": "1478764b26c2d950fb89b520835523aad37cd25f207dade0e675479832a32cd1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/1478764b26c2d950fb89b520835523aad37cd25f207dade0e675479832a32cd1.log"
+    },
+    "result-validation.json": {
+      "bytes": 1601,
+      "sha256": "a16451d561faa8f4268e3da7a9699ad36831cc8867ec63a4348b20141fc87e0c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/a16451d561faa8f4268e3da7a9699ad36831cc8867ec63a4348b20141fc87e0c.json"
+    },
+    "source-manifest-repair.json": {
+      "bytes": 681,
+      "sha256": "c6c07d9e8eddad72f49d53c1558347265d3483dd574089926c8c7932e7e93106",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/c6c07d9e8eddad72f49d53c1558347265d3483dd574089926c8c7932e7e93106.json"
+    },
+    "source-manifest.json": {
+      "bytes": 5710,
+      "sha256": "054588c859f06dbf8638a7399d8417e81adfc16d1d4d277061e9a8b5ef6442a6",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/054588c859f06dbf8638a7399d8417e81adfc16d1d4d277061e9a8b5ef6442a6.json"
+    },
+    "worker.json": {
+      "bytes": 546,
+      "sha256": "23d8d47e1333f88e3df355db3ced5287ba5b33e8e3bf13540c8f49be1228a190",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/23d8d47e1333f88e3df355db3ced5287ba5b33e8e3bf13540c8f49be1228a190.json"
+    }
+  },
+  "closure_wandb_artifact": "mcclain/yggdrisil/finalist-systems-biology-20261112-verification-and-cleanup:v0",
+  "cohort": {
+    "bytes": 719764,
+    "path": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/finalist-systems-biology-20261112/cohort.json",
+    "sha256": "4d6f19696d41f654dbd906f9a9176078953e5d375edbf0b937c7fd9a1714419b"
+  },
+  "comparison_experiment_id": "vecoli-depth-matched-20261111",
+  "execution_backend": "remote_linux_only",
+  "final_backup": {
+    "archive": {
+      "bytes": 12422024,
+      "sha256": "e3efcef1334302128938ed2fe184d899050bebc88a2c30b3a7c5658e64c2780d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/final/e3efcef1334302128938ed2fe184d899050bebc88a2c30b3a7c5658e64c2780d.tar.gz"
+    },
+    "experiment_id": "finalist-systems-biology-20261112",
+    "index": {
+      "bytes": 12407,
+      "sha256": "9b28f2495314b44997e044b86bc6b02d70ec6a45efff4ce9c6034bac51febd50",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/final/9b28f2495314b44997e044b86bc6b02d70ec6a45efff4ce9c6034bac51febd50.json"
+    },
+    "members": 64,
+    "s3_full_get_verified": true,
+    "status": "verified",
+    "verified_at": "2026-11-12T14:21:07.339316+00:00",
+    "wandb_artifact": "mcclain/yggdrisil/finalist-systems-biology-20261112-complete-data:v0",
+    "wandb_download_verified": true,
+    "wandb_run_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/kxb9qj2j"
+  },
+  "final_backup_receipt_s3": {
+    "bytes": 1011,
+    "sha256": "05ce3fb96b035fd1f4a537221836addba3614b05d53df3a0c8ffb0a34acb15f8",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/metadata/05ce3fb96b035fd1f4a537221836addba3614b05d53df3a0c8ffb0a34acb15f8.json"
+  },
+  "finalist_count": 25,
+  "finished_at": "2026-11-12T14:17:42.050273+00:00",
+  "id": "finalist-systems-biology-20261112",
+  "independent_backup_verification": {
+    "all_archive_members_sha256_verified": true,
+    "archive": {
+      "bytes": 12422024,
+      "sha256": "e3efcef1334302128938ed2fe184d899050bebc88a2c30b3a7c5658e64c2780d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/final/e3efcef1334302128938ed2fe184d899050bebc88a2c30b3a7c5658e64c2780d.tar.gz"
+    },
+    "experiment_id": "finalist-systems-biology-20261112",
+    "index": {
+      "bytes": 12407,
+      "sha256": "9b28f2495314b44997e044b86bc6b02d70ec6a45efff4ce9c6034bac51febd50",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/final/9b28f2495314b44997e044b86bc6b02d70ec6a45efff4ce9c6034bac51febd50.json"
+    },
+    "members": 64,
+    "restored_path": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/finalist-systems-biology-20261112/remote-final",
+    "s3_full_get_verified": true,
+    "verification_host": "independent_local_client",
+    "verified_at": "2026-11-12T14:22:08.122497+00:00",
+    "wandb_artifact": "mcclain/yggdrisil/finalist-systems-biology-20261112-complete-data:v0",
+    "wandb_uncached_download_verified": true
+  },
+  "inputs": {
+    "biogrid": {
+      "bytes": 109705020,
+      "path": "/home/ubuntu/finalist-systems-biology-20261112/inputs/BIOGRID-ORGANISM-Escherichia_coli_K12_W3110-5.0.263.tab3.txt",
+      "sha256": "833e491a4ad4a47f5eab8bdff8936bb46226ad1f13549061a6800ce87a6951de"
+    },
+    "cohort": {
+      "bytes": 719764,
+      "path": "/home/ubuntu/finalist-systems-biology-20261112/cohort.json",
+      "sha256": "4d6f19696d41f654dbd906f9a9176078953e5d375edbf0b937c7fd9a1714419b"
+    },
+    "fba_model": {
+      "bytes": 1298428,
+      "path": "/home/ubuntu/finalist-systems-biology-20261112/inputs/iML1515.json",
+      "sha256": "832e706681b60eeefce844348dd7ded1520b7f8d2c2d72d423e0b77cc473dc45"
+    },
+    "genes": {
+      "bytes": 270585,
+      "path": "/home/ubuntu/finalist-systems-biology-20261112/inputs/genes.parquet",
+      "sha256": "b2469b1112bb1f8ca5eab4ccc2952df3e67a61d1c683d4ac98ef16ac20f77d1b"
+    },
+    "modules": {
+      "bytes": 34876,
+      "path": "/home/ubuntu/finalist-systems-biology-20261112/inputs/kegg_modules.json",
+      "sha256": "27b3013a9c0dfcbc5734b066466307669a3c64d0fc1097a9dd6ae69030c115db"
+    },
+    "uniprot_go": {
+      "bytes": 1135096,
+      "path": "/home/ubuntu/finalist-systems-biology-20261112/inputs/uniprot-mg1655-go-20261112.tsv",
+      "sha256": "50f75eb100a71bd4c6d25278925fba8be83fc36d3253dff294f258633b455c1c"
+    }
+  },
+  "kind": "finalist_systems_biology",
+  "last_update": "2026-11-12T14:24:43.522355+00:00",
+  "local_results_root": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/finalist-systems-biology-20261112/remote-final/results",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 594,
+      "sha256": "77ba1596d7f0f674310f2d6ff1d6be92220b3cea9b6728487392ad4e5def9fa6",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/finalist-systems-biology-20261112/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "analysis_bundle_and_tables_indexed",
+    "version": "v1"
+  },
+  "original_preparation_source_manifest_s3": {
+    "bytes": 6289,
+    "full_get_verified": true,
+    "sha256": "e0c83a50eebabe07afee1340b73df470152322df0cb4db3ea7dd6e6d8a8a7982",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/preparation/e0c83a50eebabe07afee1340b73df470152322df0cb4db3ea7dd6e6d8a8a7982.json"
+  },
+  "output_root": "/home/ubuntu/finalist-systems-biology-20261112/results",
+  "paper": {
+    "bytes": 3791474,
+    "path": "/Users/mcclainthiel/Downloads/genome_vae (3).pdf",
+    "sha256": "0ecb7698cb5984746d5b029e52d6fde1a22b2d32a390a76b1b207865f8a53813"
+  },
+  "pending_inputs": {},
+  "planned_storage_prefix": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/",
+  "preparation_catalog_s3": {
+    "bytes": 7065,
+    "sha256": "2e219296a75c76a439df027be98741bfeb0bec75c198bab2cfe20a2c37867058",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/metadata/2e219296a75c76a439df027be98741bfeb0bec75c198bab2cfe20a2c37867058.json"
+  },
+  "prepared_at": "2026-11-12T13:56:21.234973+00:00",
+  "preserved_preparation_attempts": [
+    "runs/finalist-systems-biology-20261112/inputs/uniprot-empty-taxonomy511145-20261112.tsv"
+  ],
+  "preserved_remote_attempts": [
+    "source-manifest-generated-metadata",
+    "missing-gffutils"
+  ],
+  "record_s3": {
+    "bytes": 16728,
+    "sha256": "9c2ae2f1952a8f2144e6978b5492e8389cdb9ddf9d68fb9485deb3b7ebf02976",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/metadata/9c2ae2f1952a8f2144e6978b5492e8389cdb9ddf9d68fb9485deb3b7ebf02976.json"
+  },
+  "remote_dependency_lock_local": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/finalist-systems-biology-20261112/operations/remote-uv.lock",
+  "remote_dependency_lock_sha256": "58eb292e839124625fbb123a251774022406cc37cc4d33bd968c4fa8f3c79127",
+  "remote_execution_location": {
+    "approved_cap_usd": 2,
+    "cleanup_verified_at": "2026-11-12T14:24:43.522355+00:00",
+    "cwd": "/home/ubuntu/finalist-systems-biology-20261112/application",
+    "hostname": "ip-172-31-82-211",
+    "hourly_compute_usd": 0.357,
+    "instance_id": "i-0438ff88aea199e6a",
+    "instance_type": "c7i.2xlarge",
+    "launch_time": "2026-11-12T14:08:32+00:00",
+    "platform": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.39",
+    "public_ip": "44.210.90.114",
+    "region": "us-east-1",
+    "remote_root": "/home/ubuntu/finalist-systems-biology-20261112",
+    "shared_instance_untouched": "i-0cda00ffb3cacfc12",
+    "status": "terminated",
+    "volume_gib": 30,
+    "volume_ids": [
+      "vol-04c1636d39fb80941"
+    ],
+    "volumes_status": "deleted"
+  },
+  "result_validation": {
+    "all_finalists_positive_fba_growth": true,
+    "controls": 2,
+    "existing_whole_cell_outcomes": 75,
+    "experiment_id": "finalist-systems-biology-20261112",
+    "finalists": 25,
+    "genotype_outputs": 26,
+    "go_tests": 34658,
+    "interpretation": [
+      "Exploratory post hoc metrics; FBA and KEGG modules reuse search evidence.",
+      "Existing whole-cell outcomes were joined without rerunning simulations.",
+      "BioGRID W3110 interactions are cross-strain proxies; unmapped evidence is reported.",
+      "Method summaries retain all 25 run labels, including the one shared genotype."
+    ],
+    "pairwise_comparisons": 276,
+    "remote_tests": "26 passed",
+    "scientific_execution_seconds": 58.194682,
+    "status": "passed",
+    "tables": {
+      "finalist-metrics.csv": {
+        "bytes": 9213,
+        "sha256": "6a28da7d9bfadebde812dd1400b6e81cc1b821019f3d1a7d53aab5a6b8365cf3"
+      },
+      "go-enrichment.csv": {
+        "bytes": 9008198,
+        "sha256": "dc8762f13fb773f159e45192be91c269143200d9a01f728ec16f77101f3d6a1c"
+      },
+      "pairwise-distances.csv": {
+        "bytes": 53051,
+        "sha256": "ec4b4b08ae89027306230181eb34d8ef3752c76b334095ba21a0ee5ad21ee66f"
+      },
+      "unique-genotype-metrics.csv": {
+        "bytes": 6606,
+        "sha256": "a7239a9c3dba321b916208e3a34038f8eebf1ba3afecd93c39fa52cc56a4f480"
+      },
+      "whole-cell-outcomes.csv": {
+        "bytes": 47514,
+        "sha256": "ea0022ea083ae2c94da94211154b36611fb4105c6bededd5a35f76d14aef2b46"
+      }
+    },
+    "undefined_go_enrichment_ratios_all_zero_expected": 1935,
+    "unique_finalist_genotypes": 24,
+    "verified_at": "2026-11-12T14:23:03.350419+00:00"
+  },
+  "reviewed_repository": "https://github.com/ucl-cssb/genome-minimizer-2",
+  "s3_files": {
+    "config.json": {
+      "bytes": 31171,
+      "sha256": "60b48afcab9d2bee4bb6c9e148c8ecbfc747f50243fe0c255d2324f077e33d84",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/results/60b48afcab9d2bee4bb6c9e148c8ecbfc747f50243fe0c255d2324f077e33d84.json"
+    },
+    "control-identities.json": {
+      "bytes": 171,
+      "sha256": "873ec071214b86b22dfe8a027956c90ea61d352ee6c3d95d455645232cb0e56a",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/results/873ec071214b86b22dfe8a027956c90ea61d352ee6c3d95d455645232cb0e56a.json"
+    },
+    "finalist-metrics.csv": {
+      "bytes": 9213,
+      "sha256": "6a28da7d9bfadebde812dd1400b6e81cc1b821019f3d1a7d53aab5a6b8365cf3",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/results/6a28da7d9bfadebde812dd1400b6e81cc1b821019f3d1a7d53aab5a6b8365cf3.csv"
+    },
+    "genotypes/0877e61be9493a1288017a511b505cb08a85ef92f0e5f267ef64e410df100691.json": {
+      "bytes": 1203364,
+      "sha256": "7fd82dfafc1371aaf01e8ad69e8c8c15256ccbee340975924b18b6e0ff4d6bb7",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/7fd82dfafc1371aaf01e8ad69e8c8c15256ccbee340975924b18b6e0ff4d6bb7.json"
+    },
+    "genotypes/11a12418d088502a6d28f143e2a1b98fdb308e592d1be3009748b7eed3480343.json": {
+      "bytes": 867103,
+      "sha256": "a472025d05963f55c66e14d01262d82b11f11112f51e3d076423cde2ce657e41",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/a472025d05963f55c66e14d01262d82b11f11112f51e3d076423cde2ce657e41.json"
+    },
+    "genotypes/16b2aa91844de8041390b8b72c2f0a6d780dd73ef83f9f72e4921df3795a0cec.json": {
+      "bytes": 1254235,
+      "sha256": "95147cfe5b47887c0d37c591a3a76fac09d088ceda566c7d310cd3d0008fb84c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/95147cfe5b47887c0d37c591a3a76fac09d088ceda566c7d310cd3d0008fb84c.json"
+    },
+    "genotypes/1e85144f2dca0b0e1a9af3fb955cb4f81eade8a53f002efcf4bbfa10d26eb453.json": {
+      "bytes": 1032362,
+      "sha256": "d3aa42540106674a5ff28e80b365b1c60b4a0d78b0b0e360567cf67a9f2f9ef3",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/d3aa42540106674a5ff28e80b365b1c60b4a0d78b0b0e360567cf67a9f2f9ef3.json"
+    },
+    "genotypes/21269ea10c74667151dd87ec0a39eb4dd6ab312a23ff3f0b580c127dc7cab65a.json": {
+      "bytes": 1287088,
+      "sha256": "146814d7719c3702e184b106f17f4cfcfbf854400b342afc8255cfb44b0297bc",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/146814d7719c3702e184b106f17f4cfcfbf854400b342afc8255cfb44b0297bc.json"
+    },
+    "genotypes/23948ccdbdc63c593163b3a016fef9ae06b86f66a0ce75d47aee4dd5bb888198.json": {
+      "bytes": 1232608,
+      "sha256": "25ce7e5c95681051bb56725e801904fbd0a7ad61164c8ab568c581fe41affe5b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/25ce7e5c95681051bb56725e801904fbd0a7ad61164c8ab568c581fe41affe5b.json"
+    },
+    "genotypes/3858ba44ec74ff307bd4983f94a73dee60bac8691b070b1f40e7f9b203bbb4d6.json": {
+      "bytes": 1257528,
+      "sha256": "69c83f5b77f87011476d4066f91ff7e9e01592a39798442c708b19259f20b6ec",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/69c83f5b77f87011476d4066f91ff7e9e01592a39798442c708b19259f20b6ec.json"
+    },
+    "genotypes/3a6130176f4242b83775ec3dd4748c6a8643073f93113daa9ab6f6531d85771e.json": {
+      "bytes": 1355750,
+      "sha256": "a69594613a5d4b3c6808fb31ee85f6edf06f8f3ef0444ea31d9a9724e123aef5",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/a69594613a5d4b3c6808fb31ee85f6edf06f8f3ef0444ea31d9a9724e123aef5.json"
+    },
+    "genotypes/42260b9dbb915f6654b82ad4b22b05f5158e94a080f5caf9d54adae1dcb0eaaa.json": {
+      "bytes": 1073953,
+      "sha256": "a8623d46667477df9448d28af929899b90e1137345e02abfbbce103b14affee7",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/a8623d46667477df9448d28af929899b90e1137345e02abfbbce103b14affee7.json"
+    },
+    "genotypes/4e0b1535f5707b381dfc929419c61ee9d8c0d981541849e00abd35081717baa9.json": {
+      "bytes": 891266,
+      "sha256": "bec6cf69cb27b8c8b53c90a93e334e8d99a5bfdb096d837b18ad89b06a95fc0c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/bec6cf69cb27b8c8b53c90a93e334e8d99a5bfdb096d837b18ad89b06a95fc0c.json"
+    },
+    "genotypes/528c93aa82c4ae8001fd5f51eeb2bececeed8b50ee4ce57e1541c0958c5ca0dd.json": {
+      "bytes": 1226744,
+      "sha256": "b262f970d04bf9cb0a9fdf6953e52116201ac6fd689b1036b53f07d07445af4b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/b262f970d04bf9cb0a9fdf6953e52116201ac6fd689b1036b53f07d07445af4b.json"
+    },
+    "genotypes/6f7d1aaeeb3ce0882a89f883048038e08b809a105699a6ef7ee2e29c256c44e8.json": {
+      "bytes": 1227332,
+      "sha256": "61fcf537b07d90b9a5594d378407705edf4942323c345e2fd831c7260f84fa4f",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/61fcf537b07d90b9a5594d378407705edf4942323c345e2fd831c7260f84fa4f.json"
+    },
+    "genotypes/774ad1ac8cb374606dbf5b7ef3f7729810fe72bd428dd3166a50166b854f3ff2.json": {
+      "bytes": 1226979,
+      "sha256": "03926e10819c3f0fa1d37c06cc6cb88e879891c3bf798d82a862a4b9857b39c3",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/03926e10819c3f0fa1d37c06cc6cb88e879891c3bf798d82a862a4b9857b39c3.json"
+    },
+    "genotypes/8667363765837ac0bfbd4069bed4615f0b9d1970db6c7bf1b4f5f5f27df220c3.json": {
+      "bytes": 1281961,
+      "sha256": "1c59ea4f21c5559aab22276961b94b1bc1292587d1db1567f183886e75296c6a",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/1c59ea4f21c5559aab22276961b94b1bc1292587d1db1567f183886e75296c6a.json"
+    },
+    "genotypes/90ae933ae0172a107b89f5cdc44b93fcfb61b68e2ed19f5a55d51f4512948903.json": {
+      "bytes": 1244885,
+      "sha256": "37ab889ee60c54e92a7048b6b72baa5edcb84d9471d03ff0c4650aff744f5f5c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/37ab889ee60c54e92a7048b6b72baa5edcb84d9471d03ff0c4650aff744f5f5c.json"
+    },
+    "genotypes/961cca126fe01df9e432bf35849fc7474e5bec402a15c214bd8f796df185808d.json": {
+      "bytes": 1209673,
+      "sha256": "9edbc94c5f6b46614093a0520e09c6385d9a4964dfb71cc4cf4a50b0ffbe27df",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/9edbc94c5f6b46614093a0520e09c6385d9a4964dfb71cc4cf4a50b0ffbe27df.json"
+    },
+    "genotypes/9b878eb67ecfddd9f1d9ce07de1260e611d64f164f144d89464132687c42044e.json": {
+      "bytes": 1342735,
+      "sha256": "72dd3d79cd7848ed5966d14dbd34ec5d94d54ba6c91785611003ab1ac8de0214",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/72dd3d79cd7848ed5966d14dbd34ec5d94d54ba6c91785611003ab1ac8de0214.json"
+    },
+    "genotypes/a00af77b7087c60ae11e3828c0dcc14c84017c21b10271b7b34732d1263d8faf.json": {
+      "bytes": 1214575,
+      "sha256": "37f9e819c54f6fd3b6ad43c3da22abd480bd6dec8f7a6ed847ae614ecbe21ae4",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/37f9e819c54f6fd3b6ad43c3da22abd480bd6dec8f7a6ed847ae614ecbe21ae4.json"
+    },
+    "genotypes/af857a40162fac386ffb7a5203695f51144fe750eda13a80e0b7f841f9f14123.json": {
+      "bytes": 973171,
+      "sha256": "1ac005c2a2e14bf2dc3fdce8197f7a7fbbea5ca5aa471811d679402cb879ddcf",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/1ac005c2a2e14bf2dc3fdce8197f7a7fbbea5ca5aa471811d679402cb879ddcf.json"
+    },
+    "genotypes/b2fa9470a255de6d647809120bf28d7571a910ad9a8d31ce108115837ec17f02.json": {
+      "bytes": 1211614,
+      "sha256": "3fa670335b5b4f125f298c46c1ea7f2147d7c35c6048ebd28b928032d3611ffa",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/3fa670335b5b4f125f298c46c1ea7f2147d7c35c6048ebd28b928032d3611ffa.json"
+    },
+    "genotypes/c1b435d5e57facd24fff760afe07250755712d77e497f16a583c42da171ec4f8.json": {
+      "bytes": 1193243,
+      "sha256": "590aeb78fb2a9f99708c19f531854a8a1e204a9a58185293f68ad1f02f139449",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/590aeb78fb2a9f99708c19f531854a8a1e204a9a58185293f68ad1f02f139449.json"
+    },
+    "genotypes/c7710bb29df0f762cb1cd139e0614c158978badae17a89ed11e461cae6746f5b.json": {
+      "bytes": 1452342,
+      "sha256": "6393b5ed97c4967b99ccb83632026c12a98956748bd675d633f438bdf56e8604",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/6393b5ed97c4967b99ccb83632026c12a98956748bd675d633f438bdf56e8604.json"
+    },
+    "genotypes/e19de6c5b5a7932492425da48f15b9039535601c8845ee06a41d453158a13294.json": {
+      "bytes": 1396222,
+      "sha256": "ecd017a6177d4fcffc3a4c989c7f95a4082a20b0451ed735acc62ccb58d55b55",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/ecd017a6177d4fcffc3a4c989c7f95a4082a20b0451ed735acc62ccb58d55b55.json"
+    },
+    "genotypes/e1c094af1688db37bd6af27237d63462b79d769e3dc494d3fff0cb030f674004.json": {
+      "bytes": 662561,
+      "sha256": "eaf74f953ac93239261da7abced5cc9ecb0052282e50fd408a52551a2934d792",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/eaf74f953ac93239261da7abced5cc9ecb0052282e50fd408a52551a2934d792.json"
+    },
+    "genotypes/e79d4769780fbbbc28988e5fa9ab5416ab7f86d6ed3d1bd024e6f883d311f6f2.json": {
+      "bytes": 1432566,
+      "sha256": "3254c2a63f91280162cd4973a5b1127ee6108a605d4c13163b9516c59cca1d03",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/3254c2a63f91280162cd4973a5b1127ee6108a605d4c13163b9516c59cca1d03.json"
+    },
+    "genotypes/eabc96e1c0cc223820f530f43188aa0f4113ad3516d89d7758fafd6158f85bba.json": {
+      "bytes": 1617085,
+      "sha256": "8b36c44919e06a93e0000458c798bd0a77d88285a38bc8a4bbe12d3d9a388ad8",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/genotypes/8b36c44919e06a93e0000458c798bd0a77d88285a38bc8a4bbe12d3d9a388ad8.json"
+    },
+    "go-enrichment.csv": {
+      "bytes": 9008198,
+      "sha256": "dc8762f13fb773f159e45192be91c269143200d9a01f728ec16f77101f3d6a1c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/results/dc8762f13fb773f159e45192be91c269143200d9a01f728ec16f77101f3d6a1c.csv"
+    },
+    "inputs/biogrid.txt": {
+      "bytes": 109705020,
+      "sha256": "833e491a4ad4a47f5eab8bdff8936bb46226ad1f13549061a6800ce87a6951de",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/inputs/833e491a4ad4a47f5eab8bdff8936bb46226ad1f13549061a6800ce87a6951de.txt"
+    },
+    "inputs/cohort.json": {
+      "bytes": 719764,
+      "sha256": "4d6f19696d41f654dbd906f9a9176078953e5d375edbf0b937c7fd9a1714419b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/inputs/4d6f19696d41f654dbd906f9a9176078953e5d375edbf0b937c7fd9a1714419b.json"
+    },
+    "inputs/fba_model.json": {
+      "bytes": 1298428,
+      "sha256": "832e706681b60eeefce844348dd7ded1520b7f8d2c2d72d423e0b77cc473dc45",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/inputs/832e706681b60eeefce844348dd7ded1520b7f8d2c2d72d423e0b77cc473dc45.json"
+    },
+    "inputs/genes.parquet": {
+      "bytes": 270585,
+      "sha256": "b2469b1112bb1f8ca5eab4ccc2952df3e67a61d1c683d4ac98ef16ac20f77d1b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/inputs/b2469b1112bb1f8ca5eab4ccc2952df3e67a61d1c683d4ac98ef16ac20f77d1b.parquet"
+    },
+    "inputs/modules.json": {
+      "bytes": 34876,
+      "sha256": "27b3013a9c0dfcbc5734b066466307669a3c64d0fc1097a9dd6ae69030c115db",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/inputs/27b3013a9c0dfcbc5734b066466307669a3c64d0fc1097a9dd6ae69030c115db.json"
+    },
+    "inputs/uniprot_go.tsv": {
+      "bytes": 1135096,
+      "sha256": "50f75eb100a71bd4c6d25278925fba8be83fc36d3253dff294f258633b455c1c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/inputs/50f75eb100a71bd4c6d25278925fba8be83fc36d3253dff294f258633b455c1c.tsv"
+    },
+    "pairwise-distances.csv": {
+      "bytes": 53051,
+      "sha256": "ec4b4b08ae89027306230181eb34d8ef3752c76b334095ba21a0ee5ad21ee66f",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/results/ec4b4b08ae89027306230181eb34d8ef3752c76b334095ba21a0ee5ad21ee66f.csv"
+    },
+    "unique-genotype-metrics.csv": {
+      "bytes": 6606,
+      "sha256": "a7239a9c3dba321b916208e3a34038f8eebf1ba3afecd93c39fa52cc56a4f480",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/results/a7239a9c3dba321b916208e3a34038f8eebf1ba3afecd93c39fa52cc56a4f480.csv"
+    },
+    "whole-cell-outcomes.csv": {
+      "bytes": 47514,
+      "sha256": "ea0022ea083ae2c94da94211154b36611fb4105c6bededd5a35f76d14aef2b46",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/results/ea0022ea083ae2c94da94211154b36611fb4105c6bededd5a35f76d14aef2b46.csv"
+    }
+  },
+  "s3_prefix": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/",
+  "source_manifest_s3": {
+    "bytes": 5710,
+    "sha256": "054588c859f06dbf8638a7399d8417e81adfc16d1d4d277061e9a8b5ef6442a6",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/finalist-systems-biology-20261112/closure/054588c859f06dbf8638a7399d8417e81adfc16d1d4d277061e9a8b5ef6442a6.json"
+  },
+  "source_snapshot_local": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/finalist-systems-biology-20261112/operations/source-snapshot.tar.gz",
+  "source_snapshot_local_sha256": "330aea08af6dfdbe024c6f31212f918aa816f96fe8526400c86c6b45a737faa9",
+  "source_snapshot_storage": "Local only; source-code archive deliberately excluded from scientific-data uploads",
+  "started_at": "2026-11-12T14:16:54.052435+00:00",
+  "status": "completed_verified",
+  "tests": {
+    "passed": 26,
+    "remote_control_validation": "WT and common1030 FBA controls passed",
+    "remote_focused_passed": 26,
+    "skip_reason": "Frozen full-model integration inputs are not restored in data/; no full model runs on Mac",
+    "skipped": 9
+  },
+  "unique_genotype_count": 24,
+  "verification_status": "independent_s3_wandb_and_all_archive_members_verified",
+  "wandb_artifact": "mcclain/yggdrisil/finalist-systems-biology-20261112-metrics:v0",
+  "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/jvkonsu5"
+}

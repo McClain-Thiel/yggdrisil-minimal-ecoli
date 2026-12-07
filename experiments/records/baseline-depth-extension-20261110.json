@@ -1615,6 +1615,17 @@
       "verified_at": "2026-11-11T00:52:10.917156+00:00"
     }
   },
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 810,
+      "sha256": "64bc5ec61f0c3a7489d208ab700505b2ef12922531d8bcc0515d723bc9df8e2f",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/baseline-depth-extension-20261110/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "runs_and_validation_indexed",
+    "version": "v1"
+  },
   "parallel_execution": {
     "approved_at": "2026-11-10T21:56:17.912119+00:00",
     "authorized_start_unix": 1794346141.180053,

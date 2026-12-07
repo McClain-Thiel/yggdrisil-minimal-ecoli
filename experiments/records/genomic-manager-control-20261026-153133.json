@@ -18,6 +18,17 @@
   "id": "genomic-manager-control-20261026-153133",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/genomic-manager-control-20261026-153133",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 590,
+      "sha256": "386fcda5e5c5588fb15068ccaf68be2b0f98b2c576f4983075e36ee0a33aba15",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/genomic-manager-control-20261026-153133/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/genomic-manager-control-20261026-153133/config.json",
     "runs/genomic-manager-control-20261026-153133/graph.json",

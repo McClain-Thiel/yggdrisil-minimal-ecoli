@@ -27,6 +27,17 @@
   "id": "research-tool-validation-20261026-230233",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/research-tool-validation-20261026-230233",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 591,
+      "sha256": "b374d32643f2d3ddd2c111512c1cb1dde68c382628eaeae757cdb04cfa0dbd34",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/research-tool-validation-20261026-230233/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/research-tool-validation-20261026-230233/summary.json"
   ],

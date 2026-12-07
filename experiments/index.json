@@ -1,468 +1,662 @@
 {
   "experiments": [
     {
-      "bytes": 2446,
+      "bytes": 2870,
       "id": "adk-make24-validation-20261026-233203",
       "path": "records/adk-make24-validation-20261026-233203.json",
-      "sha256": "72e5cb3feb2ec31760775cfd2ced2a072285214e3637b784c1495a6710f42444",
+      "sha256": "f85f29ac2a580998378df68633a21366a361705c966a8e583e197feae4a7cc1f",
       "status": "historical_recorded"
     },
     {
-      "bytes": 2446,
+      "bytes": 2870,
       "id": "adk-make24-validation-20261026-233908",
       "path": "records/adk-make24-validation-20261026-233908.json",
-      "sha256": "7d942105bd830b3aea533495fac1d6626e3125bfccf2ae2f7bcfa8f21cd89ba4",
+      "sha256": "e7de9734287827f3444a5d77950d0f5d7a838a338353eaf3953f12723fcca3a0",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3560,
+      "bytes": 3987,
       "id": "adk-migration-validation-20261026-232810",
       "path": "records/adk-migration-validation-20261026-232810.json",
-      "sha256": "5706d4438df43a01606d8e433aed913770cbc63fcc3d98c9874823c5ad437c2c",
+      "sha256": "4ea08dfd5bbb80bbcee258055b4684baa095a91d807624900855079b646235e2",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3560,
+      "bytes": 3987,
       "id": "adk-migration-validation-20261026-233050",
       "path": "records/adk-migration-validation-20261026-233050.json",
-      "sha256": "d9077da10d757e57cfcdeb23806e24f745d14e02be31cc015d4889e27cb849dc",
+      "sha256": "52ec84a8b2e90be7f8ac6fd21cec8ebc43f9d540bbd0a1f0bc454ad140e18e8a",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3704,
+      "bytes": 4131,
       "id": "adk-migration-validation-20261026-233601",
       "path": "records/adk-migration-validation-20261026-233601.json",
-      "sha256": "1f61c943f4a733e404a708b87edfc54f9b2fe21df99170e567bbbc5bb2ee5fbc",
+      "sha256": "2550c0abbee7c5ab794dca13a0235973399c6821d742ccb484318df6ccea4f0d",
       "status": "historical_recorded"
     },
     {
-      "bytes": 2784,
+      "bytes": 3198,
       "id": "audit-smoke-20261026-151031",
       "path": "records/audit-smoke-20261026-151031.json",
-      "sha256": "0901ecec4a2b25c2c63348cfbf0a8927772e2615b030e8c41007274cddddeb14",
+      "sha256": "53077b44fbb921b3afb2a0ed52800e91bb629d278b3d1055679476d0d4374306",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3833,
+      "bytes": 4253,
       "id": "edison-comparison-20261026-173024",
       "path": "records/edison-comparison-20261026-173024.json",
-      "sha256": "39f01cfbd9e362f81e413ac66685d9335555e2a51c404a0741c7ab7f984c5f34",
+      "sha256": "3e0a96a8281ee0b080ab47d31fb06d576b21b8eaf4fe289c5e2903adc75cfb14",
       "status": "superseded"
     },
     {
-      "bytes": 4027,
+      "bytes": 4449,
       "id": "edison-confirmation-20261026-175429",
       "path": "records/edison-confirmation-20261026-175429.json",
-      "sha256": "1d2addeea24229b4545152495c8d3fe1a5fcbc3c175365e4898d802bfa4364fc",
+      "sha256": "0a67b5758e4bf5deb9b61733898c7c2583fc0d668121dafe1b40f7cf85e7da13",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3318,
+      "bytes": 3744,
       "id": "edison-final-validation-20261026-174717",
       "path": "records/edison-final-validation-20261026-174717.json",
-      "sha256": "1b7c0b9fa68298ba64cdde210f0b03ceb0f25a7fff2a7b26ae29069209a490f1",
+      "sha256": "c7acee104eae144ad49c7738940a5a849f0b023e4e7fc20627a959ecef9fd2b1",
       "status": "superseded"
     },
     {
-      "bytes": 3906,
+      "bytes": 4332,
       "id": "edison-gpt54-validation-20261026-175016",
       "path": "records/edison-gpt54-validation-20261026-175016.json",
-      "sha256": "c6f11dc508aa30bca9126af9e3b7e3d96b3972546b4081a22a0342f317245f6b",
+      "sha256": "64789a68276e2323eb0472517b62120f6be0f43734101fd7a638fd20824d5cc1",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3833,
+      "bytes": 4253,
       "id": "edison-validation-20261026-174413",
       "path": "records/edison-validation-20261026-174413.json",
-      "sha256": "b794b063d9982dcf3469fdf0f3c3e1be1819a17ffa9141bc19e208f395c8d9bd",
+      "sha256": "af2e0a924d451bf0d7905f478e9c5fc8c6985d44fe9b2dfeb80a0a7a433d124b",
       "status": "superseded"
     },
     {
-      "bytes": 1759,
+      "bytes": 2179,
       "id": "framework-post-fix-smoke-20261026",
       "path": "records/framework-post-fix-smoke-20261026.json",
-      "sha256": "d70241442c2b2aef658d614fcce761c640bd852c0ecf70c8ec7d9390323548e2",
+      "sha256": "f5c36e270cc2152dcc617ba78dd76a4273b0b02beca9200e4d2b0ba4e29eaa7c",
       "status": "historical_recorded"
     },
     {
-      "bytes": 2127,
+      "bytes": 2548,
       "id": "genomic-live-audit-20261026-170516",
       "path": "records/genomic-live-audit-20261026-170516.json",
-      "sha256": "90ac425307afd96adf59fd8239a49245847592f545a39b6f2406f06a64b7f472",
+      "sha256": "40bade7dc3ea8481b0ae69806b88949f83cebdadd20f2efe68cb4177f191768d",
       "status": "historical_recorded"
     },
     {
-      "bytes": 1725,
+      "bytes": 2149,
       "id": "genomic-live-research-20261026-155420",
       "path": "records/genomic-live-research-20261026-155420.json",
-      "sha256": "e9c7fad563e94a33f19691b059d758f7595c7604db23ef3541970779c29e467d",
+      "sha256": "36c80bc6f32d23ede8fcef2006fc0ebc2fb76b7aad845ad69d34585e709fdf17",
       "status": "historical_recorded"
     },
     {
-      "bytes": 1725,
+      "bytes": 2149,
       "id": "genomic-live-research-20261026-155837",
       "path": "records/genomic-live-research-20261026-155837.json",
-      "sha256": "93a46f50eea2102fe14c063a46a60ffcefd5315da5ffc5060b7628eb9ef63974",
+      "sha256": "c132be8f33a38729a6bacabd111820a74cbd66de3f1803e15cf1f4f565cbd9ff",
       "status": "historical_recorded"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-160048",
       "path": "records/genomic-live-research-20261026-160048.json",
-      "sha256": "c524eccd7047ae5ffb15ed00d668a6d08e98748355b58ffb320dc01dbaad8a98",
+      "sha256": "2a91f06a205d7fbae362c11e8ccb9a87df33c74da91168c9ddfd9c5c56ab2cfc",
       "status": "failed"
     },
     {
-      "bytes": 1979,
+      "bytes": 2403,
       "id": "genomic-live-research-20261026-160430",
       "path": "records/genomic-live-research-20261026-160430.json",
-      "sha256": "a85052bcb6781c82881d4addfe3d0265c0b212c6e5424caa36fe5cea481b77ab",
+      "sha256": "5c12e4bf9658917c2fb3a1c8253cd7b69f7d38b712030c2b37e9337812a23d39",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-160702",
       "path": "records/genomic-live-research-20261026-160702.json",
-      "sha256": "205beabc4eb7ccaf22eaf49f49f07d4234c4f5ac9c31ecc8c87915b72258c072",
+      "sha256": "715afe10ca50a30d82b5a8f3e641f2cf2b3b7a407e2d7adf611e4abcce58a28b",
       "status": "failed"
     },
     {
-      "bytes": 2324,
+      "bytes": 2748,
       "id": "genomic-live-research-20261026-160847",
       "path": "records/genomic-live-research-20261026-160847.json",
-      "sha256": "25993b2786c0ac64286aef06e7772b51e209b305d237195a937a0a9c0205a1a9",
+      "sha256": "1ef77fce91566a330f70f2f2f4b54570598aec27b98cba3b756326bfd6ee48cc",
       "status": "historical_recorded"
     },
     {
-      "bytes": 1979,
+      "bytes": 2403,
       "id": "genomic-live-research-20261026-161136",
       "path": "records/genomic-live-research-20261026-161136.json",
-      "sha256": "d54dd33d5d8331748ffa4dcc3f1b8dd6a8a5b33dd9cff4c03a2158a870579d08",
+      "sha256": "e846cbebaece3df3ebd66124751593df38dc2169f3dd646819063711e0e6e0f9",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-161522",
       "path": "records/genomic-live-research-20261026-161522.json",
-      "sha256": "9d0ce207f10afb318670054ec3512f4045f5921915a0bf9451dac542fd872b6e",
+      "sha256": "8c7f4b288eafcdf9c9c07ec9258d718bbbad79344a05277c7d7289a19b437202",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-161857",
       "path": "records/genomic-live-research-20261026-161857.json",
-      "sha256": "b5ce4eacb8b0bf75e9b86d29d89495d866eeadf0af39542feabacafd33dca43d",
+      "sha256": "6ce6957f7899ec57f76835edc679d4afc9b65cb9477c212af7597ca828fa075d",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-162335",
       "path": "records/genomic-live-research-20261026-162335.json",
-      "sha256": "0c132ecdec17456d493128218740c899093ba8147c4409bd29986881b56e04b7",
+      "sha256": "3213f5259ec027cb7b1f62a9e14e8035a9b6ccbbb31165d00c9e3d2e82459bdc",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-162538",
       "path": "records/genomic-live-research-20261026-162538.json",
-      "sha256": "9782ac03965872936c236ebdd89a8c3f31a50e3e5801f3710aa535fd188a0a85",
+      "sha256": "e4c3f92c9073a176fa701198454ac51e6f96f08857c429cb0ca3daf5f80c0b9b",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-162918",
       "path": "records/genomic-live-research-20261026-162918.json",
-      "sha256": "a7fec752da5575e99e12391c52dc72c7239e387da41ee3dd4ac1f0320622b24a",
+      "sha256": "9b11c03663ce18f02040da2ff092e3918dfda886e90663507f1ea7a8ce7d8adb",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-163241",
       "path": "records/genomic-live-research-20261026-163241.json",
-      "sha256": "39480e547769f54de218a9ccc6311105eb3dd238aaefbe93651fb3227c740d61",
+      "sha256": "a1f6e911a34d7e3e29d6872a39e2906d3eea1cf0035b650dad40727332ef98d1",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-163424",
       "path": "records/genomic-live-research-20261026-163424.json",
-      "sha256": "264a2be3256b39f76af4e338642b7799c83d308f24c5931f814988c85ec41371",
+      "sha256": "66bf274177f44e718701ec125705731c388d2fca6f640803e100b67879887bb9",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-163712",
       "path": "records/genomic-live-research-20261026-163712.json",
-      "sha256": "084b047d69c1aa7c626c1525ba4a639b1fb5c7db1c8a2bbeddb0beba11be41f1",
+      "sha256": "05570cd400d88fcbdc46739cec8f87ff7ce012f7039fb91a494625fb8b58f90e",
       "status": "failed"
     },
     {
-      "bytes": 2324,
+      "bytes": 2748,
       "id": "genomic-live-research-20261026-163859",
       "path": "records/genomic-live-research-20261026-163859.json",
-      "sha256": "64a41c25fc996921a9c504ccfac91b46d9787f73c9f3e1c012cbe1108e75a70b",
+      "sha256": "1cccb21f302789473fb2ec0d4333ea210c2873b37f9783d23d75adfd808fac35",
       "status": "historical_recorded"
     },
     {
-      "bytes": 1656,
+      "bytes": 2080,
       "id": "genomic-live-research-20261026-164313",
       "path": "records/genomic-live-research-20261026-164313.json",
-      "sha256": "42894a404e46e2d292696399f92850881ab636ff8f8feaa120a59d138fdb868f",
+      "sha256": "e66a71eb5dee4dc7e6252deb71e3f7787845b727be9fff5f24c759176d42f55e",
       "status": "historical_recorded"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-164449",
       "path": "records/genomic-live-research-20261026-164449.json",
-      "sha256": "7711281ce9ff399593674b189a5a472c7ff452424966d2c4c52030f9aafd9c5a",
+      "sha256": "701c6fdf83d57a3413944203b3f879deb78a6719fd083b30e3847267c5717b05",
       "status": "failed"
     },
     {
-      "bytes": 1914,
+      "bytes": 2338,
       "id": "genomic-live-research-20261026-164653",
       "path": "records/genomic-live-research-20261026-164653.json",
-      "sha256": "ccb8db0efb50fc8d0e29711008a68a714df474311dd366cfc0418c85d073a43b",
+      "sha256": "25d9ce7f786981a013fc5e828baae5a6a289f882368ef316bab8020b3f48a27f",
       "status": "failed"
     },
     {
-      "bytes": 2537,
+      "bytes": 2961,
       "id": "genomic-live-research-20261026-165458",
       "path": "records/genomic-live-research-20261026-165458.json",
-      "sha256": "30c81faddb9ec0c35a627f38a628dfca43e139c96e3fb3c24e991f1efaa8d8c7",
+      "sha256": "6d6f607a396e143ccdcf7fc371d92541ec6127f6283c057b6a76b756f0eb6e46",
       "status": "failed"
     },
     {
-      "bytes": 2731,
+      "bytes": 3157,
       "id": "genomic-manager-control-20261026-153133",
       "path": "records/genomic-manager-control-20261026-153133.json",
-      "sha256": "abe220bf95ecc752e86988955b6f2481feb31f2bd59666b77941d9d43f4e1e76",
+      "sha256": "1ecdc6e8ae882a219e150f2c2b6488dd64a12746913286bf03c786c448d6c9b1",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3095,
+      "bytes": 3526,
       "id": "literature-worker-validation-20261026-223731",
       "path": "records/literature-worker-validation-20261026-223731.json",
-      "sha256": "cb913de9e3dedf3260eb2ece5bd05912e848731c94111d788130ceb180444e0b",
+      "sha256": "2082ae2c4e736caf2a1785657306ec379d1b7eb0c1f14ea29b014839a0bbda90",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3170,
+      "bytes": 3601,
       "id": "literature-worker-validation-20261026-224049",
       "path": "records/literature-worker-validation-20261026-224049.json",
-      "sha256": "5480221e2e0ed3d891f61e6bf01875ec0b596d38a720bc08112980e491ad231a",
+      "sha256": "6744dc12553890db3d365d52515419da66007d8eed5383de9552835647128a35",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3890,
+      "bytes": 4312,
       "id": "long-genomic-search-20261027-072322",
       "path": "records/long-genomic-search-20261027-072322.json",
-      "sha256": "82864c2f10bb65b0cd287681ff657f95cc88bfea7fbe88c3661192bd196d0466",
+      "sha256": "4d9de3a8110ce27d445d884e0e38aa4cdc50ef6440fb7bc7adab804177adc875",
       "status": "historical_recorded"
     },
     {
-      "bytes": 2518,
+      "bytes": 2940,
       "id": "long-genomic-search-20261027-072817",
       "path": "records/long-genomic-search-20261027-072817.json",
-      "sha256": "2688b8a3c2c146a1525a50fb34069b7265a104c5cd90e4b84689fc554fe97844",
+      "sha256": "c5830959a90d164f11c3eb470867d51f8b76a123efc6c697d77435c3a272d2e6",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3224,
+      "bytes": 3646,
       "id": "long-genomic-search-20261027-073319",
       "path": "records/long-genomic-search-20261027-073319.json",
-      "sha256": "cada711ce7cb44dcbf0357c4e95624a0f6b7efce3ae796481b6cc194c3de2226",
+      "sha256": "28d54f2f6a044b838d4c18430a3ba63fdc4059d7aa50e9b4de068ea2f575de16",
       "status": "historical_recorded"
     },
     {
-      "bytes": 6216,
+      "bytes": 6638,
       "id": "long-genomic-search-20261027-074708",
       "path": "records/long-genomic-search-20261027-074708.json",
-      "sha256": "8f09e56e18b6d11bb2378ccc60d287c855237d1a73e72751bf1dfd42a61dcb10",
+      "sha256": "c57c1312e350a7eb3864f652afd17005ff7210117e46c65ad1ff2103279a93c7",
       "status": "completed"
     },
     {
-      "bytes": 2643,
+      "bytes": 3057,
       "id": "long-run-preflight-20261027",
       "path": "records/long-run-preflight-20261027.json",
-      "sha256": "b3d28b8914e11bda2a476841536b30b9333fdf86ca22bc445f1607b357914751",
+      "sha256": "84128f66f8369cc99c4c6a258666bc9b0ff7ca0a6afdb4d3f71773f7cafbc117",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3043,
+      "bytes": 3470,
       "id": "research-tool-validation-20261026-230233",
       "path": "records/research-tool-validation-20261026-230233.json",
-      "sha256": "0a919d772693f32adf5b663c42626563547c1c98f9d218dde3287a50a1662bd5",
+      "sha256": "b409779f7818236e60b6e83fde766519ee74bb948c7c3a05734a2f7d63004bb0",
       "status": "historical_recorded"
     },
     {
-      "bytes": 3114,
+      "bytes": 3541,
       "id": "research-tool-validation-20261026-230702",
       "path": "records/research-tool-validation-20261026-230702.json",
-      "sha256": "0892f30aec81414d7e8181ffa82e3081dd26b93fb028e1f983f5cf025bee9df3",
+      "sha256": "d2ecf5c418a296109aa8686103ed9342d9ff966b69cde041a3110e3e1af1ea4e",
       "status": "historical_recorded"
     },
     {
-      "bytes": 2430,
+      "bytes": 2839,
       "id": "vecoli-screen-20261027",
       "path": "records/vecoli-screen-20261027.json",
-      "sha256": "b7f67aae0fc900b5f7c3b5dd52fe262b2a6d1e476552731e45beb9f09a21c303",
+      "sha256": "3381100beca5db08a2d54a2b210c015e4a2e4b2d6096cd4ba6257b87ae9ef4bb",
       "status": "completed"
     },
     {
-      "bytes": 4698,
+      "bytes": 5117,
       "id": "vecoli-lineage12-20261027-095332",
       "path": "records/vecoli-lineage12-20261027-095332.json",
-      "sha256": "a54c20323b50c9257c95de9b9cb18b03559f82d66a3ede4b2c919db5d724eaca",
+      "sha256": "bca228529cc5b41b21796fa97b11677d2ab9f7dca0ccf779a3b083a5b008aca0",
       "status": "completed"
     },
     {
-      "bytes": 3866,
+      "bytes": 4289,
       "id": "published-genome-benchmarks-20261027",
       "path": "records/published-genome-benchmarks-20261027.json",
-      "sha256": "ccc5a9511c8daf543f9ecb06d5ddefa0ebcc73acfb690814da426add5601eae8",
+      "sha256": "beea83aa049054d34356c9bf05cd1c0364eeecf0eceb0985e729db435b144493",
       "status": "completed_with_model_disagreements"
     },
     {
-      "bytes": 4567,
+      "bytes": 4990,
       "id": "vecoli-published-diagnostic-20261027",
       "path": "records/vecoli-published-diagnostic-20261027.json",
-      "sha256": "85d7a93beed92464968916ae6c4de3b2705a4bbbf460a768a39c7aa7a80b40e1",
+      "sha256": "914881e9bc43fa6d27def1517fb0c49278c4eb61950c44f06d6559371c114074",
       "status": "completed_with_nondivision"
     },
     {
-      "bytes": 39539,
+      "bytes": 39960,
       "id": "literature-ablation-pilot-20261103",
       "path": "records/literature-ablation-pilot-20261103.json",
-      "sha256": "4b485d12840969a38eb1dc6d1e4bfd5bfe43bc50c258a41254606f1a96052077",
+      "sha256": "ab0829b02ae5166c8dd8854d9e4af5a03cb2e7e677202bd1f847056ea4669981",
       "status": "search_complete_validation_pending"
     },
     {
-      "bytes": 4467,
+      "bytes": 4887,
       "id": "literature-ablation-long-20261104",
       "path": "records/literature-ablation-long-20261104.json",
-      "sha256": "9979beabdbdadb918753594310ee8ed92967753ae67dea27a1b7d46c6dd096f9",
+      "sha256": "90bdb354f7fed33563828aafa077d250b49b404506b015bcf1eac451ad933e69",
       "status": "superseded_before_launch"
     },
     {
-      "bytes": 12872,
+      "bytes": 13297,
       "id": "literature-ablation-qwen-long-20261104",
       "path": "records/literature-ablation-qwen-long-20261104.json",
-      "sha256": "580d2a3e240956e9ff705392d94d0849fdd676466cff21bd5f4170d822922f88",
+      "sha256": "69d61a666dd2c2f66138a801843ef9ac7ed4969427577e6d4e639bc811f63bb5",
       "status": "smoke_failed"
     },
     {
-      "bytes": 13058,
+      "bytes": 13483,
       "id": "literature-ablation-kimi-long-20261104",
       "path": "records/literature-ablation-kimi-long-20261104.json",
-      "sha256": "c720058fedecab8e91b045c4caa6b8675c6468fa4bbfeed499a6cdece76e64d7",
+      "sha256": "8438a5971a4e8cde6d68508168158b654bdc96f214e4c6c94fc0cd889dca24dd",
       "status": "smoke_failed"
     },
     {
-      "bytes": 11209,
+      "bytes": 11636,
       "id": "literature-ablation-kimi-ab-fix-20261104",
       "path": "records/literature-ablation-kimi-ab-fix-20261104.json",
-      "sha256": "22ddc1b4af3b7242415e19e74c0b083d5bf64205a83f9124900277919877a01e",
+      "sha256": "ab518bc9a13303e8fbc9a5413a72d97c467d4756c47d0a60d4e643f83c3fad75",
       "status": "smoke_failed"
     },
     {
-      "bytes": 15575,
+      "bytes": 16004,
       "id": "literature-ablation-kimi-ab-tuned-20261104",
       "path": "records/literature-ablation-kimi-ab-tuned-20261104.json",
-      "sha256": "025e0372d2171febd99a81b4ae018c01d9b25647bceccc31f96774198013e8f6",
+      "sha256": "65dd59bba56235ae47c88b157e7e98e33a79f78931430f5e0c2105f6b5344b56",
       "status": "smoke_failed"
     },
     {
-      "bytes": 6045,
+      "bytes": 6473,
       "id": "literature-ablation-kimi-bounded-20261105",
       "path": "records/literature-ablation-kimi-bounded-20261105.json",
-      "sha256": "ca8f3b907e3e63c477b2bd389901fbbe037f81fa2ea5f183a02dd768bb30a893",
+      "sha256": "512e60e3aa8bd17e171c28c50d1b2ea150aa677259c8208e9115520c9ed2bd5f",
       "status": "smoke_complete"
     },
     {
-      "bytes": 9129,
+      "bytes": 9559,
       "id": "literature-ablation-kimi-shortlist-20261105",
       "path": "records/literature-ablation-kimi-shortlist-20261105.json",
-      "sha256": "3e6788735100d6655bac68b86215271d1f124bca3596ff9214abc61be86b0625",
+      "sha256": "3622e624bbdc14529b72436cab3e836a9be1d618634f78b3b88533de1e2dc9dd",
       "status": "failed"
     },
     {
-      "bytes": 53267,
+      "bytes": 53692,
       "id": "literature-ablation-kimi-full-20261105",
       "path": "records/literature-ablation-kimi-full-20261105.json",
-      "sha256": "8510a7ae0c64a0a2e9ed50984d3b08fdb50a458404c9f83c78a1ed11e580db73",
+      "sha256": "1c5ff27900c8152aacb3ed695ce4d4cb124d4967a23021b3974c1623f47d5cae",
       "status": "search_and_validation_complete_with_exceptions"
     },
     {
-      "bytes": 6790,
+      "bytes": 7213,
       "id": "vecoli-kimi-full-diagnostic-20261105",
       "path": "records/vecoli-kimi-full-diagnostic-20261105.json",
-      "sha256": "7749f6dd0b382a9022c3f4dbee758316fae0004b9e3c3289919e23df7cca97df",
+      "sha256": "37380a44f4ba96cbf1bdc30343a1a6387ed3d9c21f6bd2ff6bcad25aa72771b5",
       "status": "failed"
     },
     {
-      "bytes": 85337,
+      "bytes": 85756,
       "id": "vecoli-kimi-20gen-3seed-20261105",
       "path": "records/vecoli-kimi-20gen-3seed-20261105.json",
-      "sha256": "56cb9af6bbdf4a34be787141c3b4b189e50fe725cb935efda234fab11912b723",
+      "sha256": "544678b5d60395e2342c20e488b17efbf757cf7b500ef3f65809cb1e01d3972a",
       "status": "completed_with_exceptions_verified"
     },
     {
-      "bytes": 38635,
+      "bytes": 39068,
       "id": "literature-ablation-kimi-continuation-20261106",
       "path": "records/literature-ablation-kimi-continuation-20261106.json",
-      "sha256": "52a579152603905abfab6948e6fb24f332ebdac32364f53c8cdbed0805aa9265",
+      "sha256": "ae7c8f53004b1bd856fb27f0efe51e952930999c8353929307133a3a00a82f54",
       "status": "search_and_validation_complete_with_exceptions"
     },
     {
-      "bytes": 78415,
+      "bytes": 78847,
       "id": "vecoli-kimi-continuation-20gen-3seed-20261106",
       "path": "records/vecoli-kimi-continuation-20gen-3seed-20261106.json",
-      "sha256": "6f57617084c0a38f14f970ed95cab03b80c5bbf62b138f4bbf3821d2164f4a91",
+      "sha256": "f99236e85227b0e378172f53f95f48becb6fa1b1ff0686db8e326d81c287a39d",
       "status": "completed_with_exceptions_verified"
     },
     {
-      "bytes": 60660,
+      "bytes": 61074,
       "id": "deletion-baselines-20261106",
       "path": "records/deletion-baselines-20261106.json",
-      "sha256": "5f835f13d9b021de18a855c9171c8a8a502b15443744e42bb7a190c055ab69c4",
+      "sha256": "4c00123c6e6a1456185461e3bb263aea51924917a7539888be57ed5781d25b33",
       "status": "completed_verified"
     },
     {
-      "bytes": 35084,
+      "bytes": 35517,
       "id": "vecoli-deletion-baselines-20gen-3seed-20261106",
       "path": "records/vecoli-deletion-baselines-20gen-3seed-20261106.json",
-      "sha256": "1014f2f7109f1e21095df48a41679f1fd6056793a923e0fc383a34f718b2ba06",
+      "sha256": "64b107d951d0f8bf157193d5fad5c844470e60b20c7f4372bd05eb0b9710b86d",
       "status": "completed_verified"
     },
     {
-      "bytes": 182580,
+      "bytes": 182997,
       "id": "search-replication-20261109",
       "path": "records/search-replication-20261109.json",
-      "sha256": "da2471eb103f97b098f2277f13d9a6bc09cfd5baa783715cdc8b85de10b2ba74",
+      "sha256": "165cf93324f29c62f560c85d84647129daec4466514deb1e3b761652df5541b2",
       "status": "completed_with_exceptions_verified"
     },
     {
-      "bytes": 123365,
+      "bytes": 123788,
       "id": "baseline-depth-extension-20261110",
       "path": "records/baseline-depth-extension-20261110.json",
-      "sha256": "0b5c7e24879eb49d98807c9604f454e2fac4b5bb50e9198e6116e020287217eb",
+      "sha256": "8522436cdd8ae060c7956ff8a089bc3f5e2f51e8d2d2390fe229855a91e6e13c",
       "status": "completed_with_user_stopped_searches_verified"
     },
     {
-      "bytes": 99703,
+      "bytes": 100139,
       "id": "vecoli-depth-matched-20261111",
       "path": "records/vecoli-depth-matched-20261111.json",
-      "sha256": "1d04ad0a9eb75e5ca05fe16701988eb54e613aac3de3d4db1e42cf542b409a1e",
+      "sha256": "0b3a64c6bef551dc658d922790e56c5fd4f271bf8fc59814eba0c72b90844933",
       "status": "completed_with_exceptions_verified"
+    },
+    {
+      "bytes": 31930,
+      "id": "finalist-systems-biology-20261112",
+      "path": "records/finalist-systems-biology-20261112.json",
+      "sha256": "1f0592054538f77e7cba75ed51fd4e10d0670063b32e81d3bd071922c11f81ca",
+      "status": "completed_verified"
+    },
+    {
+      "bytes": 109761,
+      "id": "informed-baselines-100-20261116",
+      "path": "records/informed-baselines-100-20261116.json",
+      "sha256": "85db196a82da5dda7dfdb747a87df35abec95adf4709ead0a2d7e7629a7c5b5d",
+      "status": "search_completed_verified"
+    },
+    {
+      "bytes": 839417,
+      "id": "informed-baselines-2000-20261116",
+      "path": "records/informed-baselines-2000-20261116.json",
+      "sha256": "e7537011151a203879c51d464008ddd0f79dc6feeca8bba606ddd6610e95adea",
+      "status": "search_completed_verified"
+    },
+    {
+      "bytes": 710024,
+      "id": "informed-baselines-phase1-20261116",
+      "path": "records/informed-baselines-phase1-20261116.json",
+      "sha256": "85f1191c2f1162541a8d77e64bd542b1d689f12f3e58d1fe296cb2cd320294e5",
+      "status": "completed_verified"
+    },
+    {
+      "bytes": 6673,
+      "id": "rigor-audit-20261116",
+      "path": "records/rigor-audit-20261116.json",
+      "sha256": "9da7ad9673b5fdf10bb6cbfe7736d8a8c6f049190d9cdfc23d365c47c3a53775",
+      "status": "completed_verified"
+    },
+    {
+      "bytes": 9330,
+      "id": "phase2-depth-withheld-20261116",
+      "path": "records/phase2-depth-withheld-20261116.json",
+      "sha256": "54ec0ab5de4d575d92c22da6e95194039265da7ddcf1c6d4179b50bfd300759b",
+      "status": "held_by_user"
+    },
+    {
+      "bytes": 144978,
+      "id": "search-crash-repair-20261116",
+      "path": "records/search-crash-repair-20261116.json",
+      "sha256": "5c1a1c6935cb0a5f9e280cbf082d034855099f531702eebec1838b157b1c116a",
+      "status": "repair_final_results_independently_verified"
+    },
+    {
+      "bytes": 24742,
+      "id": "informed-baselines-phase1-20261116-shard-01",
+      "path": "records/informed-baselines-phase1-20261116-shard-01.json",
+      "sha256": "442231ad75074778dbe26401fe3bd38811554bb20ac2552bd94a56000dfb7723",
+      "status": "search_completed"
+    },
+    {
+      "bytes": 24747,
+      "id": "informed-baselines-phase1-20261116-shard-02",
+      "path": "records/informed-baselines-phase1-20261116-shard-02.json",
+      "sha256": "98af9200e226865e41e76c6c7bdcd848ecffa24cb0464063f756e019b0d33742",
+      "status": "search_completed"
+    },
+    {
+      "bytes": 24748,
+      "id": "informed-baselines-phase1-20261116-shard-03",
+      "path": "records/informed-baselines-phase1-20261116-shard-03.json",
+      "sha256": "79455a7e63201084f7dd48885bcc7c06de06909aa6eb98dc25befb48ec3b98d8",
+      "status": "search_completed"
+    },
+    {
+      "bytes": 20327,
+      "id": "informed-baselines-phase1-20261116-shard-04",
+      "path": "records/informed-baselines-phase1-20261116-shard-04.json",
+      "sha256": "0c07d26a1f3c13cf78af0611f70d44b48a0440dce311cdb90cc231aa17f3c29c",
+      "status": "failed"
+    },
+    {
+      "bytes": 24748,
+      "id": "informed-baselines-phase1-20261116-shard-05",
+      "path": "records/informed-baselines-phase1-20261116-shard-05.json",
+      "sha256": "37a36a46d579b6e4b4d64ef59be8a2ddeb52ee89324e8d521a194dde5b8ffbf3",
+      "status": "search_completed"
+    },
+    {
+      "bytes": 24770,
+      "id": "informed-baselines-phase1-20261116-shard-06",
+      "path": "records/informed-baselines-phase1-20261116-shard-06.json",
+      "sha256": "d103a89e4043086cbdf3d29fb4baec0f0ccfd2ccad4155c167b24f6cfefd7b47",
+      "status": "search_completed"
+    },
+    {
+      "bytes": 20347,
+      "id": "informed-baselines-phase1-20261116-shard-07",
+      "path": "records/informed-baselines-phase1-20261116-shard-07.json",
+      "sha256": "43a3d601b08cee1531e91f394bf7d8ab5e7f4035c6dd2b81c37b893c84827cb7",
+      "status": "failed"
+    },
+    {
+      "bytes": 24769,
+      "id": "informed-baselines-phase1-20261116-shard-08",
+      "path": "records/informed-baselines-phase1-20261116-shard-08.json",
+      "sha256": "c22bddc16ffd9d24fc5bf6794a7d2e6aba7123d336b79db3e6e38ef831dec7ab",
+      "status": "search_completed"
+    },
+    {
+      "bytes": 24769,
+      "id": "informed-baselines-phase1-20261116-shard-09",
+      "path": "records/informed-baselines-phase1-20261116-shard-09.json",
+      "sha256": "f3bdfbf15e95e74e2d4d8694b708d64b66353af861000b79a96574169bfaa8e2",
+      "status": "search_completed"
+    },
+    {
+      "bytes": 256280,
+      "id": "informed-baselines-tail-seed-71-20261116",
+      "path": "records/informed-baselines-tail-seed-71-20261116.json",
+      "sha256": "1dbd6b43cb53d7484557cbfc585f98a4229caa07b2b891db76bde1878330d9a1",
+      "status": "completed_verified"
+    },
+    {
+      "bytes": 285296,
+      "id": "informed-baselines-tail-seed-113-20261116",
+      "path": "records/informed-baselines-tail-seed-113-20261116.json",
+      "sha256": "1b5a13f203804cdf7d09dea4ab33024cb87f20fc12d99729984490a8f76f49e8",
+      "status": "completed_verified"
+    },
+    {
+      "bytes": 94459,
+      "id": "vecoli-informed-baselines-20261116",
+      "path": "records/vecoli-informed-baselines-20261116.json",
+      "sha256": "c362738d91e06caf5ee04b3b4d4315b4a4ff2d3351b78590e2752304750292e5",
+      "status": "completed_verified_resources_removed"
+    },
+    {
+      "bytes": 4481,
+      "id": "data-organization-20261117",
+      "path": "records/data-organization-20261117.json",
+      "sha256": "85b04cf9608748d79126dd98be0bd77817c3a7085467c4cb021caec3da0c2b07",
+      "status": "completed_verified"
+    },
+    {
+      "bytes": 51776,
+      "id": "vecoli-depth-panel-20261117",
+      "path": "records/vecoli-depth-panel-20261117.json",
+      "sha256": "fbdd6f528948a9cba069d1ddf75f2d926cec8078afc593600a154874e8109736",
+      "status": "completed_verified_and_cleaned_up"
+    },
+    {
+      "bytes": 44389,
+      "id": "vecoli-informed-depth-five-20261117",
+      "path": "records/vecoli-informed-depth-five-20261117.json",
+      "sha256": "468d13869a13a55a49057dc86d4600ede31479babe209d44950080bf4d44856d",
+      "status": "completed_verified_resources_removed"
+    },
+    {
+      "bytes": 485,
+      "id": "search-expansion-bedrock-20261201",
+      "path": "records/search-expansion-bedrock-20261201.json",
+      "sha256": "95fbca47d3e88cb95c60499807d3700d16d61dcc33ef8ffd8ea9b8eda0b66b7b",
+      "status": "superseded"
+    },
+    {
+      "bytes": 458,
+      "id": "search-expansion-bedrock-20261201-v2",
+      "path": "records/search-expansion-bedrock-20261201-v2.json",
+      "sha256": "f01ce0cfae247195d62069b1ee2a3d2c1b9655599c181f1e3f8246e8fb8ff460",
+      "status": "superseded"
+    },
+    {
+      "bytes": 458,
+      "id": "search-expansion-bedrock-20261201-v3",
+      "path": "records/search-expansion-bedrock-20261201-v3.json",
+      "sha256": "abd44bdfe42c75c8d90a72e2fe6e9c81b91ac03bade5469b92c1860bf3960a20",
+      "status": "superseded"
+    },
+    {
+      "bytes": 3826,
+      "id": "search-expansion-bedrock-20261201-v4",
+      "path": "records/search-expansion-bedrock-20261201-v4.json",
+      "sha256": "f9eb8802e4256b83c9c364cf556d331ee0925b32e2523e7747f99093c62c14bf",
+      "status": "completed_verified"
+    },
+    {
+      "bytes": 3257,
+      "id": "vecoli-bedrock-expansion-20261201",
+      "path": "records/vecoli-bedrock-expansion-20261201.json",
+      "sha256": "086f06d29feb9369c2fbb072f457597044d7eb4265d4fb5b9d86c39ef4adf816",
+      "status": "completed_verified_resources_removed"
+    },
+    {
+      "bytes": 4828,
+      "id": "vecoli-crash-repair-finalists-20261206",
+      "path": "records/vecoli-crash-repair-finalists-20261206.json",
+      "sha256": "6fcc7cccb6055f30c7ceb0bc67602c538dbeb068fbed50b7b12ea85fb356a954",
+      "status": "completed_verified_resources_removed"
     }
   ],
   "export_schema_version": 1,
   "full_ledger": {
-    "bytes": 1096098,
-    "full_get_verified": true,
-    "sha256": "ffc4c50dd17708ac040ca17c4622f8b7aa5538db6672b6c767ce83f6d4caa751",
-    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-matched-20261111/analysis/ffc4c50dd17708ac040ca17c4622f8b7aa5538db6672b6c767ce83f6d4caa751.json",
-    "verified_at": "2026-11-11T12:40:06.474170+00:00"
+    "bytes": 4340777,
+    "sha256": "7840f54e3d2718ad993d118b162f823311c717690e5fc8e915f11c3b21aa6c86",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/_audit/20261206/experiments-7840f54e3d2718ad993d118b162f823311c717690e5fc8e915f11c3b21aa6c86.json"
   },
   "ledger_metadata": {
     "catalog_corrections": [
@@ -508,6 +702,82 @@
         "reason": "Reconcile stale current-status fields with preserved completion records; frozen protocols and scientific outcomes unchanged"
       }
     ],
+    "data_organization": {
+      "at": "2026-11-13T14:46:36.072647+00:00",
+      "audit": {
+        "bundle_bytes": 9754390315,
+        "bundles_to_copy": 41,
+        "completed_divisions": 1082,
+        "experiments": 66,
+        "ledger_object_references": 727,
+        "ledger_prefix_references": 7,
+        "missing_ledger_references": [],
+        "organized_search_runs": 35,
+        "physical_validation_lineages": 99,
+        "s3_current_bytes": 69085694133,
+        "s3_current_objects": 40987,
+        "size_mismatches": [],
+        "source_inventory_at": "2026-11-13T14:39:15.424312+00:00",
+        "source_ledger_sha256": "41707723f4923cc45ef886837bc5606e61bf3c527966d9be876eb81aa474f65e",
+        "validation_links": 105,
+        "verification_scope": [
+          "All ledger S3 references checked for current presence and declared size.",
+          "Fetched indexes and terminal results checked by full SHA-256 and byte count.",
+          "Copied bundles will be checked using full-object S3 SHA-256.",
+          "Historical unselected payloads and W&B copies are not re-downloaded.",
+          "No scientific executions, public-access changes, deletion or code migration."
+        ]
+      },
+      "catalog": {
+        "bytes": 43117,
+        "sha256": "a18ff611bf571128b47674f00cb0b36663779219e662d867a0d6e1bb1afbc41e",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/catalog.json",
+        "verification": "full_get_sha256"
+      },
+      "execution_location": "Local archival I/O only; scientific remote locations retained in original records",
+      "organizer_source_sha256": "e9108c0d8df0d3e5f8bdcdeab4b9b47e6dc5ba0c338a97017c842c88bbad6640",
+      "original_objects_unchanged": 40987,
+      "pre_organization_ledger": {
+        "bytes": 1129683,
+        "sha256": "41707723f4923cc45ef886837bc5606e61bf3c527966d9be876eb81aa474f65e",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/_audit/20261113/completion/41707723f4923cc45ef886837bc5606e61bf3c527966d9be876eb81aa474f65e.json",
+        "verification": "full_get_sha256"
+      },
+      "prefix": "s3://phd-research-storage-1758274488/yggdrisil/organized/",
+      "receipts": {
+        "local-data-inventory.json.gz": {
+          "bytes": 122316,
+          "sha256": "ae889fe1c4b468d8ba5533e227b1ad2a141d70620b600042fd6e5e55a5e91bbb",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/_audit/20261113/completion/ae889fe1c4b468d8ba5533e227b1ad2a141d70620b600042fd6e5e55a5e91bbb.json.gz",
+          "verification": "full_get_sha256"
+        },
+        "local-inventory-summary.json": {
+          "bytes": 1016,
+          "sha256": "6dca2019aafee837e8c1a73dcc10220f69707cd9d2b9ce34a1c35f094b821fb7",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/_audit/20261113/completion/6dca2019aafee837e8c1a73dcc10220f69707cd9d2b9ce34a1c35f094b821fb7.json",
+          "verification": "full_get_sha256"
+        },
+        "organization-receipt.json": {
+          "bytes": 219689,
+          "sha256": "803e8ea5ba02a7fa0eb23bc975dfb7c535d0eecd8dcaa039cfe43a920bfe0fbb",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/_audit/20261113/completion/803e8ea5ba02a7fa0eb23bc975dfb7c535d0eecd8dcaa039cfe43a920bfe0fbb.json",
+          "verification": "full_get_sha256"
+        },
+        "s3-inventory-after.json.gz": {
+          "bytes": 2846954,
+          "sha256": "ecd18bd8b04ff98613329a44a3437ee2be77a884f7734ef0e47839dda1ed6d44",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/_audit/20261113/completion/ecd18bd8b04ff98613329a44a3437ee2be77a884f7734ef0e47839dda1ed6d44.json.gz",
+          "verification": "full_get_sha256"
+        },
+        "s3-inventory-before.json.gz": {
+          "bytes": 2813882,
+          "sha256": "800b4688ae48eca1cf7cd3276dd663559a7651bb930a2ad9882bae587884a65c",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/_audit/20261113/completion/800b4688ae48eca1cf7cd3276dd663559a7651bb930a2ad9882bae587884a65c.json.gz",
+          "verification": "full_get_sha256"
+        }
+      },
+      "status": "verified"
+    },
     "dependencies": {
       "vecoli": {
         "git_commit": "b2078bd8e226c5d319bb9ddaa10a1f2f1fcfdbbc",
@@ -576,6 +846,20 @@
             }
           }
         }
+      },
+      "cell-systems-benchmark-20261206": {
+        "clean_phase2_survivor_union_deleted": 3443,
+        "paper_provenance_repo": "McClain-Thiel/yggdrisil-paper (data/provenance/campaigns.csv, data/provenance/evaluated_runs.csv)",
+        "phase2_agent_20div_survivors": {
+          "live_literature_search": "6/10",
+          "no_literature": "6/10",
+          "pooled": "16/30",
+          "precomputed_literature_report": "4/10"
+        },
+        "phase2_agent_runs_per_arm": 10,
+        "phase2_agent_runs_total": 30,
+        "solver_recovery_events_agents": 0,
+        "updated_at": "2026-12-06T22:45:00+00:00"
       }
     },
     "schema_version": 1,
@@ -662,6 +946,6 @@
       "progress": "Active experiment controllers run remotely; record remote progress/events and verified S3 checkpoints here.",
       "registry": "This compact catalog stays in Git. Historical local data paths are restore paths after migration; bulk data and complete inventories are in private S3."
     },
-    "updated_at": "2026-11-11T12:40:06.474170+00:00"
+    "updated_at": "2026-12-06T22:45:00+00:00"
   }
 }

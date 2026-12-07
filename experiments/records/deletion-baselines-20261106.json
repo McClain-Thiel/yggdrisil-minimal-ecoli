@@ -655,6 +655,17 @@
     "sha256": "dcb0fa82255eccd3dcb5df406368fbd0f613189e00c3a8d8918fedcb8d65cc88",
     "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/deletion-baselines-20261106/study/completion/dcb0fa82255eccd3dcb5df406368fbd0f613189e00c3a8d8918fedcb8d65cc88.json"
   },
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 578,
+      "sha256": "ce0fe0272d796a6e5d4acb9e340935f41256e581251f5da51d2f0b0bf0a4fdd4",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/deletion-baselines-20261106/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "prepared_at": "2026-11-06T15:27:21.852464+00:00",
   "remote_execution": {
     "deadline_timer": "NEXT                        LEFT LAST                        PASSED UNIT                                 ACTIVATES\nSat 2026-11-07 15:48:07 UTC  23h Fri 2026-11-06 15:48:30 UTC      - yggdrisil-baseline-budget-stop.timer yggdrisil-baseline-budget-stop.service\n\n1 timers listed.\nPass --all to see loaded but inactive timers, too.\n",

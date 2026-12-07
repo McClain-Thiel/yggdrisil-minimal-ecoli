@@ -90,6 +90,17 @@
   "model": "qwen/qwen3.7-flash",
   "monitor_automation_id": "monitor-qwen-genome-continuation",
   "monitor_status": "PAUSED",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 582,
+      "sha256": "cdf05a963bbbd76b416d23ae9f9aa311610a432368c4e035c494ddfda8d49a8d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-qwen-long-20261104/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "preparation": "runs/literature-ablation-long-preparation-20261104/qwen-protocol.json",
   "preservation": "W&B data artifacts plus verified off-instance SQLite backups during execution; freeze all starting inputs and preserve every attempt.",
   "process": "runs/literature-ablation-qwen-deployment-20261104/process.json",

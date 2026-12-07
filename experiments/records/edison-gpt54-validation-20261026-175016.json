@@ -45,6 +45,17 @@
   "id": "edison-gpt54-validation-20261026-175016",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/edison-gpt54-validation-20261026-175016",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 590,
+      "sha256": "1bb235057ef16f8648976c72949eac2ae8105f557266f29b92a130f81752bceb",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/edison-gpt54-validation-20261026-175016/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/edison-gpt54-validation-20261026-175016/summary.json"
   ],

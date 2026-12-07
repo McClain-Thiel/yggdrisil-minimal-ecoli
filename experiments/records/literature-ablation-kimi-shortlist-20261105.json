@@ -82,6 +82,17 @@
   "local_root": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/literature-ablation-kimi-shortlist-20261105/local",
   "long_jobs_launched": false,
   "model_usd": "0.861040752",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 581,
+      "sha256": "5420b4cfa1fb2c4bb22b87c97ade0e29be7999f3fee0905cff86a97c803898fb",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-kimi-shortlist-20261105/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "process": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/literature-ablation-kimi-shortlist-20261105/process.json",
   "protocol": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/literature-ablation-kimi-shortlist-20261105/protocol.json",
   "provider_accounting": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/literature-ablation-kimi-shortlist-20261105/provider-accounting.json",

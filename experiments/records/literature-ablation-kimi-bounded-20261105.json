@@ -61,6 +61,17 @@
   "local_root": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/literature-ablation-kimi-bounded-20261105/local",
   "long_jobs_launched": false,
   "model_usd": "0.489090672",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 587,
+      "sha256": "72c4928b958ef00ea4ac38c58a0553dc46801b5c606424660f9e1b0e1b961b26",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-kimi-bounded-20261105/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "prior_spend_usd": "4.319704344",
   "process": "runs/literature-ablation-kimi-bounded-20261105/process.json",
   "protocol": "runs/literature-ablation-kimi-bounded-20261105/protocol.json",

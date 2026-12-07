@@ -1411,6 +1411,17 @@
     "repaired_at": "2026-11-06T09:25:42.399322+00:00",
     "scientific_changes": false
   },
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 612,
+      "sha256": "aa394ad71f96373c8bc2ffdc0c842a54c3f67de1e66aef10892d5c10e28f12a1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/vecoli-kimi-continuation-20gen-3seed-20261106/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "parent_ids": [
     "literature-ablation-kimi-continuation-20261106",
     "vecoli-kimi-20gen-3seed-20261105"

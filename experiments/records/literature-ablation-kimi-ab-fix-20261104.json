@@ -126,6 +126,17 @@
   "launched_at": "2026-11-04T18:21:29.802699+00:00",
   "long_jobs_launched": false,
   "model": "moonshotai/kimi-k3.1-pro",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 584,
+      "sha256": "4abaa6cb2418cc4093f235f8ff9631a7173736aefe15d99e6c64e5d0c137a59f",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-kimi-ab-fix-20261104/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "process": "runs/literature-ablation-kimi-ab-fix-20261104/process.json",
   "provider_accounting": "runs/literature-ablation-kimi-ab-fix-20261104/provider-accounting.json",
   "purpose": "Live A/B smoke regression after tool budget and batch inspection fixes; no long launch.",

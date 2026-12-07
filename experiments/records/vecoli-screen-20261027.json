@@ -10,6 +10,17 @@
   "id": "vecoli-screen-20261027",
   "kind": "whole_cell_validation",
   "local_root": "runs/long-genomic-search-20261027-074708/vecoli-validation",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 563,
+      "sha256": "a6d651e048b36d092cce38e791989a0ab9eb965fa1ac6472d714b9eef2c7b9b9",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/vecoli-screen-20261027/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "parent_ids": [
     "long-genomic-search-20261027-074708"
   ],

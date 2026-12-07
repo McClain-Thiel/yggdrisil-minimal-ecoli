@@ -18,6 +18,17 @@
   "id": "long-run-preflight-20261027",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/long-run-preflight-20261027",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 578,
+      "sha256": "d81759dff547f930055b9a0096bc5799b5e4d1a29913d85915cfdd4363c87e1e",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/long-run-preflight-20261027/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/long-run-preflight-20261027/MS56_Park_2014_supplement.json",
     "runs/long-run-preflight-20261027/budget-check-progress.json",

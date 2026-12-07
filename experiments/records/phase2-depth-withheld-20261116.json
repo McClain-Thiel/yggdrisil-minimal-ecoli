@@ -1,0 +1,217 @@
+{
+  "agent_runs": 60,
+  "artifacts": {
+    "preparation/inputs/dossier.json": {
+      "bytes": 8036,
+      "sha256": "1dce81273ab395e3e7fedba6fa4a93ba5f58c774aeaf62d780c47aa4d67dc252",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/1dce81273ab395e3e7fedba6fa4a93ba5f58c774aeaf62d780c47aa4d67dc252/dossier.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "preparation/inputs/starting-genotype.json": {
+      "bytes": 13635,
+      "sha256": "1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2/starting-genotype.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "preparation/jobs.json": {
+      "bytes": 127659,
+      "sha256": "f66cf619a5aeffb074dd39f697fdf3e19a667d88909869dea631c44453d3834d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/f66cf619a5aeffb074dd39f697fdf3e19a667d88909869dea631c44453d3834d/jobs.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "preparation/manifest.json": {
+      "bytes": 1663,
+      "sha256": "9b18f6948d3d30301eedca6afcb8edf0a6c86ededce252abcf4c6d517e975dcf",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/9b18f6948d3d30301eedca6afcb8edf0a6c86ededce252abcf4c6d517e975dcf/manifest.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "preparation/protocol.json": {
+      "bytes": 12389,
+      "sha256": "d6c8a9eb0db1a57e1f7b130ea62f7cc4760a13d7fb4d9498c7636aaa43ec1e18",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/d6c8a9eb0db1a57e1f7b130ea62f7cc4760a13d7fb4d9498c7636aaa43ec1e18/protocol.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "preparation/source-manifest.json": {
+      "bytes": 12492,
+      "sha256": "d8b9b4748af3deb7588e70826e8fa77dd5e30bfa75d4151768c13190042bd6a0",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/d8b9b4748af3deb7588e70826e8fa77dd5e30bfa75d4151768c13190042bd6a0/source-manifest.json",
+      "verification": "full_s3_get_sha256"
+    }
+  },
+  "authorization": {
+    "approved_total_usd": null,
+    "paid_launch": false,
+    "preparation": true
+  },
+  "baseline_runs": 40,
+  "budget_proposal": {
+    "agent_runs": 60,
+    "approved_total_usd": null,
+    "compute_storage_transfer_estimate_usd": null,
+    "currency": "USD",
+    "maximum_candidate_cell_cycles": 30000,
+    "maximum_candidate_lineages": 1500,
+    "maximum_search_candidates": 86000,
+    "minimum_control_lineages_per_batch": 6,
+    "model_per_run_cap_usd": 30,
+    "note": "Ceilings, not a price estimate. Price and approve search and stratum validation separately; deduplication/missing strata reduce actual validation count.",
+    "total_model_cap_usd": 1800
+  },
+  "execution": {
+    "instance_id": null,
+    "launched": false,
+    "platform": "remote_linux_only",
+    "remote_location": null
+  },
+  "hold_reason": "User requested repairing existing runs first and explicitly deferred the 60-agent-search matrix.",
+  "id": "phase2-depth-withheld-20261116",
+  "kind": "prospective_depth_withheld_v1",
+  "launch_requirements": [
+    "Approve current model, compute, storage and transfer costs with absolute deadlines; no historical approval is reusable.",
+    "Freeze deployed source and dependencies on remote Linux, verify scientific inputs and root-retained-module count, and complete synthetic smoke/backup tests there.",
+    "Use run_search_replication with the Phase 2 protocol and a new study-specific approval. Enforce per-job candidate limits, fresh memories, shared invocation budgets, model-key caps, and provider routing.",
+    "Hash and verify the identical frozen dossier for every literature arm; allow Choe retrieval as explicitly requested and archive actual retrieved evidence.",
+    "Freeze all terminal stratum selections before new whole-cell validation. Cost the actual deduplicated panel and obtain validation approval."
+  ],
+  "local_root": "runs/phase2-depth-withheld-20261116-v2",
+  "masking": {
+    "dossier_shared_across_masked_and_unmasked_literature_arms": true,
+    "hidden": [
+      "classification",
+      "coverage",
+      "condition_disagreement",
+      "evidence_conflict",
+      "lb_call_raw",
+      "lb_ecipkm",
+      "m9_call_raw",
+      "m9_ecipkm",
+      "essentiality evaluator feedback"
+    ],
+    "interpretation": "Withhold direct access to the local Choe table. Literature, the unchanged dossier and pretrained knowledge may reveal the same evidence. This is not exclusion of the Choe study or a faithful non-model-organism simulation; the fixed root and models were already chosen with prior evidence.",
+    "live_choe_retrieval_allowed": true,
+    "retain_ground_truth_in_graph": true,
+    "scope": "local_annotations_only",
+    "surfaces": [
+      "gene inspection and previews",
+      "bundle analysis",
+      "get_state",
+      "explorer prompts",
+      "navigator recent states",
+      "navigator worker reports",
+      "open-set priority and sibling feedback"
+    ]
+  },
+  "methods": [
+    "no_retrieval",
+    "frozen_dossier",
+    "adaptive_literature",
+    "masked_no_retrieval",
+    "masked_frozen_dossier",
+    "masked_adaptive_literature",
+    "greedy_block",
+    "greedy_block_annotated_safe",
+    "minesweeper_blind",
+    "minesweeper_m9_nonessential"
+  ],
+  "publication_receipt": {
+    "bytes": 5835,
+    "sha256": "306a73f2a383f0e7326b5b47bbb9ebc78b869599975a473ee5707b64e7107005",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/verification/306a73f2a383f0e7326b5b47bbb9ebc78b869599975a473ee5707b64e7107005/publication-receipt.json",
+    "verification": "full_s3_get_sha256"
+  },
+  "remote_entrypoint": "python -m scripts.run_search_replication --bundle <remote-bundle> --repo-root <remote-application> --job-index <0..99>",
+  "search_runs": 100,
+  "search_seeds": [
+    103,
+    227,
+    349,
+    461,
+    587,
+    701,
+    809,
+    911,
+    1013,
+    1117
+  ],
+  "selection": {
+    "deduplicate_by": "state_id",
+    "freeze_all_before_validation": true,
+    "keep_missing_search_strata": true,
+    "order": [
+      "deletions_desc",
+      "fba_growth_desc",
+      "state_id_asc"
+    ],
+    "replacement_after_validation": false,
+    "strata": [
+      {
+        "label": "1250",
+        "lower_inclusive": 1200,
+        "upper_inclusive": 1299
+      },
+      {
+        "label": "1500",
+        "lower_inclusive": 1450,
+        "upper_inclusive": 1549
+      },
+      {
+        "label": "1750",
+        "lower_inclusive": 1700,
+        "upper_inclusive": 1799
+      },
+      {
+        "label": "2000",
+        "lower_inclusive": 1950,
+        "upper_inclusive": 2049
+      },
+      {
+        "label": "2150+",
+        "lower_inclusive": 2150,
+        "upper_inclusive": null
+      }
+    ]
+  },
+  "selection_entrypoint": "python -m scripts.select_depth_strata --bundle <remote-bundle> --output <new-selection.json>",
+  "source_freeze": {
+    "deployment_verified": false,
+    "files": 103
+  },
+  "status": "held_by_user",
+  "superseded_preparation": {
+    "artifacts": {
+      "preparation/inputs/starting-genotype.json": {
+        "bytes": 13635,
+        "sha256": "1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2/starting-genotype.json",
+        "verification": "full_s3_get_sha256"
+      },
+      "preparation/jobs.json": {
+        "bytes": 124299,
+        "sha256": "788edc8fd6149552e871af7cff363a0e40d29b782dc0f4b90f01ffcad9cbe05d",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/788edc8fd6149552e871af7cff363a0e40d29b782dc0f4b90f01ffcad9cbe05d/jobs.json",
+        "verification": "full_s3_get_sha256"
+      },
+      "preparation/manifest.json": {
+        "bytes": 1465,
+        "sha256": "e7981fa0193f2a6afb2af44eda7537fddacb7f353dcd6357551b68e88ed07650",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/e7981fa0193f2a6afb2af44eda7537fddacb7f353dcd6357551b68e88ed07650/manifest.json",
+        "verification": "full_s3_get_sha256"
+      },
+      "preparation/protocol.json": {
+        "bytes": 12431,
+        "sha256": "a41d47efebd631760ec4ec12a50f35c5b744ad99e7d8e27ecea3f38481c068ef",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/a41d47efebd631760ec4ec12a50f35c5b744ad99e7d8e27ecea3f38481c068ef/protocol.json",
+        "verification": "full_s3_get_sha256"
+      }
+    },
+    "local_root": "runs/phase2-depth-withheld-20261116",
+    "status": "preserved_draft_before_runner_integration"
+  },
+  "wandb": {
+    "artifact": "mcclain/yggdrisil/rigor-audit-20261116-data:v0",
+    "files": 13,
+    "run_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/rigor-audit-20261116",
+    "verification": "uncached_download_sha256",
+    "verified_at": "2026-11-16T16:56:32.742926+00:00"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "approval": {
+    "authorized_start_unix": 1796138759.0814006,
+    "billing_source": "AWS Activate - Pillar VC credits (Bedrock Flex tier)",
+    "experiment_id": "search-expansion-bedrock-20261201-v4",
+    "infrastructure_reserve_usd": 50.0,
+    "instance_id": "i-0cda00ffb3cacfc12",
+    "instance_name": "g6-big2",
+    "instance_type": "g6.4xlarge",
+    "manifest_sha256": "dacfb9a8719155bbfe0c8dc879d402d388ad13c63db603aedd37185f86a892a1",
+    "max_concurrent_jobs": 4,
+    "maximum_model_spend_usd": 450.0,
+    "model_calls_allowed": true,
+    "paid_launch": true,
+    "per_agent_model_cap_usd": 30.0,
+    "preflight_sha256": "a02109f3a23916c1ec746554be1c381ad1b3cf7ad908891c0fb4c239f25bc847",
+    "protocol_sha256": "d770a2adf886b2e08806a48df464e35a8790db2e4d51e05cb25861c0b92dfd81",
+    "region": "us-east-1",
+    "runtime_manifest_sha256": "65b98529dae7af0cc415842b8684dc953c542f741ba2a5bae571722074a32a8f",
+    "science_deadline_unix": 1796311564.0814006,
+    "science_dispatch_ready": true,
+    "shutdown_on_exit": false,
+    "stop_deadline_unix": 1796318764.0814006,
+    "study_kind": "agent_bedrock_expansion_v1",
+    "total_cap_usd": 500.0,
+    "user_authorization": "User explicitly approved kicking off 5 additional runs per agent (15 Bedrock Kimi K3.1 runs) on g6-big with full S3 and W&B verified backups and spend tracking."
+  },
+  "artifacts": {
+    "final_catalog_archive": {
+      "bytes": 191649,
+      "sha256": "415b7f8a980f3bf60f8bd76d787f0c07bddf3f2296adeda38b680c9e640476b8",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-expansion-bedrock-20261201-v4/search-expansion-bedrock-20261201-v4-study/final-catalog/415b7f8a980f3bf60f8bd76d787f0c07bddf3f2296adeda38b680c9e640476b8.tar.gz"
+    },
+    "final_catalog_manifest": {
+      "bytes": 722,
+      "sha256": "0729dc2d87ad666c6ce4639ac11a008ded9c78919aebc2e62bb5930fe8484cd6",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-expansion-bedrock-20261201-v4/search-expansion-bedrock-20261201-v4-study/final-catalog/0729dc2d87ad666c6ce4639ac11a008ded9c78919aebc2e62bb5930fe8484cd6.json"
+    },
+    "nominations_archive": {
+      "bytes": 161488,
+      "sha256": "094ede28df4f106be035d059f796be1ff82423aafa5fcc9bfd4bd8f8242de1de",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-expansion-bedrock-20261201-v4/search-expansion-bedrock-20261201-v4-study/nominations/094ede28df4f106be035d059f796be1ff82423aafa5fcc9bfd4bd8f8242de1de.tar.gz"
+    },
+    "search_final_summary": {
+      "bytes": 146474,
+      "sha256": "11e20ba7206064a4960a4c754a9a17f6bc332499e3b44e0ee208245ce59f1f4d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-expansion-bedrock-20261201-v4/search-expansion-bedrock-20261201-v4-study/search-final/11e20ba7206064a4960a4c754a9a17f6bc332499e3b44e0ee208245ce59f1f4d.json"
+    }
+  },
+  "batch": "exp5",
+  "completed_at": "2026-12-01T19:06:34+00:00",
+  "configurations": [
+    "no_retrieval",
+    "frozen_dossier",
+    "adaptive_literature"
+  ],
+  "created_at": "2026-12-01T15:45:00+00:00",
+  "host": {
+    "instance_id": "i-0cda00ffb3cacfc12",
+    "instance_type": "g6.4xlarge",
+    "shutdown_policy": "shared_retained"
+  },
+  "id": "search-expansion-bedrock-20261201-v4",
+  "kind": "phase2_agent_search_expansion",
+  "model": "global.moonshotai.kimi-k3.1",
+  "n_runs": 15,
+  "prompt_version": 23,
+  "provider": "Amazon Bedrock (Flex tier, us-east-1, reasoning_effort=low)",
+  "s3_prefix": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-expansion-bedrock-20261201-v4/",
+  "seeds": [
+    701,
+    809,
+    911,
+    1013,
+    1117
+  ],
+  "status": "completed_verified",
+  "wandb_run_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-expansion-bedrock-20261201-v4-study"
+}

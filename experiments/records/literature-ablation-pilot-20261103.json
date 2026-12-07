@@ -195,6 +195,17 @@
     "notify": "completion, failure or actionable stall",
     "status": "deleted_on_completion"
   },
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 600,
+      "sha256": "72db0253df0b19015bfb165b131eac06bfa90a182619f10417b9f414eeb04771",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-pilot-20261103/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "parent_experiment_ids": [
     "published-genome-benchmarks-20261027",
     "edison-comparison-20261026-173024"

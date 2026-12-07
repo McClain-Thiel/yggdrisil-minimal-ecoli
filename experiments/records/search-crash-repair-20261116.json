@@ -1,0 +1,2372 @@
+{
+  "artifacts": {
+    "bundle-verification.json": {
+      "bytes": 497,
+      "sha256": "6eea3d36588d98e58bb0bde8ae3969a06a12ba09f83ea71a6cc3ed29c20edb5f",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/6eea3d36588d98e58bb0bde8ae3969a06a12ba09f83ea71a6cc3ed29c20edb5f.json"
+    },
+    "bundle/inputs/dossier.json": {
+      "bytes": 8036,
+      "sha256": "1dce81273ab395e3e7fedba6fa4a93ba5f58c774aeaf62d780c47aa4d67dc252",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1dce81273ab395e3e7fedba6fa4a93ba5f58c774aeaf62d780c47aa4d67dc252.json"
+    },
+    "bundle/inputs/starting-genotype.json": {
+      "bytes": 13635,
+      "sha256": "1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2.json"
+    },
+    "bundle/jobs.json": {
+      "bytes": 40647,
+      "sha256": "732517dda7794f48929110686a9efbac7649fda393711941bdafcc8d1529d76d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/732517dda7794f48929110686a9efbac7649fda393711941bdafcc8d1529d76d.json"
+    },
+    "bundle/manifest.json": {
+      "bytes": 906,
+      "sha256": "78d57107fa490c034c6480d0f9044be049fbbe7c30458cbf398f3402e1100b32",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/78d57107fa490c034c6480d0f9044be049fbbe7c30458cbf398f3402e1100b32.json"
+    },
+    "bundle/original-nominations.json": {
+      "bytes": 1477375,
+      "sha256": "ddb1eb0233e5a918c402db26bcb8c1d2f4844b850dfde337b56f92af4892b1a5",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/ddb1eb0233e5a918c402db26bcb8c1d2f4844b850dfde337b56f92af4892b1a5.json"
+    },
+    "bundle/parent-jobs.json": {
+      "bytes": 32398,
+      "sha256": "48f4902bba26fe6526706e961b62477e0472674d6eb3ff4327b32d2d8096b8db",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/48f4902bba26fe6526706e961b62477e0472674d6eb3ff4327b32d2d8096b8db.json"
+    },
+    "bundle/parent-protocol.json": {
+      "bytes": 13763,
+      "sha256": "b124207d0719256a57e41f30270f33ef36c250b7be3fd11dbb01e6d6257b7740",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/b124207d0719256a57e41f30270f33ef36c250b7be3fd11dbb01e6d6257b7740.json"
+    },
+    "bundle/protocol.json": {
+      "bytes": 49907,
+      "sha256": "47177a8b1ea38e9b832ad588dbaa129e551fe793cce60aef5de4c6aa26015baa",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/47177a8b1ea38e9b832ad588dbaa129e551fe793cce60aef5de4c6aa26015baa.json"
+    },
+    "bundle/runtime-manifest.json": {
+      "bytes": 30901,
+      "sha256": "f93d3e0ff93aab455efbe7c5e3d52c143ade4be4e3c46b067c4aa2551d8f815c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/f93d3e0ff93aab455efbe7c5e3d52c143ade4be4e3c46b067c4aa2551d8f815c.json"
+    },
+    "bundle/source-manifest.json": {
+      "bytes": 19521,
+      "sha256": "61e8e6803a5df960f14a4d8d170a68ad835c7f9b58b781fe3d38d3edf377ea86",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/61e8e6803a5df960f14a4d8d170a68ad835c7f9b58b781fe3d38d3edf377ea86.json"
+    },
+    "cached-plan-verification.json": {
+      "bytes": 516,
+      "sha256": "1b0bf9eee367c21d87e81004738765865b48e989715d76ae0b2114eb144dcad5",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1b0bf9eee367c21d87e81004738765865b48e989715d76ae0b2114eb144dcad5.json"
+    },
+    "cost-approval.json": {
+      "bytes": 495,
+      "sha256": "62f1ded1c70341954257996f4fa6d003a4ac73f7c0d030d3cab7c91a850dc65d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/62f1ded1c70341954257996f4fa6d003a4ac73f7c0d030d3cab7c91a850dc65d.json"
+    },
+    "frozen-runtime-tests.log": {
+      "bytes": 850,
+      "sha256": "f6ae4f3d0cf13358fa831ef5333aba19e3fa0d13c3c747f1b32efbfbb5c2a51c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/f6ae4f3d0cf13358fa831ef5333aba19e3fa0d13c3c747f1b32efbfbb5c2a51c.log"
+    },
+    "validation-exception-review.json": {
+      "bytes": 10406,
+      "sha256": "8d252a038ed1446f77272bac4715110a47a56496a0cfdc76425c4aa37b2b6ec5",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/8d252a038ed1446f77272bac4715110a47a56496a0cfdc76425c4aa37b2b6ec5.json"
+    }
+  },
+  "authorization": {
+    "approved_at": "2026-11-16T17:47:06.322826+00:00",
+    "approved_total_usd": 85,
+    "credential_status": "User will sign in to OpenRouter; dedicated scoped keys not yet created",
+    "experiment_id": "search-crash-repair-20261116",
+    "launched": false,
+    "paid_launch": true,
+    "user_authorization": "User explicitly answered: Approve repair-only $85 cap. Three interrupted historical searches only; expected $55-70, maximum $85 including compute; no Phase 2 matrix or whole-cell simulations."
+  },
+  "comparison_after_attempt_2": {
+    "bytes": 118957,
+    "sha256": "ca5c20b379ccc895e569d776380cf08eab3f5e2ee1a6e2714a4dcd9a30c98f06",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/ca5c20b379ccc895e569d776380cf08eab3f5e2ee1a6e2714a4dcd9a30c98f06.json"
+  },
+  "comparison_final": {
+    "bytes": 117525,
+    "sha256": "e248bd566ea44fd64035b14a626d59b49dc67a7b390a8b94aae89dafe638b4fb",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e248bd566ea44fd64035b14a626d59b49dc67a7b390a8b94aae89dafe638b4fb.json"
+  },
+  "credential_approval": {
+    "approved_at": "2026-11-16T18:24:49.658503+00:00",
+    "expiry": "One day after creation",
+    "limits_usd": [
+      18.55,
+      29.34,
+      23.62
+    ],
+    "reset": null,
+    "scoped_model_keys": 3,
+    "transfer": "Only these scoped model keys and W&B tracking credential to the dedicated search-crash-repair-20261116 Linux worker over encrypted SSH; excluded from all data archives.",
+    "user_authorization": "Approve scoped keys and transfer"
+  },
+  "deployed_bundle": "runs/search-crash-repair-20261116/remote-launch/bundle",
+  "execution": {
+    "active_attempt": null,
+    "active_attempts": [],
+    "active_model_calls": false,
+    "active_remote_root": "/home/ubuntu/search-crash-repair-20261116-attempt-4",
+    "approved_at": "2026-11-16T17:47:06.322826+00:00",
+    "authorized_start_unix": 1794853520.0,
+    "cleanup_launcher": {
+      "pid": 5944,
+      "started_at_unix": 1794854106.3433785
+    },
+    "cleanup_status": "dedicated_worker_and_volume_removed_after_verified_backups",
+    "current_public_ip": "3.84.220.210",
+    "experiment_id": "search-crash-repair-20261116",
+    "final_cleanup": {
+      "attached_network_interfaces": 0,
+      "audit_sha256": "2d219013365aa00346b2bad11709d4f61019d4ec43d206d6afba3b22d3a8ee83",
+      "checked_at": "2026-11-17T00:07:06.312160+00:00",
+      "data_verified_before_teardown": true,
+      "dedicated_volume_absent": true,
+      "final_archives": [
+        {
+          "bytes": 14544227,
+          "sha256": "110531c4d5f4c77343fb512564dfaf4c0460e2e2c2b461d20721e35667bd9f61",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-3-study/search-final/110531c4d5f4c77343fb512564dfaf4c0460e2e2c2b461d20721e35667bd9f61.tar.gz"
+        },
+        {
+          "bytes": 5436058,
+          "sha256": "efbac21b7a57f29d84649ecee9d3fc37be9e340aab3bd619d14437f111945ecf",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-4-study/search-final/efbac21b7a57f29d84649ecee9d3fc37be9e340aab3bd619d14437f111945ecf.tar.gz"
+        }
+      ],
+      "instance_id": "i-0a47aa55e14c40a29",
+      "shared_instances_modified": false,
+      "shared_instances_read_only_observation": {
+        "i-0cda00ffb3cacfc12": "running"
+      },
+      "state": "terminated",
+      "state_before_cleanup_check": "stopped",
+      "verified_at_unix": 1794874026.312157,
+      "volume_id": "vol-0d50408cd1e72a6fb"
+    },
+    "hourly_usd": 0.4032,
+    "instance_id": "i-0a47aa55e14c40a29",
+    "instance_type": "m7i.2xlarge",
+    "last_attempt": 4,
+    "launch_time": "2026-11-16T18:25:21+00:00",
+    "launched": true,
+    "launcher": {
+      "instance_id": "i-0a47aa55e14c40a29",
+      "pid": 5943,
+      "remote_root": "/home/ubuntu/search-crash-repair-20261116",
+      "start_ticks": "57936",
+      "started_at_unix": 1794854106.3428335
+    },
+    "manifest_sha256": "741d1870b039b65a6aebd4cda70d36ad86c39a8dffb5d5be7fb265c812180797",
+    "max_concurrent_jobs": 3,
+    "maximum_new_model_usd": "71.51",
+    "model_calls_allowed": true,
+    "nonmodel_cap_usd": 13.49,
+    "paid_launch": true,
+    "platform": "remote_linux_only",
+    "preflight_sha256": "eade962f9ed539d86a8c5edb9c05457ab44c3d0b3060926aca8a91a565fe4c96",
+    "protocol_sha256": "08d37ddf3a68c74644ae9bed4b82d4699df93e34042cdbdba813d596803752e1",
+    "public_ip": "44.211.253.199",
+    "region": "us-east-1",
+    "remote_location": "/home/ubuntu/search-crash-repair-20261116",
+    "remote_root": "/home/ubuntu/search-crash-repair-20261116",
+    "runtime_manifest_sha256": "708fb5a00f400a554a246a5d935b4af2539159ed5e403e662a9292f3c347d769",
+    "science_deadline_unix": 1794889520.0,
+    "science_dispatch_ready": false,
+    "scientific_dispatch_started": true,
+    "shared_instances_untouched": [
+      "i-0cda00ffb3cacfc12",
+      "i-0b4fcbdaf665cf652"
+    ],
+    "state": "terminated",
+    "stop_deadline_unix": 1794896720.0,
+    "total_cap_usd": 85,
+    "user_authorization": "User explicitly answered: Approve repair-only $85 cap. Three interrupted historical searches only; expected $55-70, maximum $85 including compute; no Phase 2 matrix or whole-cell simulations.",
+    "verification_status": "remote_preflight_passed",
+    "volume_id": "vol-0d50408cd1e72a6fb",
+    "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-study",
+    "whole_cell_validation_authorized": false
+  },
+  "final_cost_accounting": {
+    "all_failed_attempt_model_charges_included": true,
+    "all_in_total_is_final_invoice": false,
+    "approved_all_in_cap_usd": 85,
+    "checked_at": "2026-11-17T00:07:06.312160+00:00",
+    "compute_usd_upper_bound": "2.29670696157455448000",
+    "historical_model_spending_excluded": true,
+    "infrastructure_accounting": "Compute upper bound includes stopped intervals and time until this verification. Storage, networking and request charges remain pending provider billing within the approved non-model reserve.",
+    "instance_hourly_usd": "0.4032",
+    "model_cap_usd": "71.51",
+    "model_plus_compute_usd_upper_bound": "40.40082848157455448000",
+    "nonmodel_reserve_usd": 13.49,
+    "prior_attempt_model_spend_usd": [
+      "2.0259035",
+      "14.77827752",
+      "12.80193400",
+      "8.4980065"
+    ],
+    "settled_repair_model_usd": "38.10412152",
+    "worker_elapsed_hours_upper_bound": "5.6961978213654625"
+  },
+  "final_results_publication": {
+    "artifacts": {
+      "attempt-3-audit.json": {
+        "bytes": 135598,
+        "sha256": "3bce1abf371e6a8fae469164870900f7380e63949c8cc3050c7fba35269b15db",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/3bce1abf371e6a8fae469164870900f7380e63949c8cc3050c7fba35269b15db.json"
+      },
+      "attempt-3-final-index.json": {
+        "bytes": 25216,
+        "sha256": "d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304.json"
+      },
+      "attempt-3-final-verification.json": {
+        "bytes": 815,
+        "sha256": "6ed6f01793be68d863db64343ca158d7f5b78ced23245c386d51a1cf3a45a151",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/6ed6f01793be68d863db64343ca158d7f5b78ced23245c386d51a1cf3a45a151.json"
+      },
+      "attempt-3-terminal-state.json": {
+        "bytes": 35817,
+        "sha256": "e6cf692c9eb91d24f32f97d70df24891e231da6b03d58cf94cb139a5ff098ea6",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e6cf692c9eb91d24f32f97d70df24891e231da6b03d58cf94cb139a5ff098ea6.json"
+      },
+      "attempt-4-audit.json": {
+        "bytes": 47999,
+        "sha256": "6c2e33e383e32da326b121929feb2e12a5c4ae1b9e0d828620af49cc2954e436",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/6c2e33e383e32da326b121929feb2e12a5c4ae1b9e0d828620af49cc2954e436.json"
+      },
+      "attempt-4-final-index.json": {
+        "bytes": 11190,
+        "sha256": "877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75.json"
+      },
+      "attempt-4-final-verification.json": {
+        "bytes": 813,
+        "sha256": "ab579129d72320fbab66853d31a0f5a41bb07b504465e0a874cf0d36d86daf76",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ab579129d72320fbab66853d31a0f5a41bb07b504465e0a874cf0d36d86daf76.json"
+      },
+      "attempt-4-launch-export-status.json": {
+        "bytes": 639,
+        "sha256": "f2eb512be477e53dedaa86c26276c66f3f30a39ca1093febcb206c761b9f77bd",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/f2eb512be477e53dedaa86c26276c66f3f30a39ca1093febcb206c761b9f77bd.json"
+      },
+      "attempt-4-parent-audit.json": {
+        "bytes": 20630,
+        "sha256": "e0077c79ad6b01a55fb0b8b4350e6b7563385641d09053f6236e804101798c9c",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e0077c79ad6b01a55fb0b8b4350e6b7563385641d09053f6236e804101798c9c.json"
+      },
+      "attempt-4-terminal-state.json": {
+        "bytes": 17461,
+        "sha256": "909b8ba75ccf25f060f4e1935965f7672220da65d7bed350d6d4f643d570fa12",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/909b8ba75ccf25f060f4e1935965f7672220da65d7bed350d6d4f643d570fa12.json"
+      },
+      "comparison/checkpoints.csv": {
+        "bytes": 14406,
+        "sha256": "58b42341897f889fba4390e951407573d59cf8797e1f49e52de7c12868b48d28",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/58b42341897f889fba4390e951407573d59cf8797e1f49e52de7c12868b48d28.csv"
+      },
+      "comparison/comparison.json": {
+        "bytes": 117525,
+        "sha256": "e248bd566ea44fd64035b14a626d59b49dc67a7b390a8b94aae89dafe638b4fb",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e248bd566ea44fd64035b14a626d59b49dc67a7b390a8b94aae89dafe638b4fb.json"
+      },
+      "comparison/depth-attainment.png": {
+        "bytes": 197904,
+        "sha256": "ce37e1c87d9da066fffed76ede8812fec756d86b8ab101af178ce2393afb10a8",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ce37e1c87d9da066fffed76ede8812fec756d86b8ab101af178ce2393afb10a8.png"
+      },
+      "comparison/depth-selection-with-continuations.json": {
+        "bytes": 8702339,
+        "sha256": "5b97713242d62919a8181772a2ee5abd4beeea2dfb569e1992e0d64dccb120fd",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/5b97713242d62919a8181772a2ee5abd4beeea2dfb569e1992e0d64dccb120fd.json"
+      },
+      "comparison/depth-selection.json": {
+        "bytes": 2959318,
+        "sha256": "4502573c5245534bc36db7ef63997a5de932ac75754d4df34da96186b565b708",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/4502573c5245534bc36db7ef63997a5de932ac75754d4df34da96186b565b708.json"
+      },
+      "comparison/fixed-budget.csv": {
+        "bytes": 1516,
+        "sha256": "ef8cae04a5a190a10acba6a88f33b7e16aecb3550de8d882c84df1803d7a81b8",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ef8cae04a5a190a10acba6a88f33b7e16aecb3550de8d882c84df1803d7a81b8.csv"
+      },
+      "comparison/recovery-diagnostics.json": {
+        "bytes": 6084,
+        "sha256": "546c7173ea7b138c09c98e40b08bdc83c8ad77d8739ccd46dcc38bb2b5d357da",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/546c7173ea7b138c09c98e40b08bdc83c8ad77d8739ccd46dcc38bb2b5d357da.json"
+      },
+      "comparison/searches.csv": {
+        "bytes": 29432,
+        "sha256": "c39b0235370a1e33fc39fc5c9b66f9181f4b4e6a32f9183ac5dd1d8f89340350",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/c39b0235370a1e33fc39fc5c9b66f9181f4b4e6a32f9183ac5dd1d8f89340350.csv"
+      },
+      "continuation-depth-selection-reference.json": {
+        "bytes": 344,
+        "sha256": "3644f28ad1b177995e95dd73998e8086361c37e970a04304d518c83208809ae5",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/3644f28ad1b177995e95dd73998e8086361c37e970a04304d518c83208809ae5.json"
+      },
+      "coordinated-shutdown-events.jsonl": {
+        "bytes": 405,
+        "sha256": "400817dd178dd8d8f3ffaf8ea75f6279247c70381102d08c2695191647766b39",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/400817dd178dd8d8f3ffaf8ea75f6279247c70381102d08c2695191647766b39.jsonl"
+      },
+      "coordinated-shutdown-launcher.json": {
+        "bytes": 172,
+        "sha256": "cb9f132a4825f22cc17cf8c38de3449706e1ef7e36d6cea15ca3282e823eb7f0",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/cb9f132a4825f22cc17cf8c38de3449706e1ef7e36d6cea15ca3282e823eb7f0.json"
+      },
+      "final-billing-observations.json": {
+        "bytes": 2308,
+        "sha256": "4fd38d617cad4b21b82ee99c04c192653c0698a9d1f18554013fd6599ef02d82",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/4fd38d617cad4b21b82ee99c04c192653c0698a9d1f18554013fd6599ef02d82.json"
+      },
+      "final-cost-accounting.json": {
+        "bytes": 891,
+        "sha256": "00c20525f5bc7ccf11c513c14246232e923a9b43bea84648fd91993802a09e1b",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/00c20525f5bc7ccf11c513c14246232e923a9b43bea84648fd91993802a09e1b.json"
+      },
+      "final-repair-audit.json": {
+        "bytes": 138161,
+        "sha256": "2d219013365aa00346b2bad11709d4f61019d4ec43d206d6afba3b22d3a8ee83",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/2d219013365aa00346b2bad11709d4f61019d4ec43d206d6afba3b22d3a8ee83.json"
+      },
+      "final-worker-cleanup.json": {
+        "bytes": 1303,
+        "sha256": "b85f4be593da3807ebbb7f7a5e82393379279a2e542ac44fa9048c97b554ce98",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/b85f4be593da3807ebbb7f7a5e82393379279a2e542ac44fa9048c97b554ce98.json"
+      },
+      "original-comparison-inputs/restoration-verification.json": {
+        "bytes": 210385,
+        "sha256": "cf27e2369521ccd2e73981e7cbfccf877fe864137898fd0650a87abae63c6d3e",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/cf27e2369521ccd2e73981e7cbfccf877fe864137898fd0650a87abae63c6d3e.json"
+      }
+    },
+    "credentials_uploaded": false,
+    "full_s3_get_verified": true,
+    "source_code_uploaded": false,
+    "status": "verified",
+    "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-final-audit-data:v0",
+    "wandb_download_verified": true,
+    "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-final-audit"
+  },
+  "final_scientific_status_by_seed": {
+    "103": "exhausted",
+    "461": "failed",
+    "587": "failed"
+  },
+  "final_scope": {
+    "automatic_restarts_authorized": false,
+    "maximum_attempts": 4,
+    "new_independent_searches": 0,
+    "new_whole_cell_simulations": 0,
+    "phase2_launch_authorized": false
+  },
+  "followup": "Repaired nominees require separate validation if their exact genotype changes. Existing model exceptions remain distinct from observed nondivision.",
+  "id": "search-crash-repair-20261116",
+  "kind": "agent_crash_repair_v1",
+  "launch_artifacts": {
+    "bundle-v4/approval.json": {
+      "bytes": 1316,
+      "sha256": "7d4bc63559ee7732996068889763c9586a1a02cec1eabc299e34ea2eec828475",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/prepared/7d4bc63559ee7732996068889763c9586a1a02cec1eabc299e34ea2eec828475.json"
+    },
+    "bundle-v4/jobs.json": {
+      "bytes": 40949,
+      "sha256": "d584d1fc0f1fa09d5a3e3a511726843fff97a48306847f172d33de62969b647c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/prepared/d584d1fc0f1fa09d5a3e3a511726843fff97a48306847f172d33de62969b647c.json"
+    },
+    "bundle-v4/manifest.json": {
+      "bytes": 906,
+      "sha256": "e321ba07bf2f7ef4eabf7f2f2e464218f551f84e1b50b149d11fe20f84a37597",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/prepared/e321ba07bf2f7ef4eabf7f2f2e464218f551f84e1b50b149d11fe20f84a37597.json"
+    },
+    "bundle-v4/protocol.json": {
+      "bytes": 50322,
+      "sha256": "08d37ddf3a68c74644ae9bed4b82d4699df93e34042cdbdba813d596803752e1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/prepared/08d37ddf3a68c74644ae9bed4b82d4699df93e34042cdbdba813d596803752e1.json"
+    },
+    "bundle-v4/runtime-manifest.json": {
+      "bytes": 30901,
+      "sha256": "903ffcdc6cfdf870cf67de882200cab1a5c400f032e5d4a39ad280c822de8375",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/prepared/903ffcdc6cfdf870cf67de882200cab1a5c400f032e5d4a39ad280c822de8375.json"
+    },
+    "bundle-v4/source-manifest.json": {
+      "bytes": 19521,
+      "sha256": "a46be24e5b877b93683614a9855155802226fe534a2a3f786d7be6b9e306c9e9",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/prepared/a46be24e5b877b93683614a9855155802226fe534a2a3f786d7be6b9e306c9e9.json"
+    },
+    "cost-approval.json": {
+      "bytes": 495,
+      "sha256": "62f1ded1c70341954257996f4fa6d003a4ac73f7c0d030d3cab7c91a850dc65d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/metadata/62f1ded1c70341954257996f4fa6d003a4ac73f7c0d030d3cab7c91a850dc65d.json"
+    },
+    "credential-approval.json": {
+      "bytes": 438,
+      "sha256": "ab4faf77d5ecabc96ee05c0d868b89d463feabb79ae876c0ba170f6746115d7b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/metadata/ab4faf77d5ecabc96ee05c0d868b89d463feabb79ae876c0ba170f6746115d7b.json"
+    },
+    "launch-price.json": {
+      "bytes": 11236,
+      "sha256": "467031975198b79b627829f22c3513fcd8ef5498f6b1721945d01429299e8784",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/metadata/467031975198b79b627829f22c3513fcd8ef5498f6b1721945d01429299e8784.json"
+    },
+    "scoped-key-verification.json": {
+      "bytes": 825,
+      "sha256": "6380ab4e039e509392c25ccf939909ff87cb803400fe1692fa81cc9ac9a99d27",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/metadata/6380ab4e039e509392c25ccf939909ff87cb803400fe1692fa81cc9ac9a99d27.json"
+    },
+    "settled-billing-evidence.json": {
+      "bytes": 920,
+      "sha256": "3a4ccf3f915197c136d563ac47db3e54ad7d2e1979eef3d7bb270b984f0ac23a",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/metadata/3a4ccf3f915197c136d563ac47db3e54ad7d2e1979eef3d7bb270b984f0ac23a.json"
+    },
+    "settled-billing-tests.log": {
+      "bytes": 163,
+      "sha256": "ce04e41818b734ed3f96335bb982e111fe21dd4fabe25949ed21e589d0ec9c41",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/metadata/ce04e41818b734ed3f96335bb982e111fe21dd4fabe25949ed21e589d0ec9c41.log"
+    },
+    "worker-launch.json": {
+      "bytes": 1389,
+      "sha256": "aff94387fadf8485f0abf0cbcdd80fb0d60a34e5b493dbee9ac6472a05a658b3",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/launch/metadata/aff94387fadf8485f0abf0cbcdd80fb0d60a34e5b493dbee9ac6472a05a658b3.json"
+    }
+  },
+  "local_root": "runs/search-crash-repair-20261116",
+  "overload_recovery_preparation": {
+    "eligible_error_type": "RateLimitError",
+    "evidence": {
+      "attempt-2-cleanup-deferred.json": {
+        "bytes": 434,
+        "sha256": "de2f9b97d565d87b3bd67821809d201a5f55acc581f1e57a47e28653f4055fad",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/overload-recovery-preparation/evidence/de2f9b97d565d87b3bd67821809d201a5f55acc581f1e57a47e28653f4055fad.json"
+      },
+      "attempt-2-handoff-progress.jsonl": {
+        "bytes": 2985,
+        "sha256": "2eddc9e375b8195694c24f04e859ad279cdc4d7363c56548c46519b277f20034",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/overload-recovery-preparation/evidence/2eddc9e375b8195694c24f04e859ad279cdc4d7363c56548c46519b277f20034.jsonl"
+      },
+      "attempt-3-preparation-tests.log": {
+        "bytes": 1495,
+        "sha256": "9d1a60728d1869db414639a1bd7b6400bb49a1353252f7d8fd8a99cac8eded0a",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/overload-recovery-preparation/evidence/9d1a60728d1869db414639a1bd7b6400bb49a1353252f7d8fd8a99cac8eded0a.log"
+      }
+    },
+    "maximum_repair_attempt": 3,
+    "original_absolute_deadlines_unchanged": true,
+    "provider_unchanged": true,
+    "same_keys_and_caps": true,
+    "source_tests_passed": 109,
+    "status": "executed_as_attempt_3_and_results_verified",
+    "subtests_passed": 44
+  },
+  "parent_experiment_id": "search-replication-20261109",
+  "preflight_publication": {
+    "artifacts": {
+      "batch-progress.json": {
+        "bytes": 3596,
+        "sha256": "7dd09e2e2eb2f566adb7249c4ad903d78645dc40aaa75fa9b96246475a550e81",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/7dd09e2e2eb2f566adb7249c4ad903d78645dc40aaa75fa9b96246475a550e81.json"
+      },
+      "bundle/approval.json": {
+        "bytes": 1405,
+        "sha256": "315f0862acdb8095816d172a69ebb10a6661a36dcb861409c59b670a7067c66d",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/315f0862acdb8095816d172a69ebb10a6661a36dcb861409c59b670a7067c66d.json"
+      },
+      "bundle/input-verification.json": {
+        "bytes": 4191,
+        "sha256": "70c8e055e11216e6c962922d324c2111e1d504d001dd67f45e3fe90d7931531b",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/70c8e055e11216e6c962922d324c2111e1d504d001dd67f45e3fe90d7931531b.json"
+      },
+      "bundle/manifest.json": {
+        "bytes": 906,
+        "sha256": "741d1870b039b65a6aebd4cda70d36ad86c39a8dffb5d5be7fb265c812180797",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/741d1870b039b65a6aebd4cda70d36ad86c39a8dffb5d5be7fb265c812180797.json"
+      },
+      "bundle/runtime-manifest.json": {
+        "bytes": 31439,
+        "sha256": "708fb5a00f400a554a246a5d935b4af2539159ed5e403e662a9292f3c347d769",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/708fb5a00f400a554a246a5d935b4af2539159ed5e403e662a9292f3c347d769.json"
+      },
+      "bundle/source-manifest.json": {
+        "bytes": 20387,
+        "sha256": "1e71e3c44f2bf48e01c6b6425c033f5be57f3cd404584bf3fa2c1aec4bb4394d",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/1e71e3c44f2bf48e01c6b6425c033f5be57f3cd404584bf3fa2c1aec4bb4394d.json"
+      },
+      "cleanup-capability-record.json": {
+        "bytes": 246,
+        "sha256": "55073148fb386611222de97dd2e20dcce4ea4b46044c2b27357efe14526d2164",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/55073148fb386611222de97dd2e20dcce4ea4b46044c2b27357efe14526d2164.json"
+      },
+      "cleanup-launcher.json": {
+        "bytes": 53,
+        "sha256": "c596040b60c50e2863c0d503f50c2400c85f9cab1b8ec1657b42b84b85c441e2",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/c596040b60c50e2863c0d503f50c2400c85f9cab1b8ec1657b42b84b85c441e2.json"
+      },
+      "dependency-repair.json": {
+        "bytes": 695,
+        "sha256": "d369c3ea7301b2e0a3ec08a4575afacd4f731631105236000433c21ed92ea80b",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/d369c3ea7301b2e0a3ec08a4575afacd4f731631105236000433c21ed92ea80b.json"
+      },
+      "launcher.json": {
+        "bytes": 187,
+        "sha256": "7fd0bc1751ecdaeaa31cdd1a59cc0a324edfb3e3bd8e87ccba1d6c31213d1c2a",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/7fd0bc1751ecdaeaa31cdd1a59cc0a324edfb3e3bd8e87ccba1d6c31213d1c2a.json"
+      },
+      "offline-tests.log": {
+        "bytes": 1449,
+        "sha256": "70222e67f863fa6f397b7c0245a1d9733e350db94e893b1aec125b1f7fabad5e",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/70222e67f863fa6f397b7c0245a1d9733e350db94e893b1aec125b1f7fabad5e.log"
+      },
+      "preflight-attempt-1/offline-tests.log": {
+        "bytes": 7786,
+        "sha256": "df01c7547454591dabaf193dee3c7dfd6687f5ad838392c0f5c00a5ea96dbb64",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/df01c7547454591dabaf193dee3c7dfd6687f5ad838392c0f5c00a5ea96dbb64.log"
+      },
+      "preflight-attempt-1/setup.log": {
+        "bytes": 5403,
+        "sha256": "d143ae9611e07b85b0e7815338a76f8227d88e76a606faf26ca9a20e80914229",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/d143ae9611e07b85b0e7815338a76f8227d88e76a606faf26ca9a20e80914229.log"
+      },
+      "preflight-attempt-2/offline-tests.log": {
+        "bytes": 1453,
+        "sha256": "ca7966de0abcc9b08f38eb921d1c88bf01bbe131998dbb9eba1fb139f1424cf5",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/ca7966de0abcc9b08f38eb921d1c88bf01bbe131998dbb9eba1fb139f1424cf5.log"
+      },
+      "preflight-attempt-2/preflight.log": {
+        "bytes": 434,
+        "sha256": "08a6860157c9b63efb80660519573be7fcb1dcfd7817b9d33799b869c9acb57f",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/08a6860157c9b63efb80660519573be7fcb1dcfd7817b9d33799b869c9acb57f.log"
+      },
+      "preflight.json": {
+        "bytes": 1594,
+        "sha256": "eade962f9ed539d86a8c5edb9c05457ab44c3d0b3060926aca8a91a565fe4c96",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/eade962f9ed539d86a8c5edb9c05457ab44c3d0b3060926aca8a91a565fe4c96.json"
+      },
+      "preflight.log": {
+        "bytes": 1480,
+        "sha256": "428874294940a21ae786e3fe977c8ce492d4fff45ff2835ac1772562eff9f9ff",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/428874294940a21ae786e3fe977c8ce492d4fff45ff2835ac1772562eff9f9ff.log"
+      },
+      "runtime-freeze.txt": {
+        "bytes": 2730,
+        "sha256": "da1cc67624842b1c0cbffa2e0e2b2f9fe8c203971e279d76decdc69b8a0b4ca2",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/da1cc67624842b1c0cbffa2e0e2b2f9fe8c203971e279d76decdc69b8a0b4ca2.txt"
+      },
+      "scoped-key-verification.json": {
+        "bytes": 825,
+        "sha256": "6380ab4e039e509392c25ccf939909ff87cb803400fe1692fa81cc9ac9a99d27",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/6380ab4e039e509392c25ccf939909ff87cb803400fe1692fa81cc9ac9a99d27.json"
+      },
+      "storage-repair.json": {
+        "bytes": 775,
+        "sha256": "dbb421b04e448c86bd269a1b255899c118b06508df18722a655c3a90453b15ab",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/verified-launch/evidence/dbb421b04e448c86bd269a1b255899c118b06508df18722a655c3a90453b15ab.json"
+      }
+    },
+    "credentials_uploaded": false,
+    "full_s3_get_verified": true,
+    "source_code_uploaded": false,
+    "status": "verified",
+    "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-verified-launch-data:v0",
+    "wandb_download_verified": true,
+    "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-verified-launch"
+  },
+  "preparation_history": [
+    {
+      "prepared_bundle": "runs/search-crash-repair-20261116/bundle-v3",
+      "publication": {
+        "artifacts": {
+          "bundle-verification.json": {
+            "bytes": 497,
+            "sha256": "6eea3d36588d98e58bb0bde8ae3969a06a12ba09f83ea71a6cc3ed29c20edb5f",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/6eea3d36588d98e58bb0bde8ae3969a06a12ba09f83ea71a6cc3ed29c20edb5f.json"
+          },
+          "bundle/inputs/dossier.json": {
+            "bytes": 8036,
+            "sha256": "1dce81273ab395e3e7fedba6fa4a93ba5f58c774aeaf62d780c47aa4d67dc252",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1dce81273ab395e3e7fedba6fa4a93ba5f58c774aeaf62d780c47aa4d67dc252.json"
+          },
+          "bundle/inputs/starting-genotype.json": {
+            "bytes": 13635,
+            "sha256": "1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2.json"
+          },
+          "bundle/jobs.json": {
+            "bytes": 40647,
+            "sha256": "732517dda7794f48929110686a9efbac7649fda393711941bdafcc8d1529d76d",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/732517dda7794f48929110686a9efbac7649fda393711941bdafcc8d1529d76d.json"
+          },
+          "bundle/manifest.json": {
+            "bytes": 906,
+            "sha256": "78d57107fa490c034c6480d0f9044be049fbbe7c30458cbf398f3402e1100b32",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/78d57107fa490c034c6480d0f9044be049fbbe7c30458cbf398f3402e1100b32.json"
+          },
+          "bundle/original-nominations.json": {
+            "bytes": 1477375,
+            "sha256": "ddb1eb0233e5a918c402db26bcb8c1d2f4844b850dfde337b56f92af4892b1a5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/ddb1eb0233e5a918c402db26bcb8c1d2f4844b850dfde337b56f92af4892b1a5.json"
+          },
+          "bundle/parent-jobs.json": {
+            "bytes": 32398,
+            "sha256": "48f4902bba26fe6526706e961b62477e0472674d6eb3ff4327b32d2d8096b8db",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/48f4902bba26fe6526706e961b62477e0472674d6eb3ff4327b32d2d8096b8db.json"
+          },
+          "bundle/parent-protocol.json": {
+            "bytes": 13763,
+            "sha256": "b124207d0719256a57e41f30270f33ef36c250b7be3fd11dbb01e6d6257b7740",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/b124207d0719256a57e41f30270f33ef36c250b7be3fd11dbb01e6d6257b7740.json"
+          },
+          "bundle/protocol.json": {
+            "bytes": 49907,
+            "sha256": "47177a8b1ea38e9b832ad588dbaa129e551fe793cce60aef5de4c6aa26015baa",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/47177a8b1ea38e9b832ad588dbaa129e551fe793cce60aef5de4c6aa26015baa.json"
+          },
+          "bundle/runtime-manifest.json": {
+            "bytes": 30901,
+            "sha256": "f93d3e0ff93aab455efbe7c5e3d52c143ade4be4e3c46b067c4aa2551d8f815c",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/f93d3e0ff93aab455efbe7c5e3d52c143ade4be4e3c46b067c4aa2551d8f815c.json"
+          },
+          "bundle/source-manifest.json": {
+            "bytes": 19521,
+            "sha256": "61e8e6803a5df960f14a4d8d170a68ad835c7f9b58b781fe3d38d3edf377ea86",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/61e8e6803a5df960f14a4d8d170a68ad835c7f9b58b781fe3d38d3edf377ea86.json"
+          },
+          "cached-plan-verification.json": {
+            "bytes": 516,
+            "sha256": "1b0bf9eee367c21d87e81004738765865b48e989715d76ae0b2114eb144dcad5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1b0bf9eee367c21d87e81004738765865b48e989715d76ae0b2114eb144dcad5.json"
+          },
+          "cost-approval.json": {
+            "bytes": 495,
+            "sha256": "62f1ded1c70341954257996f4fa6d003a4ac73f7c0d030d3cab7c91a850dc65d",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/62f1ded1c70341954257996f4fa6d003a4ac73f7c0d030d3cab7c91a850dc65d.json"
+          },
+          "frozen-runtime-tests.log": {
+            "bytes": 850,
+            "sha256": "f6ae4f3d0cf13358fa831ef5333aba19e3fa0d13c3c747f1b32efbfbb5c2a51c",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/f6ae4f3d0cf13358fa831ef5333aba19e3fa0d13c3c747f1b32efbfbb5c2a51c.log"
+          },
+          "validation-exception-review.json": {
+            "bytes": 10406,
+            "sha256": "8d252a038ed1446f77272bac4715110a47a56496a0cfdc76425c4aa37b2b6ec5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/8d252a038ed1446f77272bac4715110a47a56496a0cfdc76425c4aa37b2b6ec5.json"
+          }
+        },
+        "credentials_uploaded": false,
+        "full_s3_get_verified": true,
+        "source_code_uploaded": false,
+        "status": "verified",
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-preparation-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-preparation"
+      },
+      "repair_budget": {
+        "estimated_model_usd": [
+          50,
+          65
+        ],
+        "historical_cost_basis": "228 remaining candidates at approximately $0.25 per candidate from the one completed adaptive run; not a guaranteed price.",
+        "instance_type": "m7i.2xlarge",
+        "maximum_compute_usd_at_checked_rate": 4.8384,
+        "maximum_new_model_usd": "71.69",
+        "maximum_worker_hours": 12,
+        "nonmodel_cap_usd": 13.31,
+        "total_cap_usd": 85
+      }
+    }
+  ],
+  "prepared_bundle": "runs/search-crash-repair-20261116/bundle-v6",
+  "publication": {
+    "artifacts": {
+      "bundle-verification.json": {
+        "bytes": 497,
+        "sha256": "6eea3d36588d98e58bb0bde8ae3969a06a12ba09f83ea71a6cc3ed29c20edb5f",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/6eea3d36588d98e58bb0bde8ae3969a06a12ba09f83ea71a6cc3ed29c20edb5f.json"
+      },
+      "bundle/inputs/dossier.json": {
+        "bytes": 8036,
+        "sha256": "1dce81273ab395e3e7fedba6fa4a93ba5f58c774aeaf62d780c47aa4d67dc252",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1dce81273ab395e3e7fedba6fa4a93ba5f58c774aeaf62d780c47aa4d67dc252.json"
+      },
+      "bundle/inputs/starting-genotype.json": {
+        "bytes": 13635,
+        "sha256": "1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1953c7886440956cf0a1f16d158f4d12f81bb29e73dc1f54a2f44cc55a39e7a2.json"
+      },
+      "bundle/jobs.json": {
+        "bytes": 40647,
+        "sha256": "732517dda7794f48929110686a9efbac7649fda393711941bdafcc8d1529d76d",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/732517dda7794f48929110686a9efbac7649fda393711941bdafcc8d1529d76d.json"
+      },
+      "bundle/manifest.json": {
+        "bytes": 906,
+        "sha256": "78d57107fa490c034c6480d0f9044be049fbbe7c30458cbf398f3402e1100b32",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/78d57107fa490c034c6480d0f9044be049fbbe7c30458cbf398f3402e1100b32.json"
+      },
+      "bundle/original-nominations.json": {
+        "bytes": 1477375,
+        "sha256": "ddb1eb0233e5a918c402db26bcb8c1d2f4844b850dfde337b56f92af4892b1a5",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/ddb1eb0233e5a918c402db26bcb8c1d2f4844b850dfde337b56f92af4892b1a5.json"
+      },
+      "bundle/parent-jobs.json": {
+        "bytes": 32398,
+        "sha256": "48f4902bba26fe6526706e961b62477e0472674d6eb3ff4327b32d2d8096b8db",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/48f4902bba26fe6526706e961b62477e0472674d6eb3ff4327b32d2d8096b8db.json"
+      },
+      "bundle/parent-protocol.json": {
+        "bytes": 13763,
+        "sha256": "b124207d0719256a57e41f30270f33ef36c250b7be3fd11dbb01e6d6257b7740",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/b124207d0719256a57e41f30270f33ef36c250b7be3fd11dbb01e6d6257b7740.json"
+      },
+      "bundle/protocol.json": {
+        "bytes": 49907,
+        "sha256": "47177a8b1ea38e9b832ad588dbaa129e551fe793cce60aef5de4c6aa26015baa",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/47177a8b1ea38e9b832ad588dbaa129e551fe793cce60aef5de4c6aa26015baa.json"
+      },
+      "bundle/runtime-manifest.json": {
+        "bytes": 30901,
+        "sha256": "f93d3e0ff93aab455efbe7c5e3d52c143ade4be4e3c46b067c4aa2551d8f815c",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/f93d3e0ff93aab455efbe7c5e3d52c143ade4be4e3c46b067c4aa2551d8f815c.json"
+      },
+      "bundle/source-manifest.json": {
+        "bytes": 19521,
+        "sha256": "61e8e6803a5df960f14a4d8d170a68ad835c7f9b58b781fe3d38d3edf377ea86",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/61e8e6803a5df960f14a4d8d170a68ad835c7f9b58b781fe3d38d3edf377ea86.json"
+      },
+      "cached-plan-verification.json": {
+        "bytes": 516,
+        "sha256": "1b0bf9eee367c21d87e81004738765865b48e989715d76ae0b2114eb144dcad5",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/1b0bf9eee367c21d87e81004738765865b48e989715d76ae0b2114eb144dcad5.json"
+      },
+      "cost-approval.json": {
+        "bytes": 495,
+        "sha256": "62f1ded1c70341954257996f4fa6d003a4ac73f7c0d030d3cab7c91a850dc65d",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/62f1ded1c70341954257996f4fa6d003a4ac73f7c0d030d3cab7c91a850dc65d.json"
+      },
+      "frozen-runtime-tests.log": {
+        "bytes": 850,
+        "sha256": "f6ae4f3d0cf13358fa831ef5333aba19e3fa0d13c3c747f1b32efbfbb5c2a51c",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/f6ae4f3d0cf13358fa831ef5333aba19e3fa0d13c3c747f1b32efbfbb5c2a51c.log"
+      },
+      "validation-exception-review.json": {
+        "bytes": 10406,
+        "sha256": "8d252a038ed1446f77272bac4715110a47a56496a0cfdc76425c4aa37b2b6ec5",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preparation/prepared/8d252a038ed1446f77272bac4715110a47a56496a0cfdc76425c4aa37b2b6ec5.json"
+      }
+    },
+    "credentials_uploaded": false,
+    "full_s3_get_verified": true,
+    "source_code_uploaded": false,
+    "status": "verified",
+    "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-preparation-data:v0",
+    "wandb_download_verified": true,
+    "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-preparation"
+  },
+  "remote_s3_prefix": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/",
+  "repair_attempts": [
+    {
+      "attempt": 1,
+      "final_backup": {
+        "archive": {
+          "bytes": 5994770,
+          "sha256": "fc13c8bcbe09fc1f5847a18dc4333e17e41ff5915b54abf416d347f10e7d70ad",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-study/search-final/fc13c8bcbe09fc1f5847a18dc4333e17e41ff5915b54abf416d347f10e7d70ad.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "independent_member_audit": true,
+        "index": {
+          "bytes": 16846,
+          "sha256": "e035456c4dafaeb5b278348f47bde77c29cacd2185baec9a4d67a82e61dc6e72",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-study/search-final/e035456c4dafaeb5b278348f47bde77c29cacd2185baec9a4d67a82e61dc6e72.json"
+        },
+        "members": 84,
+        "status": "verified",
+        "verified_at_unix": 1794854571.345093,
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-study-search-final:v0",
+        "wandb_download_verified": true,
+        "wandb_state": "COMMITTED"
+      },
+      "preservation_verified": true,
+      "publication": {
+        "artifacts": {
+          "attempt-1-audit.json": {
+            "bytes": 26081,
+            "sha256": "21612d752cad08b770338263d13d9284ec1b3bb1f475c6d8b6ebe16e6a28913e",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-1-audit/evidence/21612d752cad08b770338263d13d9284ec1b3bb1f475c6d8b6ebe16e6a28913e.json"
+          },
+          "cleanup-request.json": {
+            "bytes": 1301,
+            "sha256": "6c500491668f6ff91d66341abb96a2c19c2fd1f12596be3037e078414899710a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-1-audit/evidence/6c500491668f6ff91d66341abb96a2c19c2fd1f12596be3037e078414899710a.json"
+          },
+          "final-archive-index.json": {
+            "bytes": 16846,
+            "sha256": "e035456c4dafaeb5b278348f47bde77c29cacd2185baec9a4d67a82e61dc6e72",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-1-audit/evidence/e035456c4dafaeb5b278348f47bde77c29cacd2185baec9a4d67a82e61dc6e72.json"
+          }
+        },
+        "full_s3_get_verified": true,
+        "status": "verified",
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-1-audit-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-1-audit"
+      },
+      "settled_new_model_usd": "2.0259035",
+      "status": "failed_response_handoff"
+    },
+    {
+      "attempt": 2,
+      "attempt_model_usd": "14.77827752",
+      "cleanup_launcher": {
+        "pid": 2418,
+        "started_at_unix": 1794856462.61734
+      },
+      "deployed_bundle": "runs/search-crash-repair-20261116/remote-launch-attempt-2/bundle",
+      "final_backup": {
+        "archive": {
+          "bytes": 10960261,
+          "sha256": "6e1923ad1f06dc3c7cd11937f90d86c005a12067e4de4bd53f6e87970c49fadf",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-2-study/search-final/6e1923ad1f06dc3c7cd11937f90d86c005a12067e4de4bd53f6e87970c49fadf.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "independent_member_audit": true,
+        "index": {
+          "bytes": 29375,
+          "sha256": "7ac6c8a047c2716cd1503e13887178934ec0d4100c905ee6e6d7620a2515d6ff",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-2-study/search-final/7ac6c8a047c2716cd1503e13887178934ec0d4100c905ee6e6d7620a2515d6ff.json"
+        },
+        "members": 127,
+        "status": "verified",
+        "verified_at_unix": 1794861498.054674,
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-2-study-search-final:v0",
+        "wandb_download_verified": true,
+        "wandb_state": "COMMITTED"
+      },
+      "launcher": {
+        "instance_id": "i-0a47aa55e14c40a29",
+        "pid": 2417,
+        "remote_root": "/home/ubuntu/search-crash-repair-20261116-attempt-2",
+        "start_ticks": "24564",
+        "started_at_unix": 1794856462.616767
+      },
+      "local_offline_tests": 82,
+      "local_subtests": 13,
+      "manifest_sha256": "699c16c597ab34d00d6fc5c51db00c5d5784e9b3ef6766dac328845afd5aeb30",
+      "original_absolute_deadlines_unchanged": true,
+      "preflight": {
+        "checked_at": "2026-11-16T19:13:14.465692+00:00",
+        "instance_id": "i-0a47aa55e14c40a29",
+        "s3_full_get_verified": true,
+        "s3_probe": {
+          "bytes": 1073,
+          "sha256": "7453d13a6bdca6fdd080d7fcfd88f12f3a465eae74210ec42c7900d09161790a",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-preflight/probe/7453d13a6bdca6fdd080d7fcfd88f12f3a465eae74210ec42c7900d09161790a.json"
+        },
+        "scientific_dispatch_started": false,
+        "scoped_keys": [
+          {
+            "cap_usd": 18.55,
+            "execution_id": "search-crash-repair-20261116-seed-103-attempt-2",
+            "usage": 0.4179411
+          },
+          {
+            "cap_usd": 29.34,
+            "execution_id": "search-crash-repair-20261116-seed-461-attempt-2",
+            "usage": 1.1885089
+          },
+          {
+            "cap_usd": 23.62,
+            "execution_id": "search-crash-repair-20261116-seed-587-attempt-2",
+            "usage": 0.4194535
+          }
+        ],
+        "source_files": 106,
+        "status": "passed",
+        "tests_log_sha256": "43bbb471250e2697bda393dddab9ed21d7e6caa34595917bfdc12ff9d35fd091",
+        "tests_summary": "3 passed, 16 deselected, 1 warning in 3.34s",
+        "timer": "NextElapseUSecRealtime=Tue 2026-11-17 06:25:20 UTC\nActiveState=active\n",
+        "versions": {
+          "RBApy": "3.0.3",
+          "RBAtools": "2.0.1",
+          "cobra": "0.32.1",
+          "google-adk": "2.13.0",
+          "litellm": "1.106.4",
+          "pandas": "2.3.3"
+        },
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-2-preflight-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-2-preflight",
+        "whole_cell_validation_authorized": false
+      },
+      "preflight_sha256": "b48bec533c3d8f9f11ce060f95407612875643b14131065c7d5601ace1bd9886",
+      "prepared_bundle": "runs/search-crash-repair-20261116/bundle-attempt-2-v3",
+      "preservation_verified": true,
+      "protocol_sha256": "2b12dc17b7dcab27d07907dd6cdb5c55c11a15ed9338790a45f5d9dcab2aa445",
+      "publication": {
+        "artifacts": {
+          "attempt-1-shutdown/cleanup.log": {
+            "bytes": 1274,
+            "sha256": "44c46a0a3cd5c9fdb230ff9421a53ce2feaec4a6e1dc861a5e0e5a8fd88fd7fb",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/44c46a0a3cd5c9fdb230ff9421a53ce2feaec4a6e1dc861a5e0e5a8fd88fd7fb.log"
+          },
+          "attempt-1-shutdown/supervisor.log": {
+            "bytes": 1532,
+            "sha256": "934cc330b1335a2f2c9e208c6dad036b7e5702c32ef7c44809448c089960af05",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/934cc330b1335a2f2c9e208c6dad036b7e5702c32ef7c44809448c089960af05.log"
+          },
+          "attempt-2-cleanup-diagnostic.log": {
+            "bytes": 1607,
+            "sha256": "b3ad4d0ec8234783da1ecc0d36a34183a16b1729469e2c61002098b27f5f9d7a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/b3ad4d0ec8234783da1ecc0d36a34183a16b1729469e2c61002098b27f5f9d7a.log"
+          },
+          "attempt-2-preparation-v3.json": {
+            "bytes": 426,
+            "sha256": "a443e30854375f0461c4556cfa6f6320795a962d25a6e47cca9b2df6f1e3244c",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/a443e30854375f0461c4556cfa6f6320795a962d25a6e47cca9b2df6f1e3244c.json"
+          },
+          "attempt-2-tests-py312-final.log": {
+            "bytes": 784,
+            "sha256": "016f17046a356a767d949e7eb0747e27dbc10a4911aef536edd115d321338cc6",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/016f17046a356a767d949e7eb0747e27dbc10a4911aef536edd115d321338cc6.log"
+          },
+          "batch-progress.json": {
+            "bytes": 3722,
+            "sha256": "9518f87f851b9eb4486e720032b1141bc3aaabfb3a2999d73c4958e8ed073db7",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/9518f87f851b9eb4486e720032b1141bc3aaabfb3a2999d73c4958e8ed073db7.json"
+          },
+          "bundle/approval.json": {
+            "bytes": 1487,
+            "sha256": "374e893eb15309178cba3eef5d9ea76a338904782d3589246b869d64af2021ea",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/374e893eb15309178cba3eef5d9ea76a338904782d3589246b869d64af2021ea.json"
+          },
+          "bundle/input-verification.json": {
+            "bytes": 4191,
+            "sha256": "70c8e055e11216e6c962922d324c2111e1d504d001dd67f45e3fe90d7931531b",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/70c8e055e11216e6c962922d324c2111e1d504d001dd67f45e3fe90d7931531b.json"
+          },
+          "bundle/jobs.json": {
+            "bytes": 28479,
+            "sha256": "fd02e4d55163ca8bf8b0c6fe3bd101d2d02a1c987e94ca9f11b918018e6cfa9a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/fd02e4d55163ca8bf8b0c6fe3bd101d2d02a1c987e94ca9f11b918018e6cfa9a.json"
+          },
+          "bundle/manifest.json": {
+            "bytes": 906,
+            "sha256": "699c16c597ab34d00d6fc5c51db00c5d5784e9b3ef6766dac328845afd5aeb30",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/699c16c597ab34d00d6fc5c51db00c5d5784e9b3ef6766dac328845afd5aeb30.json"
+          },
+          "bundle/protocol.json": {
+            "bytes": 37574,
+            "sha256": "2b12dc17b7dcab27d07907dd6cdb5c55c11a15ed9338790a45f5d9dcab2aa445",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/2b12dc17b7dcab27d07907dd6cdb5c55c11a15ed9338790a45f5d9dcab2aa445.json"
+          },
+          "bundle/runtime-manifest.json": {
+            "bytes": 31805,
+            "sha256": "7caa30b118da85bd70b3fa365bcdbd278c6970961b8a49706cc51a9acf9e142e",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/7caa30b118da85bd70b3fa365bcdbd278c6970961b8a49706cc51a9acf9e142e.json"
+          },
+          "bundle/source-manifest.json": {
+            "bytes": 20598,
+            "sha256": "d4a4c8725f92e8bf0f83a0f2e903d898a2262eae7a35ad28279e6526a9a9c353",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/d4a4c8725f92e8bf0f83a0f2e903d898a2262eae7a35ad28279e6526a9a9c353.json"
+          },
+          "cleanup-capability-attempt-2-record.json": {
+            "bytes": 246,
+            "sha256": "55073148fb386611222de97dd2e20dcce4ea4b46044c2b27357efe14526d2164",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/55073148fb386611222de97dd2e20dcce4ea4b46044c2b27357efe14526d2164.json"
+          },
+          "cleanup-launcher.json": {
+            "bytes": 51,
+            "sha256": "1e3065d0ec3bb45358b379c12477f6775df63d9fc4045d67aa892fda38125120",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/1e3065d0ec3bb45358b379c12477f6775df63d9fc4045d67aa892fda38125120.json"
+          },
+          "launcher.json": {
+            "bytes": 184,
+            "sha256": "b56762059503708ca422743909fea5701bcbf7466c813bb1d7e135d5a100035a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/b56762059503708ca422743909fea5701bcbf7466c813bb1d7e135d5a100035a.json"
+          },
+          "offline-tests.log": {
+            "bytes": 2191,
+            "sha256": "43bbb471250e2697bda393dddab9ed21d7e6caa34595917bfdc12ff9d35fd091",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/43bbb471250e2697bda393dddab9ed21d7e6caa34595917bfdc12ff9d35fd091.log"
+          },
+          "preflight.json": {
+            "bytes": 1671,
+            "sha256": "b48bec533c3d8f9f11ce060f95407612875643b14131065c7d5601ace1bd9886",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/b48bec533c3d8f9f11ce060f95407612875643b14131065c7d5601ace1bd9886.json"
+          },
+          "runtime-freeze.txt": {
+            "bytes": 2730,
+            "sha256": "da1cc67624842b1c0cbffa2e0e2b2f9fe8c203971e279d76decdc69b8a0b4ca2",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/da1cc67624842b1c0cbffa2e0e2b2f9fe8c203971e279d76decdc69b8a0b4ca2.txt"
+          },
+          "setup.log": {
+            "bytes": 1619,
+            "sha256": "69e1961c57207794e97ec904241ef546447d7d99ec845aa8093aece3cd460980",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/69e1961c57207794e97ec904241ef546447d7d99ec845aa8093aece3cd460980.log"
+          },
+          "worker-attempt-2.json": {
+            "bytes": 1586,
+            "sha256": "677209c14620d4674647bf48301b4bc0cd445dfc4d6b1205c31860a0b13a7fdb",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-verified-launch/evidence/677209c14620d4674647bf48301b4bc0cd445dfc4d6b1205c31860a0b13a7fdb.json"
+          }
+        },
+        "credentials_uploaded": false,
+        "full_s3_get_verified": true,
+        "source_code_uploaded": false,
+        "status": "verified",
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-2-verified-launch-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-2-verified-launch"
+      },
+      "remote_offline_tests": 86,
+      "remote_root": "/home/ubuntu/search-crash-repair-20261116-attempt-2",
+      "remote_subtests": 44,
+      "results_publication": {
+        "artifacts": {
+          "attempt-2-audit.json": {
+            "bytes": 136020,
+            "sha256": "1ef5f2b9c2feb21c14914881c5d61c39c2c4663b4523a9bf77814155c077871a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/1ef5f2b9c2feb21c14914881c5d61c39c2c4663b4523a9bf77814155c077871a.json"
+          },
+          "attempt-2-cleanup-deferred.json": {
+            "bytes": 434,
+            "sha256": "de2f9b97d565d87b3bd67821809d201a5f55acc581f1e57a47e28653f4055fad",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/de2f9b97d565d87b3bd67821809d201a5f55acc581f1e57a47e28653f4055fad.json"
+          },
+          "attempt-2-terminal-state.json": {
+            "bytes": 40036,
+            "sha256": "aa29891db99b947552628c57ac872469111be545325eaee4e1bead1fcc25ab1a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/aa29891db99b947552628c57ac872469111be545325eaee4e1bead1fcc25ab1a.json"
+          },
+          "comparison/checkpoints.csv": {
+            "bytes": 14411,
+            "sha256": "050d76396cbbf74141c215d3cd0c1a7060271870e83bc29d515ae2167e256ed4",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/050d76396cbbf74141c215d3cd0c1a7060271870e83bc29d515ae2167e256ed4.csv"
+          },
+          "comparison/comparison.json": {
+            "bytes": 118957,
+            "sha256": "ca5c20b379ccc895e569d776380cf08eab3f5e2ee1a6e2714a4dcd9a30c98f06",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/ca5c20b379ccc895e569d776380cf08eab3f5e2ee1a6e2714a4dcd9a30c98f06.json"
+          },
+          "comparison/depth-attainment.png": {
+            "bytes": 198866,
+            "sha256": "1c29f03d6c22ad4b93cf9f34da35fb3adde8675c17f1bbc5c9573150d4f43bc0",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/1c29f03d6c22ad4b93cf9f34da35fb3adde8675c17f1bbc5c9573150d4f43bc0.png"
+          },
+          "comparison/depth-selection-with-continuations.json": {
+            "bytes": 8631940,
+            "sha256": "130bd637d2be4a1aa8bcac5d8d2251f6399423053c217e576d13592467d8934e",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/130bd637d2be4a1aa8bcac5d8d2251f6399423053c217e576d13592467d8934e.json"
+          },
+          "comparison/depth-selection.json": {
+            "bytes": 2888919,
+            "sha256": "5bcd97f05f42479509e75ac4c6d8249c7fd21aab46f2e6093cb749c660fc551a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/5bcd97f05f42479509e75ac4c6d8249c7fd21aab46f2e6093cb749c660fc551a.json"
+          },
+          "comparison/fixed-budget.csv": {
+            "bytes": 1516,
+            "sha256": "e8fd639320c6052351f0128d262808db50dbf99552a40a4161126e6d198f0692",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/e8fd639320c6052351f0128d262808db50dbf99552a40a4161126e6d198f0692.csv"
+          },
+          "comparison/searches.csv": {
+            "bytes": 30859,
+            "sha256": "fa131a256742ad60c809f76a0daf48aa6e321a100695481ceba407c9f1b5956f",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/fa131a256742ad60c809f76a0daf48aa6e321a100695481ceba407c9f1b5956f.csv"
+          },
+          "continuation-depth-selection-reference.json": {
+            "bytes": 344,
+            "sha256": "3644f28ad1b177995e95dd73998e8086361c37e970a04304d518c83208809ae5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/3644f28ad1b177995e95dd73998e8086361c37e970a04304d518c83208809ae5.json"
+          },
+          "final-archive-index.json": {
+            "bytes": 29375,
+            "sha256": "7ac6c8a047c2716cd1503e13887178934ec0d4100c905ee6e6d7620a2515d6ff",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/7ac6c8a047c2716cd1503e13887178934ec0d4100c905ee6e6d7620a2515d6ff.json"
+          },
+          "original-comparison-inputs/restoration-verification.json": {
+            "bytes": 210385,
+            "sha256": "cf27e2369521ccd2e73981e7cbfccf877fe864137898fd0650a87abae63c6d3e",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-2-audit/evidence/cf27e2369521ccd2e73981e7cbfccf877fe864137898fd0650a87abae63c6d3e.json"
+          }
+        },
+        "credentials_uploaded": false,
+        "full_s3_get_verified": true,
+        "source_code_uploaded": false,
+        "status": "verified",
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-2-audit-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-2-audit"
+      },
+      "runtime_manifest_sha256": "7caa30b118da85bd70b3fa365bcdbd278c6970961b8a49706cc51a9acf9e142e",
+      "same_worker_same_keys_no_budget_reset": true,
+      "scientific_status_by_seed": {
+        "103": "failed",
+        "461": "failed",
+        "587": "failed"
+      },
+      "settled_cumulative_repair_model_usd": "16.80418102",
+      "status": "terminal_independently_verified",
+      "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-2-study"
+    },
+    {
+      "attempt": 3,
+      "attempt_model_usd": "12.80193400",
+      "cleanup_launcher": {
+        "pid": 1928,
+        "started_at_unix": 1794861971.0861526
+      },
+      "deployed_bundle": "runs/search-crash-repair-20261116/remote-launch-attempt-3/bundle",
+      "final_backup": {
+        "archive": {
+          "bytes": 14544227,
+          "sha256": "110531c4d5f4c77343fb512564dfaf4c0460e2e2c2b461d20721e35667bd9f61",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-3-study/search-final/110531c4d5f4c77343fb512564dfaf4c0460e2e2c2b461d20721e35667bd9f61.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "independent_member_audit": true,
+        "index": {
+          "bytes": 25216,
+          "sha256": "d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-3-study/search-final/d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304.json"
+        },
+        "members": 112,
+        "status": "verified",
+        "verified_at_unix": 1794870219.7922735,
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-3-study-search-final:v0",
+        "wandb_download_verified": true,
+        "wandb_state": "COMMITTED"
+      },
+      "final_catalog_backup": {
+        "archive": {
+          "bytes": 37648,
+          "sha256": "1de121c7f0f9e59048a83558c97c285ba3635b09caf8b470e506b127666f3262",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-3-study/final-catalog/1de121c7f0f9e59048a83558c97c285ba3635b09caf8b470e506b127666f3262.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "independent_member_audit": true,
+        "index": {
+          "bytes": 713,
+          "sha256": "3c8f721dbf4eaaeaef54428c1ba938368aaffc3d02d3f6d5097e1fac521f57a2",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-3-study/final-catalog/3c8f721dbf4eaaeaef54428c1ba938368aaffc3d02d3f6d5097e1fac521f57a2.json"
+        },
+        "members": 2,
+        "status": "verified",
+        "verified_at_unix": 1794870221.8300319,
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-3-study-final-catalog:v0",
+        "wandb_download_verified": true,
+        "wandb_state": "COMMITTED"
+      },
+      "launcher": {
+        "instance_id": "i-0a47aa55e14c40a29",
+        "pid": 1927,
+        "remote_root": "/home/ubuntu/search-crash-repair-20261116-attempt-3",
+        "start_ticks": "22941",
+        "started_at_unix": 1794861971.085505
+      },
+      "local_offline_tests": 110,
+      "local_subtests": 44,
+      "manifest_sha256": "56086b89c5f3343aa199b73ffb3c3d55d6b4ee89b797b450da264a7fdc57daee",
+      "original_absolute_deadlines_unchanged": true,
+      "preflight": {
+        "checked_at": "2026-11-16T20:45:28.263981+00:00",
+        "instance_id": "i-0a47aa55e14c40a29",
+        "s3_full_get_verified": true,
+        "s3_probe": {
+          "bytes": 1076,
+          "sha256": "28912d507c7bb4676d82fed9e55cfb876c07c4c1e725f146b2c4d9298861e004",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-preflight/probe/28912d507c7bb4676d82fed9e55cfb876c07c4c1e725f146b2c4d9298861e004.json"
+        },
+        "scientific_dispatch_started": false,
+        "scoped_keys": [
+          {
+            "cap_usd": 18.55,
+            "execution_id": "search-crash-repair-20261116-seed-103-attempt-3",
+            "usage": 12.63820606
+          },
+          {
+            "cap_usd": 23.62,
+            "execution_id": "search-crash-repair-20261116-seed-587-attempt-3",
+            "usage": 1.28834516
+          },
+          {
+            "cap_usd": 29.34,
+            "execution_id": "search-crash-repair-20261116-seed-461-attempt-3",
+            "usage": 2.8776298
+          }
+        ],
+        "source_files": 106,
+        "status": "passed",
+        "tests_log_sha256": "846d34ca38c8b72010c5108ad4cde602b3bf14386bd6aa9630f85db24cc651b5",
+        "tests_summary": "3 passed, 16 deselected, 1 warning in 3.45s",
+        "timer": "NextElapseUSecRealtime=Tue 2026-11-17 06:25:20 UTC\nActiveState=active\n",
+        "versions": {
+          "RBApy": "3.0.3",
+          "RBAtools": "2.0.1",
+          "cobra": "0.32.1",
+          "google-adk": "2.13.0",
+          "litellm": "1.106.4",
+          "pandas": "2.3.3"
+        },
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-3-preflight-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-3-preflight",
+        "whole_cell_validation_authorized": false
+      },
+      "preflight_sha256": "6b2357e92f93ef7e010a81fdd3ef41d07be3e6e01bf21efd87d187c4919fe1e5",
+      "prepared_bundle": "runs/search-crash-repair-20261116/bundle-attempt-3",
+      "preservation_verified": true,
+      "protocol_sha256": "28b5ac41f19349cc18792e681db4a6c477b1c63f0f1382edd748195f097d9877",
+      "publication": {
+        "artifacts": {
+          "attempt-2-shutdown/cleanup.log": {
+            "bytes": 59,
+            "sha256": "0c47bcb5069b025a0d5d44f9274e734a4ac94f66aad9def3d7f8a3ab652e87e6",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/0c47bcb5069b025a0d5d44f9274e734a4ac94f66aad9def3d7f8a3ab652e87e6.log"
+          },
+          "attempt-2-shutdown/supervisor.log": {
+            "bytes": 1612,
+            "sha256": "c8f57cf442b81dcd930e0b2d2f19caf118082fb4d2394605def4282b966029b0",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/c8f57cf442b81dcd930e0b2d2f19caf118082fb4d2394605def4282b966029b0.log"
+          },
+          "attempt-3-final-preparation-tests.log": {
+            "bytes": 1495,
+            "sha256": "8256eea55ea37ad4ea2d9fdfc690fa03ac6ed3bdca579f00f23c85d7535d3be3",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/8256eea55ea37ad4ea2d9fdfc690fa03ac6ed3bdca579f00f23c85d7535d3be3.log"
+          },
+          "attempt-3-preparation.json": {
+            "bytes": 523,
+            "sha256": "ec761fecd23e4eeeda25c31e0018d8b6861bee5c401af4e6466235419105ac92",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/ec761fecd23e4eeeda25c31e0018d8b6861bee5c401af4e6466235419105ac92.json"
+          },
+          "batch-progress.json": {
+            "bytes": 3510,
+            "sha256": "5513a6c32b278b515ea0746ce8c0ad4b5b8e4a8757ced60a94132d3c9ee8e9f5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/5513a6c32b278b515ea0746ce8c0ad4b5b8e4a8757ced60a94132d3c9ee8e9f5.json"
+          },
+          "bundle/approval.json": {
+            "bytes": 1487,
+            "sha256": "d4faddd35e9c4a4da4591c70ce6eaab8488243fc82518003ca93cf9a5822f756",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/d4faddd35e9c4a4da4591c70ce6eaab8488243fc82518003ca93cf9a5822f756.json"
+          },
+          "bundle/input-verification.json": {
+            "bytes": 4191,
+            "sha256": "70c8e055e11216e6c962922d324c2111e1d504d001dd67f45e3fe90d7931531b",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/70c8e055e11216e6c962922d324c2111e1d504d001dd67f45e3fe90d7931531b.json"
+          },
+          "bundle/jobs.json": {
+            "bytes": 41253,
+            "sha256": "a00ccd43c0ac96b8c7c0984e87fde4ccc0dec3c57e9e46fc2678e2c9f515531c",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/a00ccd43c0ac96b8c7c0984e87fde4ccc0dec3c57e9e46fc2678e2c9f515531c.json"
+          },
+          "bundle/manifest.json": {
+            "bytes": 906,
+            "sha256": "56086b89c5f3343aa199b73ffb3c3d55d6b4ee89b797b450da264a7fdc57daee",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/56086b89c5f3343aa199b73ffb3c3d55d6b4ee89b797b450da264a7fdc57daee.json"
+          },
+          "bundle/protocol.json": {
+            "bytes": 50802,
+            "sha256": "28b5ac41f19349cc18792e681db4a6c477b1c63f0f1382edd748195f097d9877",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/28b5ac41f19349cc18792e681db4a6c477b1c63f0f1382edd748195f097d9877.json"
+          },
+          "bundle/runtime-manifest.json": {
+            "bytes": 31805,
+            "sha256": "157815d01292fcd32619d21f4b69e77f04db2a2d63f736cb3d98526531cb3c55",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/157815d01292fcd32619d21f4b69e77f04db2a2d63f736cb3d98526531cb3c55.json"
+          },
+          "cleanup-capability-attempt-3-record.json": {
+            "bytes": 246,
+            "sha256": "55073148fb386611222de97dd2e20dcce4ea4b46044c2b27357efe14526d2164",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/55073148fb386611222de97dd2e20dcce4ea4b46044c2b27357efe14526d2164.json"
+          },
+          "cleanup-launcher.json": {
+            "bytes": 53,
+            "sha256": "6689b0c2ced6eb29dc6700fe758f77d13bc6c9a73a0a21fd14243f2dbaec6119",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/6689b0c2ced6eb29dc6700fe758f77d13bc6c9a73a0a21fd14243f2dbaec6119.json"
+          },
+          "launcher.json": {
+            "bytes": 196,
+            "sha256": "23b0def6c9e44fdde76bf8e132670a0378a752027bd623882cfa637d9fc92e2a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/23b0def6c9e44fdde76bf8e132670a0378a752027bd623882cfa637d9fc92e2a.json"
+          },
+          "offline-tests.log": {
+            "bytes": 2183,
+            "sha256": "846d34ca38c8b72010c5108ad4cde602b3bf14386bd6aa9630f85db24cc651b5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/846d34ca38c8b72010c5108ad4cde602b3bf14386bd6aa9630f85db24cc651b5.log"
+          },
+          "preflight.json": {
+            "bytes": 1674,
+            "sha256": "6b2357e92f93ef7e010a81fdd3ef41d07be3e6e01bf21efd87d187c4919fe1e5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/6b2357e92f93ef7e010a81fdd3ef41d07be3e6e01bf21efd87d187c4919fe1e5.json"
+          },
+          "runtime-freeze.txt": {
+            "bytes": 2730,
+            "sha256": "da1cc67624842b1c0cbffa2e0e2b2f9fe8c203971e279d76decdc69b8a0b4ca2",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/da1cc67624842b1c0cbffa2e0e2b2f9fe8c203971e279d76decdc69b8a0b4ca2.txt"
+          },
+          "setup.log": {
+            "bytes": 1594,
+            "sha256": "576af141dfc3aa8fca7ddb52ace39c8ac118bf94549c776de9cb4b6cc0cee206",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/576af141dfc3aa8fca7ddb52ace39c8ac118bf94549c776de9cb4b6cc0cee206.log"
+          },
+          "worker-attempt-3.json": {
+            "bytes": 1594,
+            "sha256": "28e58add6d322a9207eb66c9ec54f5e739b3b566ac113ce3bfdf34e9e11aea95",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-3-verified-launch/evidence/28e58add6d322a9207eb66c9ec54f5e739b3b566ac113ce3bfdf34e9e11aea95.json"
+          }
+        },
+        "credentials_uploaded": false,
+        "full_s3_get_verified": true,
+        "source_code_uploaded": false,
+        "status": "verified",
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-3-verified-launch-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-3-verified-launch"
+      },
+      "remote_offline_tests": 94,
+      "remote_root": "/home/ubuntu/search-crash-repair-20261116-attempt-3",
+      "remote_subtests": 44,
+      "results_publication": {
+        "artifacts": {
+          "attempt-3-audit.json": {
+            "bytes": 135598,
+            "sha256": "3bce1abf371e6a8fae469164870900f7380e63949c8cc3050c7fba35269b15db",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/3bce1abf371e6a8fae469164870900f7380e63949c8cc3050c7fba35269b15db.json"
+          },
+          "attempt-3-final-index.json": {
+            "bytes": 25216,
+            "sha256": "d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304.json"
+          },
+          "attempt-3-final-verification.json": {
+            "bytes": 815,
+            "sha256": "6ed6f01793be68d863db64343ca158d7f5b78ced23245c386d51a1cf3a45a151",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/6ed6f01793be68d863db64343ca158d7f5b78ced23245c386d51a1cf3a45a151.json"
+          },
+          "attempt-3-terminal-state.json": {
+            "bytes": 35817,
+            "sha256": "e6cf692c9eb91d24f32f97d70df24891e231da6b03d58cf94cb139a5ff098ea6",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e6cf692c9eb91d24f32f97d70df24891e231da6b03d58cf94cb139a5ff098ea6.json"
+          },
+          "attempt-4-audit.json": {
+            "bytes": 47999,
+            "sha256": "6c2e33e383e32da326b121929feb2e12a5c4ae1b9e0d828620af49cc2954e436",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/6c2e33e383e32da326b121929feb2e12a5c4ae1b9e0d828620af49cc2954e436.json"
+          },
+          "attempt-4-final-index.json": {
+            "bytes": 11190,
+            "sha256": "877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75.json"
+          },
+          "attempt-4-final-verification.json": {
+            "bytes": 813,
+            "sha256": "ab579129d72320fbab66853d31a0f5a41bb07b504465e0a874cf0d36d86daf76",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ab579129d72320fbab66853d31a0f5a41bb07b504465e0a874cf0d36d86daf76.json"
+          },
+          "attempt-4-launch-export-status.json": {
+            "bytes": 639,
+            "sha256": "f2eb512be477e53dedaa86c26276c66f3f30a39ca1093febcb206c761b9f77bd",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/f2eb512be477e53dedaa86c26276c66f3f30a39ca1093febcb206c761b9f77bd.json"
+          },
+          "attempt-4-parent-audit.json": {
+            "bytes": 20630,
+            "sha256": "e0077c79ad6b01a55fb0b8b4350e6b7563385641d09053f6236e804101798c9c",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e0077c79ad6b01a55fb0b8b4350e6b7563385641d09053f6236e804101798c9c.json"
+          },
+          "attempt-4-terminal-state.json": {
+            "bytes": 17461,
+            "sha256": "909b8ba75ccf25f060f4e1935965f7672220da65d7bed350d6d4f643d570fa12",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/909b8ba75ccf25f060f4e1935965f7672220da65d7bed350d6d4f643d570fa12.json"
+          },
+          "comparison/checkpoints.csv": {
+            "bytes": 14406,
+            "sha256": "58b42341897f889fba4390e951407573d59cf8797e1f49e52de7c12868b48d28",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/58b42341897f889fba4390e951407573d59cf8797e1f49e52de7c12868b48d28.csv"
+          },
+          "comparison/comparison.json": {
+            "bytes": 117525,
+            "sha256": "e248bd566ea44fd64035b14a626d59b49dc67a7b390a8b94aae89dafe638b4fb",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e248bd566ea44fd64035b14a626d59b49dc67a7b390a8b94aae89dafe638b4fb.json"
+          },
+          "comparison/depth-attainment.png": {
+            "bytes": 197904,
+            "sha256": "ce37e1c87d9da066fffed76ede8812fec756d86b8ab101af178ce2393afb10a8",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ce37e1c87d9da066fffed76ede8812fec756d86b8ab101af178ce2393afb10a8.png"
+          },
+          "comparison/depth-selection-with-continuations.json": {
+            "bytes": 8702339,
+            "sha256": "5b97713242d62919a8181772a2ee5abd4beeea2dfb569e1992e0d64dccb120fd",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/5b97713242d62919a8181772a2ee5abd4beeea2dfb569e1992e0d64dccb120fd.json"
+          },
+          "comparison/depth-selection.json": {
+            "bytes": 2959318,
+            "sha256": "4502573c5245534bc36db7ef63997a5de932ac75754d4df34da96186b565b708",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/4502573c5245534bc36db7ef63997a5de932ac75754d4df34da96186b565b708.json"
+          },
+          "comparison/fixed-budget.csv": {
+            "bytes": 1516,
+            "sha256": "ef8cae04a5a190a10acba6a88f33b7e16aecb3550de8d882c84df1803d7a81b8",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ef8cae04a5a190a10acba6a88f33b7e16aecb3550de8d882c84df1803d7a81b8.csv"
+          },
+          "comparison/recovery-diagnostics.json": {
+            "bytes": 6084,
+            "sha256": "546c7173ea7b138c09c98e40b08bdc83c8ad77d8739ccd46dcc38bb2b5d357da",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/546c7173ea7b138c09c98e40b08bdc83c8ad77d8739ccd46dcc38bb2b5d357da.json"
+          },
+          "comparison/searches.csv": {
+            "bytes": 29432,
+            "sha256": "c39b0235370a1e33fc39fc5c9b66f9181f4b4e6a32f9183ac5dd1d8f89340350",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/c39b0235370a1e33fc39fc5c9b66f9181f4b4e6a32f9183ac5dd1d8f89340350.csv"
+          },
+          "continuation-depth-selection-reference.json": {
+            "bytes": 344,
+            "sha256": "3644f28ad1b177995e95dd73998e8086361c37e970a04304d518c83208809ae5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/3644f28ad1b177995e95dd73998e8086361c37e970a04304d518c83208809ae5.json"
+          },
+          "coordinated-shutdown-events.jsonl": {
+            "bytes": 405,
+            "sha256": "400817dd178dd8d8f3ffaf8ea75f6279247c70381102d08c2695191647766b39",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/400817dd178dd8d8f3ffaf8ea75f6279247c70381102d08c2695191647766b39.jsonl"
+          },
+          "coordinated-shutdown-launcher.json": {
+            "bytes": 172,
+            "sha256": "cb9f132a4825f22cc17cf8c38de3449706e1ef7e36d6cea15ca3282e823eb7f0",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/cb9f132a4825f22cc17cf8c38de3449706e1ef7e36d6cea15ca3282e823eb7f0.json"
+          },
+          "final-billing-observations.json": {
+            "bytes": 2308,
+            "sha256": "4fd38d617cad4b21b82ee99c04c192653c0698a9d1f18554013fd6599ef02d82",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/4fd38d617cad4b21b82ee99c04c192653c0698a9d1f18554013fd6599ef02d82.json"
+          },
+          "final-cost-accounting.json": {
+            "bytes": 891,
+            "sha256": "00c20525f5bc7ccf11c513c14246232e923a9b43bea84648fd91993802a09e1b",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/00c20525f5bc7ccf11c513c14246232e923a9b43bea84648fd91993802a09e1b.json"
+          },
+          "final-repair-audit.json": {
+            "bytes": 138161,
+            "sha256": "2d219013365aa00346b2bad11709d4f61019d4ec43d206d6afba3b22d3a8ee83",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/2d219013365aa00346b2bad11709d4f61019d4ec43d206d6afba3b22d3a8ee83.json"
+          },
+          "final-worker-cleanup.json": {
+            "bytes": 1303,
+            "sha256": "b85f4be593da3807ebbb7f7a5e82393379279a2e542ac44fa9048c97b554ce98",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/b85f4be593da3807ebbb7f7a5e82393379279a2e542ac44fa9048c97b554ce98.json"
+          },
+          "original-comparison-inputs/restoration-verification.json": {
+            "bytes": 210385,
+            "sha256": "cf27e2369521ccd2e73981e7cbfccf877fe864137898fd0650a87abae63c6d3e",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/cf27e2369521ccd2e73981e7cbfccf877fe864137898fd0650a87abae63c6d3e.json"
+          }
+        },
+        "credentials_uploaded": false,
+        "full_s3_get_verified": true,
+        "source_code_uploaded": false,
+        "status": "verified",
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-final-audit-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-final-audit"
+      },
+      "runtime_manifest_sha256": "157815d01292fcd32619d21f4b69e77f04db2a2d63f736cb3d98526531cb3c55",
+      "same_worker_same_keys_no_budget_reset": true,
+      "scientific_status_by_seed": {
+        "103": "exhausted",
+        "461": "failed",
+        "587": "failed"
+      },
+      "status": "terminal_independently_verified",
+      "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-3-study"
+    },
+    {
+      "attempt": 4,
+      "attempt_model_usd": "8.4980065",
+      "deployed_bundle": "runs/search-crash-repair-20261116/remote-launch-attempt-4/bundle",
+      "final_backup": {
+        "archive": {
+          "bytes": 5436058,
+          "sha256": "efbac21b7a57f29d84649ecee9d3fc37be9e340aab3bd619d14437f111945ecf",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-4-study/search-final/efbac21b7a57f29d84649ecee9d3fc37be9e340aab3bd619d14437f111945ecf.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "independent_member_audit": true,
+        "index": {
+          "bytes": 11190,
+          "sha256": "877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-4-study/search-final/877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75.json"
+        },
+        "members": 51,
+        "status": "verified",
+        "verified_at_unix": 1794873740.8257718,
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-4-study-search-final:v0",
+        "wandb_download_verified": true,
+        "wandb_state": "COMMITTED"
+      },
+      "final_catalog_backup": {
+        "archive": {
+          "bytes": 17390,
+          "sha256": "2a56c6cf7040231d749e5447968c5c0d76dddcc9d17b534361b1a3939f315033",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-4-study/final-catalog/2a56c6cf7040231d749e5447968c5c0d76dddcc9d17b534361b1a3939f315033.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "independent_member_audit": true,
+        "index": {
+          "bytes": 712,
+          "sha256": "6212c488100460eae3f5d553255ecdabd8a663a7d9e00aeda9215ef1c0245f0f",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/search-crash-repair-20261116-attempt-4-study/final-catalog/6212c488100460eae3f5d553255ecdabd8a663a7d9e00aeda9215ef1c0245f0f.json"
+        },
+        "members": 2,
+        "reconstructed_from_verified_catalog": true,
+        "status": "verified",
+        "verified_at_unix": 1794873804.590071,
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-4-study-final-catalog:v0",
+        "wandb_download_verified": true,
+        "wandb_state": "COMMITTED"
+      },
+      "launcher": {
+        "instance_id": "i-0a47aa55e14c40a29",
+        "pid": 12493,
+        "remote_root": "/home/ubuntu/search-crash-repair-20261116-attempt-4",
+        "start_ticks": "716278",
+        "started_at_unix": 1794868904.4557245
+      },
+      "local_offline_tests": 112,
+      "local_subtests": 45,
+      "manifest_sha256": "be281535114fffa612a699e8e15a05ace7fa7abdfac46158ce0c0ae9246be6be",
+      "original_absolute_deadlines_unchanged": true,
+      "preflight": {
+        "checked_at": "2026-11-16T22:41:11.238634+00:00",
+        "instance_id": "i-0a47aa55e14c40a29",
+        "s3_full_get_verified": true,
+        "s3_probe": {
+          "bytes": 803,
+          "sha256": "c7ff8ad5f4c7ce451524ac5cd27f4239ce791bb88453deab7b4dd78debc954f7",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-preflight/probe/c7ff8ad5f4c7ce451524ac5cd27f4239ce791bb88453deab7b4dd78debc954f7.json"
+        },
+        "scientific_dispatch_started": false,
+        "scoped_keys": [
+          {
+            "cap_usd": 29.34,
+            "execution_id": "search-crash-repair-20261116-seed-461-attempt-4",
+            "usage": 8.1542471
+          }
+        ],
+        "source_files": 107,
+        "status": "passed",
+        "tests_log_sha256": "1455b8621b85be7ed0d5df8f6257bf6ca2f7b1f5a62fe30cd1dcc77183afee0a",
+        "tests_summary": "3 passed, 16 deselected, 1 warning in 3.43s",
+        "timer": "NextElapseUSecRealtime=Tue 2026-11-17 06:25:20 UTC\nActiveState=active\n",
+        "versions": {
+          "RBApy": "3.0.3",
+          "RBAtools": "2.0.1",
+          "cobra": "0.32.1",
+          "google-adk": "2.13.0",
+          "litellm": "1.106.4",
+          "pandas": "2.3.3"
+        },
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-4-preflight-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-4-preflight",
+        "whole_cell_validation_authorized": false
+      },
+      "preflight_sha256": "857f58544f2fd3a28bd117b3cff017157b03812d56d8ae28ef8d8a48af9265f6",
+      "prepared_bundle": "runs/search-crash-repair-20261116/bundle-attempt-4",
+      "preservation_verified": true,
+      "protocol_sha256": "90c7d7a667e351c79d3116b45c7f650837a329aa58d544a3d246fed9ac73ae44",
+      "publication": {
+        "artifacts": {
+          "attempt-4-parent-audit.json": {
+            "bytes": 20630,
+            "sha256": "e0077c79ad6b01a55fb0b8b4350e6b7563385641d09053f6236e804101798c9c",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/e0077c79ad6b01a55fb0b8b4350e6b7563385641d09053f6236e804101798c9c.json"
+          },
+          "attempt-4-preparation.json": {
+            "bytes": 503,
+            "sha256": "c5c90e6954c8fdc8b22552e5481bd83478edbb97fd7a7057edc8f882653b4719",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/c5c90e6954c8fdc8b22552e5481bd83478edbb97fd7a7057edc8f882653b4719.json"
+          },
+          "attempt-4-tests.log": {
+            "bytes": 825,
+            "sha256": "89511b553efc3c4358972639f449939e4917fd2c6901d0a4e8d35958df2b22f1",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/89511b553efc3c4358972639f449939e4917fd2c6901d0a4e8d35958df2b22f1.log"
+          },
+          "batch-progress.json": {
+            "bytes": 3330,
+            "sha256": "58a45e7551672a16aa52278d3c2174adbcfaef7a875ed190f1b09f0756c6375b",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/58a45e7551672a16aa52278d3c2174adbcfaef7a875ed190f1b09f0756c6375b.json"
+          },
+          "bundle/approval.json": {
+            "bytes": 1529,
+            "sha256": "00c8a20c2fada0d9bfc8021e48a140e558c8f31bc914bd6b6266b38b53dc8d81",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/00c8a20c2fada0d9bfc8021e48a140e558c8f31bc914bd6b6266b38b53dc8d81.json"
+          },
+          "bundle/input-verification.json": {
+            "bytes": 4191,
+            "sha256": "70c8e055e11216e6c962922d324c2111e1d504d001dd67f45e3fe90d7931531b",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/70c8e055e11216e6c962922d324c2111e1d504d001dd67f45e3fe90d7931531b.json"
+          },
+          "bundle/jobs.json": {
+            "bytes": 12877,
+            "sha256": "6202787bc0cdbf5af0279a267c03c2bc0fba1bbdf2b136363b90da9d1c77deb0",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/6202787bc0cdbf5af0279a267c03c2bc0fba1bbdf2b136363b90da9d1c77deb0.json"
+          },
+          "bundle/manifest.json": {
+            "bytes": 906,
+            "sha256": "be281535114fffa612a699e8e15a05ace7fa7abdfac46158ce0c0ae9246be6be",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/be281535114fffa612a699e8e15a05ace7fa7abdfac46158ce0c0ae9246be6be.json"
+          },
+          "bundle/protocol.json": {
+            "bytes": 27072,
+            "sha256": "90c7d7a667e351c79d3116b45c7f650837a329aa58d544a3d246fed9ac73ae44",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/90c7d7a667e351c79d3116b45c7f650837a329aa58d544a3d246fed9ac73ae44.json"
+          },
+          "bundle/runtime-manifest.json": {
+            "bytes": 31921,
+            "sha256": "d55c9555cac2e5c202e3ea0893bb16aa36ec44ad8c53c3bc8474e3b863e8079e",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/d55c9555cac2e5c202e3ea0893bb16aa36ec44ad8c53c3bc8474e3b863e8079e.json"
+          },
+          "coordinated-shutdown-events.jsonl": {
+            "bytes": 203,
+            "sha256": "02b7c2580a50ca4d0bdf69bc5bb68b3177ed79aaf3f866753e39128dc315f301",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/02b7c2580a50ca4d0bdf69bc5bb68b3177ed79aaf3f866753e39128dc315f301.jsonl"
+          },
+          "coordinated-shutdown-launcher.json": {
+            "bytes": 172,
+            "sha256": "cb9f132a4825f22cc17cf8c38de3449706e1ef7e36d6cea15ca3282e823eb7f0",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/cb9f132a4825f22cc17cf8c38de3449706e1ef7e36d6cea15ca3282e823eb7f0.json"
+          },
+          "coordinated-shutdown.log": {
+            "bytes": 203,
+            "sha256": "02b7c2580a50ca4d0bdf69bc5bb68b3177ed79aaf3f866753e39128dc315f301",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/02b7c2580a50ca4d0bdf69bc5bb68b3177ed79aaf3f866753e39128dc315f301.log"
+          },
+          "launcher.json": {
+            "bytes": 199,
+            "sha256": "17c6fe4b3808c27f6a75ee20b9abf92c50ed1171e0b03551677c68e531268125",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/17c6fe4b3808c27f6a75ee20b9abf92c50ed1171e0b03551677c68e531268125.json"
+          },
+          "offline-tests.log": {
+            "bytes": 2181,
+            "sha256": "1455b8621b85be7ed0d5df8f6257bf6ca2f7b1f5a62fe30cd1dcc77183afee0a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/1455b8621b85be7ed0d5df8f6257bf6ca2f7b1f5a62fe30cd1dcc77183afee0a.log"
+          },
+          "preflight.json": {
+            "bytes": 1400,
+            "sha256": "857f58544f2fd3a28bd117b3cff017157b03812d56d8ae28ef8d8a48af9265f6",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/857f58544f2fd3a28bd117b3cff017157b03812d56d8ae28ef8d8a48af9265f6.json"
+          },
+          "runtime-freeze.txt": {
+            "bytes": 2730,
+            "sha256": "da1cc67624842b1c0cbffa2e0e2b2f9fe8c203971e279d76decdc69b8a0b4ca2",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/da1cc67624842b1c0cbffa2e0e2b2f9fe8c203971e279d76decdc69b8a0b4ca2.txt"
+          },
+          "setup.log": {
+            "bytes": 1594,
+            "sha256": "e4f567365a21a04187aa3ff96fec63d89b03176604fffdb6fbd6aa8ef084e18a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/e4f567365a21a04187aa3ff96fec63d89b03176604fffdb6fbd6aa8ef084e18a.log"
+          },
+          "worker-attempt-4.json": {
+            "bytes": 1564,
+            "sha256": "6df11de492ed5bb810178add31d3ee81ca254ad624cf3ee334c8ea241b23b030",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/attempt-4-verified-launch/evidence/6df11de492ed5bb810178add31d3ee81ca254ad624cf3ee334c8ea241b23b030.json"
+          }
+        },
+        "credentials_uploaded": false,
+        "full_s3_get_verified": true,
+        "source_code_uploaded": false,
+        "status": "verified",
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-attempt-4-verified-launch-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-4-verified-launch"
+      },
+      "remote_offline_tests": 96,
+      "remote_root": "/home/ubuntu/search-crash-repair-20261116-attempt-4",
+      "remote_subtests": 45,
+      "results_publication": {
+        "artifacts": {
+          "attempt-3-audit.json": {
+            "bytes": 135598,
+            "sha256": "3bce1abf371e6a8fae469164870900f7380e63949c8cc3050c7fba35269b15db",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/3bce1abf371e6a8fae469164870900f7380e63949c8cc3050c7fba35269b15db.json"
+          },
+          "attempt-3-final-index.json": {
+            "bytes": 25216,
+            "sha256": "d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304.json"
+          },
+          "attempt-3-final-verification.json": {
+            "bytes": 815,
+            "sha256": "6ed6f01793be68d863db64343ca158d7f5b78ced23245c386d51a1cf3a45a151",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/6ed6f01793be68d863db64343ca158d7f5b78ced23245c386d51a1cf3a45a151.json"
+          },
+          "attempt-3-terminal-state.json": {
+            "bytes": 35817,
+            "sha256": "e6cf692c9eb91d24f32f97d70df24891e231da6b03d58cf94cb139a5ff098ea6",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e6cf692c9eb91d24f32f97d70df24891e231da6b03d58cf94cb139a5ff098ea6.json"
+          },
+          "attempt-4-audit.json": {
+            "bytes": 47999,
+            "sha256": "6c2e33e383e32da326b121929feb2e12a5c4ae1b9e0d828620af49cc2954e436",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/6c2e33e383e32da326b121929feb2e12a5c4ae1b9e0d828620af49cc2954e436.json"
+          },
+          "attempt-4-final-index.json": {
+            "bytes": 11190,
+            "sha256": "877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75.json"
+          },
+          "attempt-4-final-verification.json": {
+            "bytes": 813,
+            "sha256": "ab579129d72320fbab66853d31a0f5a41bb07b504465e0a874cf0d36d86daf76",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ab579129d72320fbab66853d31a0f5a41bb07b504465e0a874cf0d36d86daf76.json"
+          },
+          "attempt-4-launch-export-status.json": {
+            "bytes": 639,
+            "sha256": "f2eb512be477e53dedaa86c26276c66f3f30a39ca1093febcb206c761b9f77bd",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/f2eb512be477e53dedaa86c26276c66f3f30a39ca1093febcb206c761b9f77bd.json"
+          },
+          "attempt-4-parent-audit.json": {
+            "bytes": 20630,
+            "sha256": "e0077c79ad6b01a55fb0b8b4350e6b7563385641d09053f6236e804101798c9c",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e0077c79ad6b01a55fb0b8b4350e6b7563385641d09053f6236e804101798c9c.json"
+          },
+          "attempt-4-terminal-state.json": {
+            "bytes": 17461,
+            "sha256": "909b8ba75ccf25f060f4e1935965f7672220da65d7bed350d6d4f643d570fa12",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/909b8ba75ccf25f060f4e1935965f7672220da65d7bed350d6d4f643d570fa12.json"
+          },
+          "comparison/checkpoints.csv": {
+            "bytes": 14406,
+            "sha256": "58b42341897f889fba4390e951407573d59cf8797e1f49e52de7c12868b48d28",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/58b42341897f889fba4390e951407573d59cf8797e1f49e52de7c12868b48d28.csv"
+          },
+          "comparison/comparison.json": {
+            "bytes": 117525,
+            "sha256": "e248bd566ea44fd64035b14a626d59b49dc67a7b390a8b94aae89dafe638b4fb",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/e248bd566ea44fd64035b14a626d59b49dc67a7b390a8b94aae89dafe638b4fb.json"
+          },
+          "comparison/depth-attainment.png": {
+            "bytes": 197904,
+            "sha256": "ce37e1c87d9da066fffed76ede8812fec756d86b8ab101af178ce2393afb10a8",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ce37e1c87d9da066fffed76ede8812fec756d86b8ab101af178ce2393afb10a8.png"
+          },
+          "comparison/depth-selection-with-continuations.json": {
+            "bytes": 8702339,
+            "sha256": "5b97713242d62919a8181772a2ee5abd4beeea2dfb569e1992e0d64dccb120fd",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/5b97713242d62919a8181772a2ee5abd4beeea2dfb569e1992e0d64dccb120fd.json"
+          },
+          "comparison/depth-selection.json": {
+            "bytes": 2959318,
+            "sha256": "4502573c5245534bc36db7ef63997a5de932ac75754d4df34da96186b565b708",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/4502573c5245534bc36db7ef63997a5de932ac75754d4df34da96186b565b708.json"
+          },
+          "comparison/fixed-budget.csv": {
+            "bytes": 1516,
+            "sha256": "ef8cae04a5a190a10acba6a88f33b7e16aecb3550de8d882c84df1803d7a81b8",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/ef8cae04a5a190a10acba6a88f33b7e16aecb3550de8d882c84df1803d7a81b8.csv"
+          },
+          "comparison/recovery-diagnostics.json": {
+            "bytes": 6084,
+            "sha256": "546c7173ea7b138c09c98e40b08bdc83c8ad77d8739ccd46dcc38bb2b5d357da",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/546c7173ea7b138c09c98e40b08bdc83c8ad77d8739ccd46dcc38bb2b5d357da.json"
+          },
+          "comparison/searches.csv": {
+            "bytes": 29432,
+            "sha256": "c39b0235370a1e33fc39fc5c9b66f9181f4b4e6a32f9183ac5dd1d8f89340350",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/c39b0235370a1e33fc39fc5c9b66f9181f4b4e6a32f9183ac5dd1d8f89340350.csv"
+          },
+          "continuation-depth-selection-reference.json": {
+            "bytes": 344,
+            "sha256": "3644f28ad1b177995e95dd73998e8086361c37e970a04304d518c83208809ae5",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/3644f28ad1b177995e95dd73998e8086361c37e970a04304d518c83208809ae5.json"
+          },
+          "coordinated-shutdown-events.jsonl": {
+            "bytes": 405,
+            "sha256": "400817dd178dd8d8f3ffaf8ea75f6279247c70381102d08c2695191647766b39",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/400817dd178dd8d8f3ffaf8ea75f6279247c70381102d08c2695191647766b39.jsonl"
+          },
+          "coordinated-shutdown-launcher.json": {
+            "bytes": 172,
+            "sha256": "cb9f132a4825f22cc17cf8c38de3449706e1ef7e36d6cea15ca3282e823eb7f0",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/cb9f132a4825f22cc17cf8c38de3449706e1ef7e36d6cea15ca3282e823eb7f0.json"
+          },
+          "final-billing-observations.json": {
+            "bytes": 2308,
+            "sha256": "4fd38d617cad4b21b82ee99c04c192653c0698a9d1f18554013fd6599ef02d82",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/4fd38d617cad4b21b82ee99c04c192653c0698a9d1f18554013fd6599ef02d82.json"
+          },
+          "final-cost-accounting.json": {
+            "bytes": 891,
+            "sha256": "00c20525f5bc7ccf11c513c14246232e923a9b43bea84648fd91993802a09e1b",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/00c20525f5bc7ccf11c513c14246232e923a9b43bea84648fd91993802a09e1b.json"
+          },
+          "final-repair-audit.json": {
+            "bytes": 138161,
+            "sha256": "2d219013365aa00346b2bad11709d4f61019d4ec43d206d6afba3b22d3a8ee83",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/2d219013365aa00346b2bad11709d4f61019d4ec43d206d6afba3b22d3a8ee83.json"
+          },
+          "final-worker-cleanup.json": {
+            "bytes": 1303,
+            "sha256": "b85f4be593da3807ebbb7f7a5e82393379279a2e542ac44fa9048c97b554ce98",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/b85f4be593da3807ebbb7f7a5e82393379279a2e542ac44fa9048c97b554ce98.json"
+          },
+          "original-comparison-inputs/restoration-verification.json": {
+            "bytes": 210385,
+            "sha256": "cf27e2369521ccd2e73981e7cbfccf877fe864137898fd0650a87abae63c6d3e",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/final-audit/evidence/cf27e2369521ccd2e73981e7cbfccf877fe864137898fd0650a87abae63c6d3e.json"
+          }
+        },
+        "credentials_uploaded": false,
+        "full_s3_get_verified": true,
+        "source_code_uploaded": false,
+        "status": "verified",
+        "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-final-audit-data:v0",
+        "wandb_download_verified": true,
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-final-audit"
+      },
+      "runtime_manifest_sha256": "d55c9555cac2e5c202e3ea0893bb16aa36ec44ad8c53c3bc8474e3b863e8079e",
+      "same_worker_same_keys_no_budget_reset": true,
+      "scientific_status_by_seed": {
+        "461": "failed"
+      },
+      "shutdown_coordination": {
+        "pid": 11970,
+        "scope": "Only the original dedicated worker, attempts 3 and 4; hard stop remains unchanged",
+        "start_ticks": "709921",
+        "started_at_unix": 1794868840.8867142
+      },
+      "status": "terminal_independently_verified",
+      "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-attempt-4-study"
+    }
+  ],
+  "repair_budget": {
+    "estimated_model_usd": [
+      50,
+      65
+    ],
+    "historical_cost_basis": "228 remaining candidates at approximately $0.25 per candidate from the one completed adaptive run; not a guaranteed price.",
+    "instance_type": "m7i.2xlarge",
+    "maximum_compute_usd_at_checked_rate": 4.8384,
+    "maximum_new_model_usd": "71.51",
+    "maximum_worker_hours": 12,
+    "nonmodel_cap_usd": 13.49,
+    "total_cap_usd": 85
+  },
+  "repairs": [
+    {
+      "accounted_prior_model_spend_usd": "11.44355978",
+      "attempt_1_result": {
+        "candidates": 51,
+        "cumulative_model_spend_usd": "11.86150088",
+        "fixed_deadline_unix": 1794869288.0134592,
+        "inherited_adk_events": 836,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "20b93c09330e5e556445365569d9e64f7a37047e5129791483a4ad902bdf97f5",
+        "settled_key_usage_usd": "0.4179411",
+        "terminal": {
+          "cpu_hours": 0.0308783725,
+          "elapsed_since_first_attempt_s": 138.68208074569702,
+          "error": {
+            "message": "ADK MODEL_RETURNED_NO_CONTENT: The model returned no actionable content (finish_reason=STOP with thought-only or whitespace-only parts).",
+            "type": "RuntimeError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-103",
+          "inherited_candidates": 49,
+          "model_spend_usd": 11.78327408,
+          "new_model_spend_usd": 0.3397143,
+          "prior_model_spend_usd": "11.36652542",
+          "repair_cpu_hours": 0.001965700555555555,
+          "repair_wall_time_s": 138.68207931518555,
+          "settled_prior_model_spend_usd": "11.44355978",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 6574.707740306854
+        }
+      },
+      "attempt_2_execution": {
+        "credential_id": "search-crash-repair-20261116-seed-103",
+        "deadline_unix": 1794869288.0134592,
+        "execution_id": "search-crash-repair-20261116-seed-103-attempt-2",
+        "inherited_candidates": 51,
+        "key_cap_usd": "18.55",
+        "key_usage_at_resume_usd": "0.4179411",
+        "wandb_id": "55c0dc810e418960",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/55c0dc810e418960"
+      },
+      "attempt_2_result": {
+        "candidates": 91,
+        "completed_evaluations": 91,
+        "cumulative_model_spend_usd": "24.08176584",
+        "fixed_deadline_unix": 1794869288.0134592,
+        "inherited_adk_events": 863,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "0831c8aa90286302807ab4bf0a771b05b536aa14ba4f7b63551ca13088be5c21",
+        "settled_key_usage_usd": "12.63820606",
+        "terminal": {
+          "cpu_hours": 0.06612447666666668,
+          "cumulative_repair_key_spend_usd": 12.63820606,
+          "elapsed_since_first_attempt_s": 4987.880421638489,
+          "error": {
+            "message": "litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"moonshotai/kimi-k3.1-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"DeepInfra\",\"is_byok\":false,\"provider_error_code\":\"engine_overloaded\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.\"}},\"user_id\":\"org_3DRmPoBm9nPs2hKr1bClaU4zO5X\"}",
+            "type": "RateLimitError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-103-attempt-2",
+          "inherited_candidates": 51,
+          "model_spend_usd": 24.08176584,
+          "new_model_spend_usd": 12.22026496,
+          "prior_model_spend_usd": "11.78327408",
+          "prior_repair_key_spend_usd": "0.4179411",
+          "repair_cpu_hours": 0.035246104166666674,
+          "repair_wall_time_s": 4987.880419969559,
+          "settled_prior_model_spend_usd": "11.44355978",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 11562.588160276413
+        }
+      },
+      "attempt_3_execution": {
+        "credential_id": "search-crash-repair-20261116-seed-103",
+        "deadline_unix": 1794869288.0134592,
+        "execution_id": "search-crash-repair-20261116-seed-103-attempt-3",
+        "inherited_candidates": 91,
+        "key_cap_usd": "18.55",
+        "key_usage_at_resume_usd": "12.63820606",
+        "wandb_id": "1aa15219dd5ec014",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/1aa15219dd5ec014"
+      },
+      "attempt_3_result": {
+        "candidates": 91,
+        "completed_evaluations": 91,
+        "cumulative_model_spend_usd": "24.17400932",
+        "fixed_deadline_unix": 1794869288.0134592,
+        "inherited_adk_events": 1845,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "dee8b12a2cdc111618ffa56d56804d1a00eaf896045c8b834f9a3efc8878fa7c",
+        "settled_key_usage_usd": "12.73044954",
+        "terminal": {
+          "cpu_hours": 0.06906621361111112,
+          "cumulative_repair_key_spend_usd": 12.63820606,
+          "elapsed_since_first_attempt_s": 214.89914107322693,
+          "error": null,
+          "execution_id": "search-crash-repair-20261116-seed-103-attempt-3",
+          "inherited_candidates": 91,
+          "model_spend_usd": 24.08176584,
+          "new_model_spend_usd": 0.0,
+          "prior_model_spend_usd": "24.08176584",
+          "prior_repair_key_spend_usd": "12.63820606",
+          "repair_cpu_hours": 0.002941736944444444,
+          "repair_wall_time_s": 214.89913988113403,
+          "settled_prior_model_spend_usd": "11.44355978",
+          "status": "exhausted",
+          "stop_reason": "no_proposals",
+          "validation_started": false,
+          "wall_time_s": 11777.487300157547
+        }
+      },
+      "execution_id": "search-crash-repair-20261116-seed-103",
+      "inherited_candidates": 49,
+      "parent_checkpoint": {
+        "bytes": 3622008,
+        "sha256": "e95e051866ff7d162cd2f9c0a958b40d7bc1fc82301c1e36bf354b9dd1969407",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-replication-20261109/search-replication-20261109-adaptive-literature-seed-103-service-resume2/archives/e95e051866ff7d162cd2f9c0a958b40d7bc1fc82301c1e36bf354b9dd1969407.tar.gz"
+      },
+      "remaining_candidate_slots": 51,
+      "remaining_model_cap_usd": "18.55",
+      "scientific_run_id": "search-replication-20261109-adaptive-literature-seed-103",
+      "seed": 103,
+      "wandb_id": "9bf7a94e9b76f04a",
+      "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/9bf7a94e9b76f04a"
+    },
+    {
+      "accounted_prior_model_spend_usd": "0.65365434",
+      "attempt_1_result": {
+        "candidates": 6,
+        "cumulative_model_spend_usd": "1.84216324",
+        "fixed_deadline_unix": 1794874914.7463655,
+        "inherited_adk_events": 58,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "d8f2655f611de28e5123e8c478e4c6fe8602f5f676e767eed6d2c98d81f1768c",
+        "settled_key_usage_usd": "1.1885089",
+        "terminal": {
+          "cpu_hours": 0.005432899722222223,
+          "elapsed_since_first_attempt_s": 431.1075077056885,
+          "error": {
+            "message": "ADK MODEL_RETURNED_NO_CONTENT: The model returned no actionable content (finish_reason=STOP with thought-only or whitespace-only parts).",
+            "type": "RuntimeError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-461",
+          "inherited_candidates": 2,
+          "model_spend_usd": 1.75496654,
+          "new_model_spend_usd": 1.1013122,
+          "prior_model_spend_usd": "0.62787514",
+          "repair_cpu_hours": 0.002377789166666667,
+          "repair_wall_time_s": 431.1075065135956,
+          "settled_prior_model_spend_usd": "0.65365434",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 1240.4439029693604
+        }
+      },
+      "attempt_2_execution": {
+        "credential_id": "search-crash-repair-20261116-seed-461",
+        "deadline_unix": 1794874914.7463655,
+        "execution_id": "search-crash-repair-20261116-seed-461-attempt-2",
+        "inherited_candidates": 6,
+        "key_cap_usd": "29.34",
+        "key_usage_at_resume_usd": "1.1885089",
+        "wandb_id": "ad8bbdf4dbee21d9",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/ad8bbdf4dbee21d9"
+      },
+      "attempt_2_result": {
+        "candidates": 12,
+        "completed_evaluations": 12,
+        "cumulative_model_spend_usd": "3.53128414",
+        "fixed_deadline_unix": 1794874914.7463655,
+        "inherited_adk_events": 130,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "75ac1a3c45f7614d983dcf0f6971804c5729dd6ca125103609fe91a855e30d54",
+        "settled_key_usage_usd": "2.8776298",
+        "terminal": {
+          "cpu_hours": 0.009229803333333335,
+          "cumulative_repair_key_spend_usd": 2.8776298,
+          "elapsed_since_first_attempt_s": 737.1281566619873,
+          "error": {
+            "message": "litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"moonshotai/kimi-k3.1-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"DeepInfra\",\"is_byok\":false,\"provider_error_code\":\"engine_overloaded\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.\"}},\"user_id\":\"org_3DRmPoBm9nPs2hKr1bClaU4zO5X\"}",
+            "type": "RateLimitError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-461-attempt-2",
+          "inherited_candidates": 6,
+          "model_spend_usd": 3.53128414,
+          "new_model_spend_usd": 1.6891209,
+          "prior_model_spend_usd": "1.75496654",
+          "prior_repair_key_spend_usd": "1.1885089",
+          "repair_cpu_hours": 0.0037969036111111117,
+          "repair_wall_time_s": 737.1281549930573,
+          "settled_prior_model_spend_usd": "0.65365434",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 1977.5720579624176
+        }
+      },
+      "attempt_3_execution": {
+        "credential_id": "search-crash-repair-20261116-seed-461",
+        "deadline_unix": 1794874914.7463655,
+        "execution_id": "search-crash-repair-20261116-seed-461-attempt-3",
+        "inherited_candidates": 12,
+        "key_cap_usd": "29.34",
+        "key_usage_at_resume_usd": "2.8776298",
+        "wandb_id": "0bca558e7ef79a7e",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/0bca558e7ef79a7e"
+      },
+      "attempt_3_result": {
+        "candidates": 33,
+        "completed_evaluations": 33,
+        "cumulative_model_spend_usd": "8.80790144",
+        "fixed_deadline_unix": 1794874914.7463655,
+        "inherited_adk_events": 231,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "7af6287f419e57a820644517ec613ebebb6d27d9fcb917c534ce3902ffa9a9ea",
+        "settled_key_usage_usd": "8.1542471",
+        "terminal": {
+          "cpu_hours": 0.02714196388888889,
+          "cumulative_repair_key_spend_usd": 8.1019667,
+          "elapsed_since_first_attempt_s": 6192.061897993088,
+          "error": {
+            "message": "ADK RateLimitError: litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"moonshotai/kimi-k3.1-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"DeepInfra\",\"is_byok\":false,\"provider_error_code\":\"engine_overloaded\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.\"}},\"user_id\":\"org_3DRmPoBm9nPs2hKr1bClaU4zO5X\"}",
+            "type": "RuntimeError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-461-attempt-3",
+          "inherited_candidates": 12,
+          "model_spend_usd": 8.75562104,
+          "new_model_spend_usd": 5.2243369,
+          "prior_model_spend_usd": "3.53128414",
+          "prior_repair_key_spend_usd": "2.8776298",
+          "repair_cpu_hours": 0.017912160555555556,
+          "repair_wall_time_s": 6192.061896562576,
+          "settled_prior_model_spend_usd": "0.65365434",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 8169.633954524994
+        }
+      },
+      "attempt_4_execution": {
+        "credential_id": "search-crash-repair-20261116-seed-461",
+        "deadline_unix": 1794874914.7463655,
+        "execution_id": "search-crash-repair-20261116-seed-461-attempt-4",
+        "inherited_candidates": 33,
+        "key_cap_usd": "29.34",
+        "key_usage_at_resume_usd": "8.1542471",
+        "wandb_id": "c19dc8ef8c12facf",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/c19dc8ef8c12facf"
+      },
+      "attempt_4_result": {
+        "candidates": 56,
+        "completed_evaluations": 56,
+        "cumulative_model_spend_usd": "17.30590794",
+        "fixed_deadline_unix": 1794874914.7463655,
+        "inherited_adk_events": 624,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "228d22a430c29f050e9f5b4d647a20b0501c8a0a3b64bec56558f484c52477e9",
+        "settled_key_usage_usd": "16.6522536",
+        "terminal": {
+          "cpu_hours": 0.054045185555555555,
+          "cumulative_repair_key_spend_usd": 16.6522536,
+          "elapsed_since_first_attempt_s": 4797.552346229553,
+          "error": {
+            "message": "ADK MODEL_RETURNED_NO_CONTENT: The model returned no actionable content (finish_reason=STOP with thought-only or whitespace-only parts).",
+            "type": "RuntimeError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-461-attempt-4",
+          "inherited_candidates": 33,
+          "model_spend_usd": 17.30590794,
+          "new_model_spend_usd": 8.4980065,
+          "prior_model_spend_usd": "8.75562104",
+          "prior_repair_key_spend_usd": "8.1542471",
+          "repair_cpu_hours": 0.026903221666666664,
+          "repair_wall_time_s": 4797.552344322205,
+          "settled_prior_model_spend_usd": "0.65365434",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 12967.186298847198
+        }
+      },
+      "execution_id": "search-crash-repair-20261116-seed-461",
+      "inherited_candidates": 2,
+      "parent_checkpoint": {
+        "bytes": 263291,
+        "sha256": "a8c07aceb02b79cca6e816225cdca8175620ef95f3726734cb824aa20705e0a3",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-replication-20261109/search-replication-20261109-adaptive-literature-seed-461-dependency-retry1/archives/a8c07aceb02b79cca6e816225cdca8175620ef95f3726734cb824aa20705e0a3.tar.gz"
+      },
+      "remaining_candidate_slots": 98,
+      "remaining_model_cap_usd": "29.34",
+      "scientific_run_id": "search-replication-20261109-adaptive-literature-seed-461",
+      "seed": 461,
+      "wandb_id": "2a6f19c2502fcde7",
+      "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/2a6f19c2502fcde7"
+    },
+    {
+      "accounted_prior_model_spend_usd": "6.37977136",
+      "attempt_1_result": {
+        "candidates": 22,
+        "cumulative_model_spend_usd": "6.79922486",
+        "fixed_deadline_unix": 1794873204.9353263,
+        "inherited_adk_events": 509,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "49faeba9c1051ea7bc17ef27e3e91ec6fd919b21f2494b887c3686eef41d8c4a",
+        "settled_key_usage_usd": "0.4194535",
+        "terminal": {
+          "cpu_hours": 0.014315177222222222,
+          "elapsed_since_first_attempt_s": 235.63241982460022,
+          "error": {
+            "message": "ADK MODEL_RETURNED_NO_CONTENT: The model returned no actionable content (finish_reason=STOP with thought-only or whitespace-only parts).",
+            "type": "RuntimeError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-587",
+          "inherited_candidates": 21,
+          "model_spend_usd": 6.68910086,
+          "new_model_spend_usd": 0.3093295,
+          "prior_model_spend_usd": "6.30147616",
+          "repair_cpu_hours": 0.0012100408333333332,
+          "repair_wall_time_s": 235.63241815567017,
+          "settled_prior_model_spend_usd": "6.37977136",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 2754.751841545105
+        }
+      },
+      "attempt_2_execution": {
+        "credential_id": "search-crash-repair-20261116-seed-587",
+        "deadline_unix": 1794873204.9353263,
+        "execution_id": "search-crash-repair-20261116-seed-587-attempt-2",
+        "inherited_candidates": 22,
+        "key_cap_usd": "23.62",
+        "key_usage_at_resume_usd": "0.4194535",
+        "wandb_id": "0e610ad9fc39ae2a",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/0e610ad9fc39ae2a"
+      },
+      "attempt_2_result": {
+        "candidates": 26,
+        "completed_evaluations": 26,
+        "cumulative_model_spend_usd": "7.66811652",
+        "fixed_deadline_unix": 1794873204.9353263,
+        "inherited_adk_events": 540,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "f218034371290779f6bd13a7af70d2fb7b61d8c87cf3ea2630eea5a6db46ea12",
+        "settled_key_usage_usd": "1.28834516",
+        "terminal": {
+          "cpu_hours": 0.01721238333333333,
+          "cumulative_repair_key_spend_usd": 1.28834516,
+          "elapsed_since_first_attempt_s": 386.1341245174408,
+          "error": {
+            "message": "litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"moonshotai/kimi-k3.1-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"DeepInfra\",\"is_byok\":false,\"provider_error_code\":\"engine_overloaded\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.\"}},\"user_id\":\"org_3DRmPoBm9nPs2hKr1bClaU4zO5X\"}",
+            "type": "RateLimitError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-587-attempt-2",
+          "inherited_candidates": 22,
+          "model_spend_usd": 7.66811652,
+          "new_model_spend_usd": 0.86889166,
+          "prior_model_spend_usd": "6.68910086",
+          "prior_repair_key_spend_usd": "0.4194535",
+          "repair_cpu_hours": 0.0028972061111111106,
+          "repair_wall_time_s": 386.1341230869293,
+          "settled_prior_model_spend_usd": "6.37977136",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 3140.8859646320343
+        }
+      },
+      "attempt_3_execution": {
+        "credential_id": "search-crash-repair-20261116-seed-587",
+        "deadline_unix": 1794873204.9353263,
+        "execution_id": "search-crash-repair-20261116-seed-587-attempt-3",
+        "inherited_candidates": 26,
+        "key_cap_usd": "23.62",
+        "key_usage_at_resume_usd": "1.28834516",
+        "wandb_id": "0951666898efca35",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/0951666898efca35"
+      },
+      "attempt_3_result": {
+        "candidates": 49,
+        "completed_evaluations": 49,
+        "cumulative_model_spend_usd": "15.10118974",
+        "fixed_deadline_unix": 1794873204.9353263,
+        "inherited_adk_events": 612,
+        "inherited_adk_events_unchanged": true,
+        "original_candidates_and_evaluators_unchanged": true,
+        "report_sha256": "e2594fdf3395189408b97d7e9548adf51a1460847257f9474e73fcbd61fafbbe",
+        "settled_key_usage_usd": "8.72141838",
+        "terminal": {
+          "cpu_hours": 0.04689452749999999,
+          "cumulative_repair_key_spend_usd": 8.6154037,
+          "elapsed_since_first_attempt_s": 8197.621728420258,
+          "error": {
+            "message": "ADK RateLimitError: litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"moonshotai/kimi-k3.1-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"DeepInfra\",\"is_byok\":false,\"provider_error_code\":\"engine_overloaded\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.\"}},\"user_id\":\"org_3DRmPoBm9nPs2hKr1bClaU4zO5X\"}",
+            "type": "RuntimeError"
+          },
+          "execution_id": "search-crash-repair-20261116-seed-587-attempt-3",
+          "inherited_candidates": 26,
+          "model_spend_usd": 14.99517506,
+          "new_model_spend_usd": 7.32705854,
+          "prior_model_spend_usd": "7.66811652",
+          "prior_repair_key_spend_usd": "1.28834516",
+          "repair_cpu_hours": 0.029682144166666664,
+          "repair_wall_time_s": 8197.621726989746,
+          "settled_prior_model_spend_usd": "6.37977136",
+          "status": "failed",
+          "stop_reason": "exception",
+          "validation_started": false,
+          "wall_time_s": 11338.50769162178
+        }
+      },
+      "execution_id": "search-crash-repair-20261116-seed-587",
+      "inherited_candidates": 21,
+      "parent_checkpoint": {
+        "bytes": 1939080,
+        "sha256": "86f61c603d44861ab424b163fe647c3a55bc5db6ce1bbbe38f04e82392b92e98",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-replication-20261109/search-replication-20261109-adaptive-literature-seed-587-dependency-retry1/archives/86f61c603d44861ab424b163fe647c3a55bc5db6ce1bbbe38f04e82392b92e98.tar.gz"
+      },
+      "remaining_candidate_slots": 79,
+      "remaining_model_cap_usd": "23.62",
+      "scientific_run_id": "search-replication-20261109-adaptive-literature-seed-587",
+      "seed": 587,
+      "wandb_id": "1a3fa400fba223a5",
+      "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/1a3fa400fba223a5"
+    }
+  ],
+  "scope": {
+    "auto_validation": false,
+    "budget_exhausted_seed_227_remains_stopped": true,
+    "cumulative_active_seconds": 21600,
+    "cumulative_candidate_limit": 100,
+    "cumulative_model_cap_usd": 30,
+    "fresh_searches": false,
+    "historical_model_and_provider_settings_unchanged": true,
+    "immutable_parent_archives": true,
+    "independent_new_executions": true,
+    "interpretation": "Report repaired trajectories separately alongside the original comparison. Equal cumulative caps do not guarantee equal realized evaluations. Newly selected finalists require separate whole-cell validation; old outcomes cannot be reassigned to changed genotypes."
+  },
+  "settled_repair_model_usd": "38.10412152",
+  "status": "repair_final_results_independently_verified",
+  "verification": {
+    "cached_saved_plans_replayed_without_model_calls": 3,
+    "offline_tests": 77,
+    "original_data_unchanged": true,
+    "remote_preflight": {
+      "checked_at": "2026-11-16T18:34:15.345003+00:00",
+      "instance_id": "i-0a47aa55e14c40a29",
+      "s3_full_get_verified": true,
+      "s3_probe": {
+        "bytes": 1026,
+        "sha256": "b33afbe032ebbb21a32212c1d1468111b924631f5bfe823e8d7ee2643065601c",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-crash-repair-20261116/preflight/probe/b33afbe032ebbb21a32212c1d1468111b924631f5bfe823e8d7ee2643065601c.json"
+      },
+      "scientific_dispatch_started": false,
+      "scoped_keys": [
+        {
+          "cap_usd": 18.55,
+          "execution_id": "search-crash-repair-20261116-seed-103",
+          "usage": 0
+        },
+        {
+          "cap_usd": 29.34,
+          "execution_id": "search-crash-repair-20261116-seed-461",
+          "usage": 0
+        },
+        {
+          "cap_usd": 23.62,
+          "execution_id": "search-crash-repair-20261116-seed-587",
+          "usage": 0
+        }
+      ],
+      "source_files": 103,
+      "status": "passed",
+      "tests_log_sha256": "70222e67f863fa6f397b7c0245a1d9733e350db94e893b1aec125b1f7fabad5e",
+      "tests_summary": "77 passed, 7 warnings, 44 subtests passed in 6.01s",
+      "timer": "NextElapseUSecRealtime=Tue 2026-11-17 06:25:20 UTC\nActiveState=active\n",
+      "versions": {
+        "RBApy": "3.0.3",
+        "RBAtools": "2.0.1",
+        "cobra": "0.32.1",
+        "google-adk": "2.13.0",
+        "litellm": "1.106.4",
+        "pandas": "2.3.3"
+      },
+      "wandb_artifact": "mcclain/yggdrisil/search-crash-repair-20261116-preflight-data:v0",
+      "wandb_download_verified": true,
+      "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/search-crash-repair-20261116-preflight",
+      "whole_cell_validation_authorized": false
+    },
+    "settled_billing_regression_tests": 52,
+    "source_files": 103,
+    "subtests": 44
+  },
+  "wrapped_error_recovery": {
+    "maximum_repair_attempt": 4,
+    "no_new_scientific_searches": true,
+    "reason": "Observed ADK RateLimitError wrapper escaped retry classification",
+    "same_keys_caps_and_deadlines": true,
+    "seed": 461,
+    "status": "executed_as_attempt_4_and_results_verified"
+  }
+}

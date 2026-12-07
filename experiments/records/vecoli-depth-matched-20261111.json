@@ -708,6 +708,17 @@
       "verified_at": "2026-11-11T06:23:41.890063+00:00"
     }
   },
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 751,
+      "sha256": "71eafb21cbb46962143417a6410c9f4c317206d07ac78c0bfba9b549dbad88bc",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/vecoli-depth-matched-20261111/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "validation_bundles_and_lineage_links_indexed",
+    "version": "v1"
+  },
   "plan": {
     "comparison_figure": {
       "baseline_series": [

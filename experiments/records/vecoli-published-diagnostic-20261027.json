@@ -36,6 +36,17 @@
     "monitor_stop_reason": "Diagnostic and final artifact verification completed; no further simulations authorized."
   },
   "new_edison_jobs": 0,
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 594,
+      "sha256": "80d8c5c2ab4a5a057a15367bd81d58ece5ea155d85f134b64a8e50765dbeca35",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/vecoli-published-diagnostic-20261027/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "parent_experiment_ids": [
     "published-genome-benchmarks-20261027",
     "vecoli-lineage12-20261027-095332"

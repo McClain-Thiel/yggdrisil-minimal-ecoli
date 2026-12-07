@@ -1,0 +1,127 @@
+{
+  "artifacts": {
+    "audit/continuation-depth-selection.json": {
+      "bytes": 5747571,
+      "sha256": "0b663d3ba43299ee9bad04ec535fa48032b968a2f1c54924a2ba5f33b270c0a3",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/0b663d3ba43299ee9bad04ec535fa48032b968a2f1c54924a2ba5f33b270c0a3/continuation-depth-selection.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "audit/depth-attainment.png": {
+      "bytes": 197999,
+      "sha256": "e3e609db63bea119b0786c1fdc527db5b1858a7d725c37a408051df586261b22",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/e3e609db63bea119b0786c1fdc527db5b1858a7d725c37a408051df586261b22/depth-attainment.png",
+      "verification": "full_s3_get_sha256"
+    },
+    "audit/final-graph-check.json": {
+      "bytes": 103,
+      "sha256": "2a18ab4b4b56fcdb0f86845136170266b41ab937ff8ae80df5db9114b379071a",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/2a18ab4b4b56fcdb0f86845136170266b41ab937ff8ae80df5db9114b379071a/final-graph-check.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "audit/original-depth-selection.json": {
+      "bytes": 2857620,
+      "sha256": "5b6694fe315156b169d3a9a3195a63cbc2d4149aee0acc4ce39f7a39da6a5a3b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/5b6694fe315156b169d3a9a3195a63cbc2d4149aee0acc4ce39f7a39da6a5a3b/original-depth-selection.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "audit/outcome-reconciliation.json": {
+      "bytes": 2625,
+      "sha256": "71e6ea6151e9026bbe4749ea9478c8c48aa741d21c61a85eecdf5502d0e8c2e8",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/71e6ea6151e9026bbe4749ea9478c8c48aa741d21c61a85eecdf5502d0e8c2e8/outcome-reconciliation.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "audit/source-and-test-verification.json": {
+      "bytes": 5162,
+      "sha256": "b239054b25ede5b7b43c222263b55b0ccb535ed5901b9af0b9c0f93719082495",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/b239054b25ede5b7b43c222263b55b0ccb535ed5901b9af0b9c0f93719082495/source-and-test-verification.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "audit/summary.json": {
+      "bytes": 142886,
+      "sha256": "e2134fb15fb06dcffdf00255fe4b3ef6bdb18e0c759852d80752ad8ee74af8f1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/e2134fb15fb06dcffdf00255fe4b3ef6bdb18e0c759852d80752ad8ee74af8f1/summary.json",
+      "verification": "full_s3_get_sha256"
+    },
+    "audit/tests.log": {
+      "bytes": 827,
+      "sha256": "3a6396f38461b24590a08753201031004a6bc20b91494cf187a62ad50a3c023a",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/artifacts/3a6396f38461b24590a08753201031004a6bc20b91494cf187a62ad50a3c023a/tests.log",
+      "verification": "full_s3_get_sha256"
+    }
+  },
+  "code_changes": [
+    "Plain-text literature handoff after tool exhaustion",
+    "Bounded transient-model retries with logged exhaustion",
+    "Explicit provider fallback",
+    "Local essentiality masking including automatic navigator and explorer feedback",
+    "Fixed-depth selection, reachability and provenance reconciliation",
+    "Phase 2 remote runner and approval checks"
+  ],
+  "execution": {
+    "historical_remote_execution_locations": "Preserved unchanged in source experiment records; no historical run resumed.",
+    "new_model_calls": 0,
+    "new_scientific_runs": 0,
+    "platform": "local_offline_analysis_only"
+  },
+  "figure_path": "experiments/figures/rigor-audit-20261116/depth-attainment.png",
+  "id": "rigor-audit-20261116",
+  "interpretation_limits": [
+    "Fixed strata applied to historical searches are retrospective, not preregistered validation.",
+    "Early-stopped searches retain assigned denominators; unresolved attainment is not filled in.",
+    "No whole-cell survival values are inferred for unvalidated selected genotypes.",
+    "Historical adaptive retrieval has unequal realized budgets; old success rankings do not identify a causal retrieval benefit.",
+    "The new masking intervention hides local annotations only; literature may reveal Choe evidence."
+  ],
+  "kind": "retrospective_audit_and_offline_analysis",
+  "local_root": "runs/rigor-audit-20261116",
+  "outcome_reconciliation": {
+    "combined_completed_divisions": 1082,
+    "combined_physical_lineages": 99,
+    "reused_agent_lineage_links": 45,
+    "verification_scope": "Reconciliation of preserved compact outcome tables; no regeneration or fresh download of full whole-cell trajectories."
+  },
+  "publication_receipt": {
+    "bytes": 5835,
+    "sha256": "306a73f2a383f0e7326b5b47bbb9ebc78b869599975a473ee5707b64e7107005",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/rigor-audit-20261116/verification/306a73f2a383f0e7326b5b47bbb9ebc78b869599975a473ee5707b64e7107005/publication-receipt.json",
+    "verification": "full_s3_get_sha256"
+  },
+  "raw_data_deleted": false,
+  "source_experiment_ids": [
+    "search-replication-20261109",
+    "baseline-depth-extension-20261110",
+    "vecoli-depth-matched-20261111"
+  ],
+  "status": "completed_verified",
+  "summary_path": "experiments/comparisons/rigor-audit-20261116.json",
+  "tests": {
+    "failed": 0,
+    "passed": 171,
+    "subtests_passed": 31,
+    "warning": "ADK experimental resumability warning"
+  },
+  "validation_gap": {
+    "additional_candidate_lineages_at_three_seeds": 225,
+    "note": "This is an exploratory historical panel. It is not the planned prospective 100-search experiment. New validation requires a separate approval and runtime/batch controls.",
+    "previously_validated": 7,
+    "unique_selected_genotypes": 82,
+    "unmeasured": 75
+  },
+  "verification": {
+    "all_historical_results_preserved": true,
+    "archive_members_sha256_verified": 816,
+    "compressed_archive_bytes": 557691783,
+    "continuation_candidate_records_including_inherited": 16666,
+    "original_candidate_records": 2250,
+    "raw_whole_cell_trajectories_redownloaded": false,
+    "search_archives": 35,
+    "search_graphs_reconciled": 35
+  },
+  "wandb": {
+    "artifact": "mcclain/yggdrisil/rigor-audit-20261116-data:v0",
+    "files": 13,
+    "run_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/rigor-audit-20261116",
+    "verification": "uncached_download_sha256",
+    "verified_at": "2026-11-16T16:56:32.742926+00:00"
+  }
+}

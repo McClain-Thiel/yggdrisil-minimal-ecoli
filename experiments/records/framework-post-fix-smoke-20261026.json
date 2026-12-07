@@ -8,6 +8,17 @@
   "id": "framework-post-fix-smoke-20261026",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/framework-post-fix-smoke-20261026",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 584,
+      "sha256": "212efb21ccea7ffbb4b52c73d3df2c08a36ee6a46fe3edef97745ca4ff927bfc",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/framework-post-fix-smoke-20261026/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/framework-post-fix-smoke-20261026/graph.json",
     "runs/framework-post-fix-smoke-20261026/graph.run.json",

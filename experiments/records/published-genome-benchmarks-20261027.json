@@ -27,6 +27,17 @@
   "model_budget_usd": 0,
   "native_strain_calibration_ready": false,
   "new_edison_jobs": 0,
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 602,
+      "sha256": "d26057213fce4dd882f58dc5e3b9a0641d1fb2912441db96abed01e7d113d27a",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/published-genome-benchmarks-20261027/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "purpose": "Prepare frozen published genome records, deletion projections, monotonic reachability and existing-model diagnostics before designing new searches",
   "quality_checks": "runs/published-genome-benchmarks-20261027/quality-checks.json",
   "reachability": "runs/published-genome-benchmarks-20261027/reachability.json",

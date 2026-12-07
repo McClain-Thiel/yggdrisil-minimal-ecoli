@@ -768,6 +768,17 @@
       "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/literature-ablation-kimi-continuation-20261106/provenance/1851a2a3162af4b23b13924ec7217d48019fd6b26e2d3fdc8bf1fbe02421309e.json"
     }
   },
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 625,
+      "sha256": "ec319e4f6f51235ebe3fc87cd2a4024eb3baaa44223544bb5fcb51806102f66c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-kimi-continuation-20261106/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "parent_ids": [
     "literature-ablation-kimi-full-20261105",
     "vecoli-kimi-20gen-3seed-20261105"

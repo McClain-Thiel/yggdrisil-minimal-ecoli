@@ -1,0 +1,903 @@
+{
+  "approval": {
+    "approved_scope": "20 frozen intermediate genomes (5 per baseline), 20 generations, seeds 101/211/307, 6 matched controls and 2-generation worker calibrations.",
+    "authorization_sha256": "b7fa6485953db513bc6b29ce3995d00993f0a640755e55383414644a37c084c9",
+    "authorized_start_unix": 1794911913.123637,
+    "created_at": "2026-11-17T10:38:33.123637+00:00",
+    "experiment_id": "vecoli-informed-depth-five-20261117",
+    "hourly_usd_per_worker": 1.6128,
+    "maximum_compute_usd": 38.7072,
+    "maximum_parallel_cells_per_worker": 24,
+    "maximum_workers": 3,
+    "model_calls_allowed": false,
+    "nominations_sha256": "4f577178f76ae7f4df29c30908f3ee2f9c19e366776856d29363a941165c49b1",
+    "paid_launch": true,
+    "region": "us-east-1",
+    "remote_root": "/home/ubuntu/vecoli-informed-depth-five-20261117",
+    "science_deadline": "2026-11-17T17:38:33.123637+00:00",
+    "science_deadline_unix": 1794937113.123637,
+    "stop_deadline": "2026-11-17T18:38:33.123637+00:00",
+    "stop_deadline_unix": 1794940713.123637,
+    "storage_transfer_reserve_usd": 11.2928,
+    "total_session_cap_usd": 50,
+    "user_authorization": "User approved the additional $50 proposal: \"ok lets kick this off\"."
+  },
+  "calibration_started": true,
+  "cleanup_policy": "Dedicated workers only; verify full S3 and W&B data before termination and disk deletion. Leave shared workers untouched.",
+  "completed_at": "2026-11-17T14:24:15.670951+00:00",
+  "cost_audit": {
+    "bytes": 2244,
+    "sha256": "830f7a8056910c5b70d2581ccf065fb98146097489dde36b7cfae50cfe435d80",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/830f7a8056910c5b70d2581ccf065fb98146097489dde36b7cfae50cfe435d80/cost-audit.json",
+    "verification": "full_get_sha256"
+  },
+  "cost_authorization": {
+    "additional_aws_cap_usd": 50,
+    "approved": true,
+    "approved_proposal_sha256": "8ff9802dc789845555f866cd00d5ad7138fc685eec1707dc3266e685b21b4e31",
+    "nominations_sha256": "4f577178f76ae7f4df29c30908f3ee2f9c19e366776856d29363a941165c49b1",
+    "user_message": "ok lets kick this off"
+  },
+  "cost_proposal": {
+    "absolute_stop_hours": 8,
+    "calibration_divisions": 6,
+    "candidate_genotypes_max": 20,
+    "candidate_lineages_max": 60,
+    "control_lineages": 6,
+    "existing_depth_panel_unchanged": true,
+    "expected_additional_aws_usd": [
+      25,
+      45
+    ],
+    "expected_runtime_hours": [
+      4,
+      7
+    ],
+    "experiment_id": "vecoli-informed-depth-five-20261117",
+    "hourly_usd_per_worker": 1.6128,
+    "instance_type": "m7i.8xlarge",
+    "maximum_compute_usd": 38.7072,
+    "model_calls_allowed": false,
+    "proposed_additional_cap_usd": 50,
+    "science_hours": 7,
+    "status": "estimate_prepared_no_new_compute_launched",
+    "storage_transfer_reserve_usd": 11.2928,
+    "workers": 3
+  },
+  "current_resource_states": [
+    {
+      "first_verified_removed_at": "2026-11-17T14:02:24.868943+00:00",
+      "instance_id": "i-06f1cbce1ff01ec3e",
+      "observed_at": "2026-11-17T14:24:15.670951+00:00",
+      "seed": 101,
+      "state": "terminated",
+      "volumes": [
+        {
+          "status": "deleted",
+          "volume_id": "vol-04d1c30362aef9b66"
+        }
+      ]
+    },
+    {
+      "first_verified_removed_at": "2026-11-17T14:24:15.670951+00:00",
+      "instance_id": "i-0b4545402e97eb64b",
+      "observed_at": "2026-11-17T14:24:15.670951+00:00",
+      "seed": 211,
+      "state": "terminated",
+      "volumes": [
+        {
+          "status": "deleted",
+          "volume_id": "vol-03d9e1d63cc51da06"
+        }
+      ]
+    },
+    {
+      "first_verified_removed_at": "2026-11-17T14:09:17.477707+00:00",
+      "instance_id": "i-0f485a6d76e3fcbec",
+      "observed_at": "2026-11-17T14:24:15.670951+00:00",
+      "seed": 307,
+      "state": "terminated",
+      "volumes": [
+        {
+          "status": "deleted",
+          "volume_id": "vol-05317e6fb5e15ff11"
+        }
+      ]
+    }
+  ],
+  "description": "Five independent search genomes per each of four informed/Minesweeper baselines, selected at the prior 1720-deletion ceiling; three simulation seeds per genome.",
+  "execution": {
+    "approval": {
+      "approved_scope": "20 frozen intermediate genomes (5 per baseline), 20 generations, seeds 101/211/307, 6 matched controls and 2-generation worker calibrations.",
+      "authorization_sha256": "b7fa6485953db513bc6b29ce3995d00993f0a640755e55383414644a37c084c9",
+      "authorized_start_unix": 1794911913.123637,
+      "created_at": "2026-11-17T10:38:33.123637+00:00",
+      "experiment_id": "vecoli-informed-depth-five-20261117",
+      "hourly_usd_per_worker": 1.6128,
+      "maximum_compute_usd": 38.7072,
+      "maximum_parallel_cells_per_worker": 24,
+      "maximum_workers": 3,
+      "model_calls_allowed": false,
+      "nominations_sha256": "4f577178f76ae7f4df29c30908f3ee2f9c19e366776856d29363a941165c49b1",
+      "paid_launch": true,
+      "region": "us-east-1",
+      "remote_root": "/home/ubuntu/vecoli-informed-depth-five-20261117",
+      "science_deadline": "2026-11-17T17:38:33.123637+00:00",
+      "science_deadline_unix": 1794937113.123637,
+      "stop_deadline": "2026-11-17T18:38:33.123637+00:00",
+      "stop_deadline_unix": 1794940713.123637,
+      "storage_transfer_reserve_usd": 11.2928,
+      "total_session_cap_usd": 50,
+      "user_authorization": "User approved the additional $50 proposal: \"ok lets kick this off\"."
+    },
+    "experiment_id": "vecoli-informed-depth-five-20261117",
+    "workers": [
+      {
+        "hourly_usd": 1.6128,
+        "instance_id": "i-06f1cbce1ff01ec3e",
+        "instance_type": "m7i.8xlarge",
+        "launch_time": "2026-11-17T10:38:34+00:00",
+        "public_ip": "3.84.191.191",
+        "region": "us-east-1",
+        "remote_root": "/home/ubuntu/vecoli-informed-depth-five-20261117",
+        "seed": 101,
+        "volume_ids": [
+          "vol-04d1c30362aef9b66"
+        ]
+      },
+      {
+        "hourly_usd": 1.6128,
+        "instance_id": "i-0b4545402e97eb64b",
+        "instance_type": "m7i.8xlarge",
+        "launch_time": "2026-11-17T10:38:35+00:00",
+        "public_ip": "3.86.188.44",
+        "region": "us-east-1",
+        "remote_root": "/home/ubuntu/vecoli-informed-depth-five-20261117",
+        "seed": 211,
+        "volume_ids": [
+          "vol-03d9e1d63cc51da06"
+        ]
+      },
+      {
+        "hourly_usd": 1.6128,
+        "instance_id": "i-0f485a6d76e3fcbec",
+        "instance_type": "m7i.8xlarge",
+        "launch_time": "2026-11-17T10:38:36+00:00",
+        "public_ip": "100.58.181.129",
+        "region": "us-east-1",
+        "remote_root": "/home/ubuntu/vecoli-informed-depth-five-20261117",
+        "seed": 307,
+        "volume_ids": [
+          "vol-05317e6fb5e15ff11"
+        ]
+      }
+    ]
+  },
+  "finalist_dispatch_started": true,
+  "id": "vecoli-informed-depth-five-20261117",
+  "independent_archive_verification": [
+    {
+      "bytes": 17183680,
+      "sha256": "78bd62663451eb48c99af44351d92af71b2f7ad12c860611477b6a19d44f202b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-101/audit/78bd62663451eb48c99af44351d92af71b2f7ad12c860611477b6a19d44f202b/verified-worker-101.json",
+      "verification": "full_get_sha256"
+    },
+    {
+      "bytes": 17176509,
+      "sha256": "53652a9789c07379543b6eb6f93cf80f2df74a84ce84759d7265e8aa425b0100",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-211/audit/53652a9789c07379543b6eb6f93cf80f2df74a84ce84759d7265e8aa425b0100/verified-worker-211.json",
+      "verification": "full_get_sha256"
+    },
+    {
+      "bytes": 17176900,
+      "sha256": "4358b12f0903d57bb7ca0ac85aa61a441fdbf01798b2020de41e910e124856be",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-307/audit/4358b12f0903d57bb7ca0ac85aa61a441fdbf01798b2020de41e910e124856be/verified-worker-307.json",
+      "verification": "full_get_sha256"
+    }
+  ],
+  "latest_observation": {
+    "at": "2026-11-17T14:24:28.473450+00:00",
+    "workers": [
+      {
+        "jobs": {
+          "calibration": {
+            "completed_divisions": 2,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 2,
+              "parent_artifact": "mcclain/yggdrisil/informed-baselines-phase1-20261116-final-data:v1",
+              "progress_sha256": "6278beecc4db8c655458505fe8a579fae9fded4bbd2afeba6ebb161cc099f7f6",
+              "s3_checkpoint": {
+                "bytes": 25674,
+                "sha256": "9288ab31732b60d939bfafa9c36ce8c836c983d220ed85ead59d88caae518e5b",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-101/calibration/checkpoints/9288ab31732b60d939bfafa9c36ce8c836c983d220ed85ead59d88caae518e5b.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T10:58:16.643271+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-informed-depth-five-20261117-worker-101-calibration-data:v4"
+            },
+            "error": null,
+            "exit_code": 0,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T10:58:29.980271+00:00",
+            "lineages_at20": 0,
+            "pid": 11338,
+            "started_at": "2026-11-17T10:45:13.995044+00:00",
+            "status": "completed"
+          },
+          "seed-101": {
+            "completed_divisions": 120,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 120,
+              "parent_artifact": "mcclain/yggdrisil/informed-baselines-phase1-20261116-final-data:v1",
+              "progress_sha256": "4002757e948a7fe09c09a2c2315b90335a829e5d0d41e314ef54460801bc7a09",
+              "s3_checkpoint": {
+                "bytes": 1038351,
+                "sha256": "db046204dd3b9a6012a61c47eec80c141f02912ca143e2fcd614af5b864fff7a",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-101/seed-101/checkpoints/db046204dd3b9a6012a61c47eec80c141f02912ca143e2fcd614af5b864fff7a.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T13:52:16.512073+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-informed-depth-five-20261117-worker-101-seed-101-data:v87"
+            },
+            "error": null,
+            "exit_code": 1,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T13:52:29.056302+00:00",
+            "lineages_at20": 4,
+            "pid": 19860,
+            "started_at": "2026-11-17T11:02:00.162171+00:00",
+            "status": "failed"
+          }
+        },
+        "runtime_ready": true,
+        "seed": 101,
+        "status": "completed_with_exceptions_verified",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-informed-depth-five-20261117-worker-101"
+      },
+      {
+        "jobs": {
+          "calibration": {
+            "completed_divisions": 1,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 2,
+              "parent_artifact": "mcclain/yggdrisil/informed-baselines-phase1-20261116-final-data:v1",
+              "progress_sha256": "23c7de27eb6e42ce89798099cbfbf64db92a8eb4a3d65246be8190d401459296",
+              "s3_checkpoint": {
+                "bytes": 25674,
+                "sha256": "63765b86877a51dab8ac993f2eba6d22cc37310ff954ff6b4d807f4150a8115e",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-211/calibration/checkpoints/63765b86877a51dab8ac993f2eba6d22cc37310ff954ff6b4d807f4150a8115e.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T11:00:45.852889+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-informed-depth-five-20261117-worker-211-calibration-data:v4"
+            },
+            "error": null,
+            "exit_code": 0,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T11:01:01.266615+00:00",
+            "lineages_at20": 0,
+            "pid": 11344,
+            "started_at": "2026-11-17T10:45:15.128021+00:00",
+            "status": "completed"
+          },
+          "seed-211": {
+            "completed_divisions": 115,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 116,
+              "parent_artifact": "mcclain/yggdrisil/informed-baselines-phase1-20261116-final-data:v1",
+              "progress_sha256": "c8bb21f13be1fb394559b597ba3947af2ee19c8994330946caf840e6ab8ce24d",
+              "s3_checkpoint": {
+                "bytes": 1036047,
+                "sha256": "9cb08f0f6850d8afc2e501885ea896dd8d6045f1e1775bdc3ef9a61c138c308b",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-211/seed-211/checkpoints/9cb08f0f6850d8afc2e501885ea896dd8d6045f1e1775bdc3ef9a61c138c308b.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T14:13:57.804246+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-informed-depth-five-20261117-worker-211-seed-211-data:v104"
+            },
+            "error": null,
+            "exit_code": 1,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T14:14:02.331710+00:00",
+            "lineages_at20": 3,
+            "pid": 21280,
+            "started_at": "2026-11-17T11:02:01.499862+00:00",
+            "status": "failed"
+          }
+        },
+        "runtime_ready": true,
+        "seed": 211,
+        "status": "completed_with_exceptions_verified",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-informed-depth-five-20261117-worker-211"
+      },
+      {
+        "jobs": {
+          "calibration": {
+            "completed_divisions": 1,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 2,
+              "parent_artifact": "mcclain/yggdrisil/informed-baselines-phase1-20261116-final-data:v1",
+              "progress_sha256": "a5532500b43677a689fda27e3213def7208434c0b48ab0acc2725e8f1f0172c6",
+              "s3_checkpoint": {
+                "bytes": 25672,
+                "sha256": "d348a011e234ad40733a5671b96642b24a65218800add32cc16b5815f8bf9d27",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-307/calibration/checkpoints/d348a011e234ad40733a5671b96642b24a65218800add32cc16b5815f8bf9d27.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T10:58:49.733242+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-informed-depth-five-20261117-worker-307-calibration-data:v4"
+            },
+            "error": null,
+            "exit_code": 0,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T10:58:59.957641+00:00",
+            "lineages_at20": 0,
+            "pid": 11308,
+            "started_at": "2026-11-17T10:45:13.972408+00:00",
+            "status": "completed"
+          },
+          "seed-307": {
+            "completed_divisions": 122,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 122,
+              "parent_artifact": "mcclain/yggdrisil/informed-baselines-phase1-20261116-final-data:v1",
+              "progress_sha256": "7d576c8d1de51da5ba683a228d17cb113c31c1f79c84b500abaf82abcbaa40e1",
+              "s3_checkpoint": {
+                "bytes": 1085231,
+                "sha256": "17be972935dd3ee3a85bcd31de6e20ba735bd881e6b929d9f7aaae2ba711b7a3",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/worker-307/seed-307/checkpoints/17be972935dd3ee3a85bcd31de6e20ba735bd881e6b929d9f7aaae2ba711b7a3.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T14:00:48.069853+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-informed-depth-five-20261117-worker-307-seed-307-data:v93"
+            },
+            "error": null,
+            "exit_code": 1,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T14:00:59.281136+00:00",
+            "lineages_at20": 4,
+            "pid": 19988,
+            "started_at": "2026-11-17T11:02:00.142740+00:00",
+            "status": "failed"
+          }
+        },
+        "runtime_ready": true,
+        "seed": 307,
+        "status": "completed_with_exceptions_verified",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-informed-depth-five-20261117-worker-307"
+      }
+    ]
+  },
+  "local_operation_path": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/vecoli-informed-depth-five-20261117",
+  "metadata": {
+    "approval.json": {
+      "bytes": 1167,
+      "sha256": "a9268ac9fa88ace5885c55de2905727439842c5be5d0f20d89933c8ec513e855",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/a9268ac9fa88ace5885c55de2905727439842c5be5d0f20d89933c8ec513e855/approval.json",
+      "verification": "full_get_sha256"
+    },
+    "audit-launch-101.json": {
+      "bytes": 730,
+      "sha256": "6f720aba03205b477c896f3801b5cda0535cc52effb625cccc3358a33e0ff525",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/6f720aba03205b477c896f3801b5cda0535cc52effb625cccc3358a33e0ff525/audit-launch-101.json",
+      "verification": "full_get_sha256"
+    },
+    "audit-launch-211.json": {
+      "bytes": 729,
+      "sha256": "a996d52917b56ebfde2b4547dca15adf20615510186a7952c388cfcc2228f8d7",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/a996d52917b56ebfde2b4547dca15adf20615510186a7952c388cfcc2228f8d7/audit-launch-211.json",
+      "verification": "full_get_sha256"
+    },
+    "audit-launch-307.json": {
+      "bytes": 732,
+      "sha256": "e88fb1a18ae7f9a522217c2de67632f96bdd4ddde00aa0982f3d8b412cae38b9",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/e88fb1a18ae7f9a522217c2de67632f96bdd4ddde00aa0982f3d8b412cae38b9/audit-launch-307.json",
+      "verification": "full_get_sha256"
+    },
+    "calibration-launch.json": {
+      "bytes": 16215,
+      "sha256": "544b1885a2a47135ea043265d4ef07e9e49fbffad52710ff57a9e82d5363a194",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/544b1885a2a47135ea043265d4ef07e9e49fbffad52710ff57a9e82d5363a194/calibration-launch.json",
+      "verification": "full_get_sha256"
+    },
+    "candidates.csv": {
+      "bytes": 5536,
+      "sha256": "08e2eb8b3851de34836167da4393f3a4088beacfad07861eb7aa7e3743b9c652",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/08e2eb8b3851de34836167da4393f3a4088beacfad07861eb7aa7e3743b9c652/candidates.csv",
+      "verification": "full_get_sha256"
+    },
+    "cleanup-worker-101.json": {
+      "bytes": 1146,
+      "sha256": "f412958f9e265db27ea682ab9ab3e69ea753a4fb1cc0a20b12d1171b90f10f4f",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/f412958f9e265db27ea682ab9ab3e69ea753a4fb1cc0a20b12d1171b90f10f4f/cleanup-worker-101.json",
+      "verification": "full_get_sha256"
+    },
+    "cleanup-worker-211.json": {
+      "bytes": 1146,
+      "sha256": "2234dc75fec5c0dee331420e87980eebe1d38c404ec63db67e9c2f6b687ab936",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/2234dc75fec5c0dee331420e87980eebe1d38c404ec63db67e9c2f6b687ab936/cleanup-worker-211.json",
+      "verification": "full_get_sha256"
+    },
+    "cleanup-worker-307.json": {
+      "bytes": 1146,
+      "sha256": "375ed78c6633ba3e7394ce087fbfbc9cdf07c58f83499b8259d9aa98b033e0c1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/375ed78c6633ba3e7394ce087fbfbc9cdf07c58f83499b8259d9aa98b033e0c1/cleanup-worker-307.json",
+      "verification": "full_get_sha256"
+    },
+    "cost-audit.json": {
+      "bytes": 2244,
+      "sha256": "830f7a8056910c5b70d2581ccf065fb98146097489dde36b7cfae50cfe435d80",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/830f7a8056910c5b70d2581ccf065fb98146097489dde36b7cfae50cfe435d80/cost-audit.json",
+      "verification": "full_get_sha256"
+    },
+    "cost-authorization.json": {
+      "bytes": 288,
+      "sha256": "b7fa6485953db513bc6b29ce3995d00993f0a640755e55383414644a37c084c9",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/b7fa6485953db513bc6b29ce3995d00993f0a640755e55383414644a37c084c9/cost-authorization.json",
+      "verification": "full_get_sha256"
+    },
+    "cost-proposal.json": {
+      "bytes": 664,
+      "sha256": "8ff9802dc789845555f866cd00d5ad7138fc685eec1707dc3266e685b21b4e31",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/8ff9802dc789845555f866cd00d5ad7138fc685eec1707dc3266e685b21b4e31/cost-proposal.json",
+      "verification": "full_get_sha256"
+    },
+    "deduplication.json": {
+      "bytes": 633,
+      "sha256": "8312d5685cab9a43e5c7491ebea45f6be8da2c471b53b1249d4f19fe0dea6684",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/8312d5685cab9a43e5c7491ebea45f6be8da2c471b53b1249d4f19fe0dea6684/deduplication.json",
+      "verification": "full_get_sha256"
+    },
+    "deployment-manifest.json": {
+      "bytes": 13222,
+      "sha256": "cfa19cbc3fe21dd2c92766822b187b0c4f5eefbd2e25440890483b183fb8d493",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/cfa19cbc3fe21dd2c92766822b187b0c4f5eefbd2e25440890483b183fb8d493/deployment-manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "deployment.json": {
+      "bytes": 777,
+      "sha256": "16d0d981377f0f0a0e43db6e3455edf5dfa41e5814a71f79b27642e5e980e986",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/16d0d981377f0f0a0e43db6e3455edf5dfa41e5814a71f79b27642e5e980e986/deployment.json",
+      "verification": "full_get_sha256"
+    },
+    "dispatch.json": {
+      "bytes": 6220,
+      "sha256": "c873bea44c0b6d1a7caf341e6aa63f8d2ebcb441b3c15cca5e6187209615464d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/c873bea44c0b6d1a7caf341e6aa63f8d2ebcb441b3c15cca5e6187209615464d/dispatch.json",
+      "verification": "full_get_sha256"
+    },
+    "early-model-exceptions.json": {
+      "bytes": 12239,
+      "sha256": "303e61a6e9743fe87938f4a25941772c819b756849caf269c3e2a8b7dd5031f3",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/303e61a6e9743fe87938f4a25941772c819b756849caf269c3e2a8b7dd5031f3/early-model-exceptions.json",
+      "verification": "full_get_sha256"
+    },
+    "final-resource-audit.json": {
+      "bytes": 1479,
+      "sha256": "ff0739d27987b58cab9ad8ce5c55ac6b438deb87b5cd486a3eae5873a2482327",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/ff0739d27987b58cab9ad8ce5c55ac6b438deb87b5cd486a3eae5873a2482327/final-resource-audit.json",
+      "verification": "full_get_sha256"
+    },
+    "fleet.json": {
+      "bytes": 2480,
+      "sha256": "fb871b041700a25dbcf6e67e58a184c1f98ca13458263215cb4918002be7ffd8",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/fb871b041700a25dbcf6e67e58a184c1f98ca13458263215cb4918002be7ffd8/fleet.json",
+      "verification": "full_get_sha256"
+    },
+    "health-latest.json": {
+      "bytes": 143788,
+      "sha256": "c86843ab1b61f1a5b2254fd18b06586c19c23ed9f3628a6d5cb44f78b2c29d86",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/c86843ab1b61f1a5b2254fd18b06586c19c23ed9f3628a6d5cb44f78b2c29d86/health-latest.json",
+      "verification": "full_get_sha256"
+    },
+    "launch-price.json": {
+      "bytes": 11229,
+      "sha256": "ae0126571eeff0c59826f30f3b884149ca5217d5e7a0e8635e4f0c290b34c6fb",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/ae0126571eeff0c59826f30f3b884149ca5217d5e7a0e8635e4f0c290b34c6fb/launch-price.json",
+      "verification": "full_get_sha256"
+    },
+    "lineages.csv": {
+      "bytes": 57048,
+      "sha256": "ccb13c145e811565725bdac32ec23d95f2f3973244d58e200c56d631d5eb944e",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/ccb13c145e811565725bdac32ec23d95f2f3973244d58e200c56d631d5eb944e/lineages.csv",
+      "verification": "full_get_sha256"
+    },
+    "method-summary.csv": {
+      "bytes": 1785,
+      "sha256": "a8abd463877267560f78188dbaa2c0999b8ef18d8457ad4a5c1caa57dce146cb",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/a8abd463877267560f78188dbaa2c0999b8ef18d8457ad4a5c1caa57dce146cb/method-summary.csv",
+      "verification": "full_get_sha256"
+    },
+    "nominations.json": {
+      "bytes": 1312208,
+      "sha256": "3f087750cf60ebae7c87d7ce1f43ff0cb65330655399f94733d291e027e170ac",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/3f087750cf60ebae7c87d7ce1f43ff0cb65330655399f94733d291e027e170ac/nominations.json",
+      "verification": "full_get_sha256"
+    },
+    "preparation-worker-101.json": {
+      "bytes": 4877,
+      "sha256": "78b985c2e5614c5ef3cec240e9ff7cbbf9289c2e6e23a718cb0b4f817c5a6f82",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/78b985c2e5614c5ef3cec240e9ff7cbbf9289c2e6e23a718cb0b4f817c5a6f82/preparation-worker-101.json",
+      "verification": "full_get_sha256"
+    },
+    "preparation-worker-211.json": {
+      "bytes": 4877,
+      "sha256": "c62015db7ab2fbd3078f61b6fd5879a67e2fe347486dba20459f89d422128005",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/c62015db7ab2fbd3078f61b6fd5879a67e2fe347486dba20459f89d422128005/preparation-worker-211.json",
+      "verification": "full_get_sha256"
+    },
+    "preparation-worker-307.json": {
+      "bytes": 4877,
+      "sha256": "409272c22ad5dc724d92f55efffb92433d7596704cf2c767fa606c775eb1fb4c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/409272c22ad5dc724d92f55efffb92433d7596704cf2c767fa606c775eb1fb4c/preparation-worker-307.json",
+      "verification": "full_get_sha256"
+    },
+    "progress-hour-01.json": {
+      "bytes": 5386,
+      "sha256": "905f74e961c46a0c5a99ff13e4dab48e304d73a8890823773baf538cc0f1e94e",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/905f74e961c46a0c5a99ff13e4dab48e304d73a8890823773baf538cc0f1e94e/progress-hour-01.json",
+      "verification": "full_get_sha256"
+    },
+    "progress-hour-02.json": {
+      "bytes": 5429,
+      "sha256": "5d57520d93d3ce4b8d97db9265d38120fc194f56c58af04469dc964e4cf21c00",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/5d57520d93d3ce4b8d97db9265d38120fc194f56c58af04469dc964e4cf21c00/progress-hour-02.json",
+      "verification": "full_get_sha256"
+    },
+    "progress-hour-03.json": {
+      "bytes": 5567,
+      "sha256": "b6448c5cb5b876e3d4fbe25a518ddf93612850c71ebb827ca149785fac067ce3",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/b6448c5cb5b876e3d4fbe25a518ddf93612850c71ebb827ca149785fac067ce3/progress-hour-03.json",
+      "verification": "full_get_sha256"
+    },
+    "protocol.json": {
+      "bytes": 3008,
+      "sha256": "a8c193db89366dd86286c04a9ffbfe970c6c6262a6a9b1f0c07b28d04068a949",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/a8c193db89366dd86286c04a9ffbfe970c6c6262a6a9b1f0c07b28d04068a949/protocol.json",
+      "verification": "full_get_sha256"
+    },
+    "resource-worker-101.json": {
+      "bytes": 238,
+      "sha256": "2f251ffccb024e17fb6f3032e210e7f93a825566092d210818db21bc866d34dc",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/2f251ffccb024e17fb6f3032e210e7f93a825566092d210818db21bc866d34dc/resource-worker-101.json",
+      "verification": "full_get_sha256"
+    },
+    "resource-worker-211.json": {
+      "bytes": 238,
+      "sha256": "ea2f7a38b680f8f605aaea5e90372b9aba99af30937c33154127dd1e17d654ec",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/ea2f7a38b680f8f605aaea5e90372b9aba99af30937c33154127dd1e17d654ec/resource-worker-211.json",
+      "verification": "full_get_sha256"
+    },
+    "resource-worker-307.json": {
+      "bytes": 238,
+      "sha256": "f924044a5da829c7d8b5eb6f2f3d736b8c52f142ae8e94cc7e0d17e746c74562",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/f924044a5da829c7d8b5eb6f2f3d736b8c52f142ae8e94cc7e0d17e746c74562/resource-worker-307.json",
+      "verification": "full_get_sha256"
+    },
+    "restore-plan.json": {
+      "bytes": 913,
+      "sha256": "544d2a88a78b77818ff7951e835a901f1b2f14b7ab63abc74256551a9e54d6ea",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/544d2a88a78b77818ff7951e835a901f1b2f14b7ab63abc74256551a9e54d6ea/restore-plan.json",
+      "verification": "full_get_sha256"
+    },
+    "results-summary.json": {
+      "bytes": 113598,
+      "sha256": "ff4b3cdc1e277fa63c4ac74cfadc454e8a4999952fdd34bbe9f686f2074226fb",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/ff4b3cdc1e277fa63c4ac74cfadc454e8a4999952fdd34bbe9f686f2074226fb/results-summary.json",
+      "verification": "full_get_sha256"
+    },
+    "runtime-nominations.json": {
+      "bytes": 1297401,
+      "sha256": "4f577178f76ae7f4df29c30908f3ee2f9c19e366776856d29363a941165c49b1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/4f577178f76ae7f4df29c30908f3ee2f9c19e366776856d29363a941165c49b1/runtime-nominations.json",
+      "verification": "full_get_sha256"
+    },
+    "selection-reference.json": {
+      "bytes": 339,
+      "sha256": "d6513a0a44add72f4ebe7dc29be91895397db1c77fd57bea4ee706a361f8cb46",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/d6513a0a44add72f4ebe7dc29be91895397db1c77fd57bea4ee706a361f8cb46/selection-reference.json",
+      "verification": "full_get_sha256"
+    },
+    "source-plan.json": {
+      "bytes": 34080,
+      "sha256": "596532ad594331734c7eb71459c2e85d1c50d1c32fa583e68a2e07e1fd630fd4",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/596532ad594331734c7eb71459c2e85d1c50d1c32fa583e68a2e07e1fd630fd4/source-plan.json",
+      "verification": "full_get_sha256"
+    },
+    "verification-tooling-check.json": {
+      "bytes": 137,
+      "sha256": "f4d471bc7ac94603db80b2723e78a5ecf6236cdab78505ed7fed59bc53631d95",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/f4d471bc7ac94603db80b2723e78a5ecf6236cdab78505ed7fed59bc53631d95/verification-tooling-check.json",
+      "verification": "full_get_sha256"
+    },
+    "verified-worker-101-reference.json": {
+      "bytes": 355,
+      "sha256": "c6acb282a9993f085720a9cad61841553e1b459d0d414e08c4eb91c647bf583d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/c6acb282a9993f085720a9cad61841553e1b459d0d414e08c4eb91c647bf583d/verified-worker-101-reference.json",
+      "verification": "full_get_sha256"
+    },
+    "verified-worker-101.json": {
+      "bytes": 17183680,
+      "sha256": "78bd62663451eb48c99af44351d92af71b2f7ad12c860611477b6a19d44f202b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/78bd62663451eb48c99af44351d92af71b2f7ad12c860611477b6a19d44f202b/verified-worker-101.json",
+      "verification": "full_get_sha256"
+    },
+    "verified-worker-211-reference.json": {
+      "bytes": 355,
+      "sha256": "fb9c99ce204eba37d0c1e7b35b4bc018af71b08efcd0fe85d15b4bdf0a11b9ce",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/fb9c99ce204eba37d0c1e7b35b4bc018af71b08efcd0fe85d15b4bdf0a11b9ce/verified-worker-211-reference.json",
+      "verification": "full_get_sha256"
+    },
+    "verified-worker-211.json": {
+      "bytes": 17176509,
+      "sha256": "53652a9789c07379543b6eb6f93cf80f2df74a84ce84759d7265e8aa425b0100",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/53652a9789c07379543b6eb6f93cf80f2df74a84ce84759d7265e8aa425b0100/verified-worker-211.json",
+      "verification": "full_get_sha256"
+    },
+    "verified-worker-307-reference.json": {
+      "bytes": 355,
+      "sha256": "e53782496f6cea2e6441fc2e3a2c9cb1b68d9c6025f47428109322c7850ea985",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/e53782496f6cea2e6441fc2e3a2c9cb1b68d9c6025f47428109322c7850ea985/verified-worker-307-reference.json",
+      "verification": "full_get_sha256"
+    },
+    "verified-worker-307.json": {
+      "bytes": 17176900,
+      "sha256": "4358b12f0903d57bb7ca0ac85aa61a441fdbf01798b2020de41e910e124856be",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/4358b12f0903d57bb7ca0ac85aa61a441fdbf01798b2020de41e910e124856be/verified-worker-307.json",
+      "verification": "full_get_sha256"
+    },
+    "wandb-analysis.json": {
+      "bytes": 1507,
+      "sha256": "e0ba97d5e80c80b0a94c8364bcde6d2d2589c59cf5cf64a7625480c55bed0c21",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/e0ba97d5e80c80b0a94c8364bcde6d2d2589c59cf5cf64a7625480c55bed0c21/wandb-analysis.json",
+      "verification": "full_get_sha256"
+    }
+  },
+  "operational_recovery": [],
+  "paid_compute_started": true,
+  "parent_experiment_id": "informed-baselines-phase1-20261116",
+  "remote_locations": [
+    {
+      "instance_id": "i-06f1cbce1ff01ec3e",
+      "path": "/home/ubuntu/vecoli-informed-depth-five-20261117",
+      "seed": 101
+    },
+    {
+      "instance_id": "i-0b4545402e97eb64b",
+      "path": "/home/ubuntu/vecoli-informed-depth-five-20261117",
+      "seed": 211
+    },
+    {
+      "instance_id": "i-0f485a6d76e3fcbec",
+      "path": "/home/ubuntu/vecoli-informed-depth-five-20261117",
+      "seed": 307
+    }
+  ],
+  "resource_cleanup": {
+    "bytes": 1479,
+    "sha256": "ff0739d27987b58cab9ad8ce5c55ac6b438deb87b5cd486a3eae5873a2482327",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-informed-depth-five-20261117/metadata/ff0739d27987b58cab9ad8ce5c55ac6b438deb87b5cd486a3eae5873a2482327/final-resource-audit.json",
+    "verification": "full_get_sha256"
+  },
+  "scientific_dispatch_started": true,
+  "scientific_result": {
+    "all_three_reached20": 2,
+    "candidate_genotypes": 20,
+    "control_lineages": 6,
+    "controls_passed_by_seed": {
+      "101": true,
+      "211": true,
+      "307": true
+    },
+    "interpretation": [
+      "Search seed is the replicate; three simulation seeds are within-genotype replicates.",
+      "No genotype was substituted or repaired after validation outcomes.",
+      "Nondivision means no next division within 10800 simulated seconds, not demonstrated cell death.",
+      "Model exceptions are inconclusive for biological viability.",
+      "Twenty model generations are computational evidence, not laboratory viability or global minimality.",
+      "This retrospective selection uses the historical mean-depth ceiling of 1720, not pairwise individual-agent depth matching.",
+      "All source searches had a 2000-evaluation budget; the nominated intermediate genomes have 1680 to 1718 deletions."
+    ],
+    "methods": [
+      {
+        "all_three_reached20": 1,
+        "evaluation_budget": 2000,
+        "lineage_terminal_counts": {
+          "model_exception": 11,
+          "nondivision_max_duration": 1,
+          "reached_max_generations": 3
+        },
+        "maximum_total_deletions": 1715,
+        "method": "greedy_block_annotated_safe",
+        "minimum_total_deletions": 1710,
+        "model_exception_messages": {
+          "AttributeError: 'list' object has no attribute 'T'": 1,
+          "ValueError: Failed to meet molecule limits with ppGpp reactions.": 1,
+          "wholecell.utils.modular_fba.InvalidBoundaryError: Negative molecule levels not allowed": 9
+        },
+        "searches": 5,
+        "searches_with_model_exception": 4,
+        "searches_with_nondivision": 1,
+        "total_deletions_by_search_seed": {
+          "17": 1715,
+          "29": 1715,
+          "43": 1715,
+          "59": 1710,
+          "71": 1715
+        },
+        "validated_with_passing_controls": 1
+      },
+      {
+        "all_three_reached20": 0,
+        "evaluation_budget": 2000,
+        "lineage_terminal_counts": {
+          "model_exception": 8,
+          "nondivision_max_duration": 7
+        },
+        "maximum_total_deletions": 1705,
+        "method": "greedy_block_m9_nonessential",
+        "minimum_total_deletions": 1680,
+        "model_exception_messages": {
+          "wholecell.utils.modular_fba.InvalidBoundaryError: Negative molecule levels not allowed": 8
+        },
+        "searches": 5,
+        "searches_with_model_exception": 3,
+        "searches_with_nondivision": 3,
+        "total_deletions_by_search_seed": {
+          "17": 1705,
+          "29": 1680,
+          "43": 1680,
+          "59": 1680,
+          "71": 1680
+        },
+        "validated_with_passing_controls": 0
+      },
+      {
+        "all_three_reached20": 0,
+        "evaluation_budget": 2000,
+        "lineage_terminal_counts": {
+          "model_exception": 9,
+          "nondivision_max_duration": 6
+        },
+        "maximum_total_deletions": 1711,
+        "method": "minesweeper_blind",
+        "minimum_total_deletions": 1700,
+        "model_exception_messages": {
+          "ValueError: Failed to meet molecule limits with ppGpp reactions.": 1,
+          "ValueError: array must not contain infs or NaNs": 1,
+          "wholecell.utils.modular_fba.InvalidBoundaryError: Negative molecule levels not allowed": 7
+        },
+        "searches": 5,
+        "searches_with_model_exception": 3,
+        "searches_with_nondivision": 2,
+        "total_deletions_by_search_seed": {
+          "17": 1702,
+          "29": 1700,
+          "43": 1710,
+          "59": 1711,
+          "71": 1705
+        },
+        "validated_with_passing_controls": 0
+      },
+      {
+        "all_three_reached20": 1,
+        "evaluation_budget": 2000,
+        "lineage_terminal_counts": {
+          "model_exception": 11,
+          "nondivision_max_duration": 1,
+          "reached_max_generations": 3
+        },
+        "maximum_total_deletions": 1718,
+        "method": "minesweeper_m9_nonessential",
+        "minimum_total_deletions": 1680,
+        "model_exception_messages": {
+          "ValueError: array must not contain infs or NaNs": 8,
+          "wholecell.utils.modular_fba.InvalidBoundaryError: Negative molecule levels not allowed": 3
+        },
+        "searches": 5,
+        "searches_with_model_exception": 4,
+        "searches_with_nondivision": 1,
+        "total_deletions_by_search_seed": {
+          "17": 1680,
+          "29": 1680,
+          "43": 1718,
+          "59": 1681,
+          "71": 1718
+        },
+        "validated_with_passing_controls": 1
+      }
+    ],
+    "physical_candidate_lineages": 60,
+    "status": "complete_verified",
+    "total_divisions": 358
+  },
+  "selection": {
+    "actual_total_deletion_range": [
+      1680,
+      1718
+    ],
+    "candidate_lineages": 60,
+    "control_lineages": 6,
+    "generations": 20,
+    "maximum_total_deletions": 1720,
+    "methods": 4,
+    "retrospective": true,
+    "search_seeds": [
+      17,
+      29,
+      43,
+      59,
+      71
+    ],
+    "searches_per_method": 5,
+    "simulation_seeds": [
+      101,
+      211,
+      307
+    ],
+    "unique_genotypes": 20,
+    "whole_cell_outcomes_used": false
+  },
+  "selection_execution": {
+    "existing_shared_host": true,
+    "instance_id": "i-0cda00ffb3cacfc12",
+    "new_search_evaluations": 0,
+    "new_simulations": 0,
+    "path": "/home/ubuntu/vecoli-informed-depth-five-20261117"
+  },
+  "status": "completed_verified_resources_removed",
+  "updated_at": "2026-11-17T14:24:49.914802+00:00",
+  "verified_analysis_tracking": {
+    "artifact": "mcclain/yggdrisil/vecoli-informed-depth-five-20261117-verified-analysis:v0",
+    "at": "2026-11-17T14:22:20.325839+00:00",
+    "files": {
+      "candidates.csv": {
+        "bytes": 5536,
+        "sha256": "08e2eb8b3851de34836167da4393f3a4088beacfad07861eb7aa7e3743b9c652"
+      },
+      "lineages.csv": {
+        "bytes": 57048,
+        "sha256": "ccb13c145e811565725bdac32ec23d95f2f3973244d58e200c56d631d5eb944e"
+      },
+      "method-summary.csv": {
+        "bytes": 1785,
+        "sha256": "a8abd463877267560f78188dbaa2c0999b8ef18d8457ad4a5c1caa57dce146cb"
+      },
+      "protocol.json": {
+        "bytes": 3008,
+        "sha256": "a8c193db89366dd86286c04a9ffbfe970c6c6262a6a9b1f0c07b28d04068a949"
+      },
+      "results-summary.json": {
+        "bytes": 113598,
+        "sha256": "ff4b3cdc1e277fa63c4ac74cfadc454e8a4999952fdd34bbe9f686f2074226fb"
+      },
+      "verified-worker-101-reference.json": {
+        "bytes": 355,
+        "sha256": "c6acb282a9993f085720a9cad61841553e1b459d0d414e08c4eb91c647bf583d"
+      },
+      "verified-worker-211-reference.json": {
+        "bytes": 355,
+        "sha256": "fb9c99ce204eba37d0c1e7b35b4bc018af71b08efcd0fe85d15b4bdf0a11b9ce"
+      },
+      "verified-worker-307-reference.json": {
+        "bytes": 355,
+        "sha256": "e53782496f6cea2e6441fc2e3a2c9cb1b68d9c6025f47428109322c7850ea985"
+      }
+    },
+    "run_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-informed-depth-five-20261117-final-analysis",
+    "status": "verified",
+    "verification": "all_files_uncached_download_sha256"
+  }
+}

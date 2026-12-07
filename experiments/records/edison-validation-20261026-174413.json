@@ -45,6 +45,17 @@
   "id": "edison-validation-20261026-174413",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/edison-validation-20261026-174413",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 575,
+      "sha256": "6ca6af4bde0df743abd27caf5dd0634934a4f4431cd7e0f7e3ec52f6c0da3c93",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/edison-validation-20261026-174413/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/edison-validation-20261026-174413/summary.json",
     "runs/edison-validation-20261026-174413/superseded.json"

@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-12-01T15:30:00+00:00",
+  "id": "search-expansion-bedrock-20261201-v3",
+  "kind": "search_expansion_preflight",
+  "model": "global.moonshotai.kimi-k3.1",
+  "note": "Superseded configuration iteration prior to search-expansion-bedrock-20261201-v4.",
+  "provider": "Amazon Bedrock (us-east-1)",
+  "s3_prefix": "s3://phd-research-storage-1758274488/yggdrisil/experiments/search-expansion-bedrock-20261201-v3/",
+  "status": "superseded"
+}

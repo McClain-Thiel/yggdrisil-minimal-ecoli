@@ -59,6 +59,17 @@
   "kind": "genomic_search",
   "local_root": "runs/long-genomic-search-20261027-074708",
   "model_spend_usd": "11.4597450",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 576,
+      "sha256": "0d8e8d9bf1afb801e63fd821e87cd840a26bf2b4e7a733bf45548b03d4b6a725",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/long-genomic-search-20261027-074708/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "purpose": "MG1655 baseline and ordinary/cached-Edison MS56 coding-projection continuations",
   "records": [
     "runs/long-genomic-search-20261027-074708/audit.json",

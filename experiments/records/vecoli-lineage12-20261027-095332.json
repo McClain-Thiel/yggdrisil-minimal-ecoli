@@ -48,6 +48,17 @@
   "manifest": "runs/vecoli-lineage12-20261027-095332/manifest.json",
   "model_budget_usd": 0,
   "new_edison_jobs": 0,
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 573,
+      "sha256": "cf1069830dd5ea5b5292af2600e75d6085d993943574abb2cb63ce3e87494d89",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/vecoli-lineage12-20261027-095332/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "parent_ids": [
     "long-genomic-search-20261027-074708",
     "vecoli-screen-20261027"

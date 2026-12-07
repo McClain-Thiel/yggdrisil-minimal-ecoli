@@ -27,6 +27,17 @@
   "id": "literature-worker-validation-20261026-223731",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/literature-worker-validation-20261026-223731",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 595,
+      "sha256": "034d427be7d6b64a7518d3e2b9886918d305053408041b77faf12c9752fc4fb0",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-worker-validation-20261026-223731/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/literature-worker-validation-20261026-223731/summary.json"
   ],

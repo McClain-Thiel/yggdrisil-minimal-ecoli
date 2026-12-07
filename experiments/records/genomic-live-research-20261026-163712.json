@@ -8,6 +8,17 @@
   "id": "genomic-live-research-20261026-163712",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/genomic-live-research-20261026-163712",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 575,
+      "sha256": "c7a064c1e4c0a6f5ee95815a292c858baf7da06d6fc3389d0129878bc88675c6",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/genomic-live-research-20261026-163712/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/genomic-live-research-20261026-163712/audit_summary.json",
     "runs/genomic-live-research-20261026-163712/config.json",

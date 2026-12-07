@@ -1,0 +1,72 @@
+{
+  "catalog": {
+    "bytes": 67345,
+    "sha256": "567f7c5338672acedd016d52d36c94c78cb4222f94ad741a19eea1f3f60ee998",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/snapshots/20261117/ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef/catalog/metadata/567f7c5338672acedd016d52d36c94c78cb4222f94ad741a19eea1f3f60ee998.json"
+  },
+  "id": "data-organization-20261117",
+  "kind": "data_backup_and_catalog_audit",
+  "local_root": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/data-organization-20261117",
+  "publication": {
+    "full_s3_get_verified": true,
+    "status": "verified",
+    "wandb_artifact": "mcclain/yggdrisil/data-organization-20261117-catalog:v0",
+    "wandb_download_verified": true,
+    "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/data-organization-20261117"
+  },
+  "raw_data_deleted": false,
+  "scientific_workloads_launched": false,
+  "status": "completed_verified",
+  "summary": {
+    "checked_at": "2026-11-17T01:11:12.725577+00:00",
+    "conditional_uncreated_fallbacks": 1,
+    "content_verification_counts": {
+      "fresh_full_get_sha256": 1062,
+      "fresh_head_size_and_existing_historical_hash_receipt": 24,
+      "fresh_stored_full_sha256_match": 137
+    },
+    "experiment_id": "data-organization-20261117",
+    "experiments": 84,
+    "large_archive_scope": "Objects without a comparable stored full SHA256 were checked for presence and size; their prior full-download verification is retained separately. Historical large payloads were not all downloaded again.",
+    "ledger_references": 1264,
+    "live_work_scope": "A snapshot of completed outputs and existing checkpoints. Live simulation cells are backed up by their controllers after cell completion.",
+    "objects_deleted": 0,
+    "s3_bytes_in_inventory": 288785117682,
+    "s3_objects_in_inventory": 64924,
+    "scientific_data_rewritten": false,
+    "source_ledger_sha256": "ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef",
+    "unresolved_backup_errors": 0
+  },
+  "verification": {
+    "source-and-test-verification.json": {
+      "bytes": 626,
+      "sha256": "95a708bb1ef37ed1db933d26239f28d37f007fdc059bd1974be813041d799514",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/snapshots/20261117/ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef/catalog/metadata/95a708bb1ef37ed1db933d26239f28d37f007fdc059bd1974be813041d799514.json"
+    },
+    "verification/baseline-cleanup-request.json": {
+      "bytes": 1193,
+      "sha256": "2b63ac6dd020463c201852c216f154bddb2c9ae1879953ca91ff2efe4ddf3f69",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/snapshots/20261117/ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef/catalog/metadata/2b63ac6dd020463c201852c216f154bddb2c9ae1879953ca91ff2efe4ddf3f69.json"
+    },
+    "verification/content-verification.json": {
+      "bytes": 476983,
+      "sha256": "e2b74dfb9a0c4d1433e2531db1ca4c3e3dfbb9bc68b97d45e3f9e4bbfc8d7002",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/snapshots/20261117/ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef/catalog/metadata/e2b74dfb9a0c4d1433e2531db1ca4c3e3dfbb9bc68b97d45e3f9e4bbfc8d7002.json"
+    },
+    "verification/ledger-input.json": {
+      "bytes": 4190516,
+      "sha256": "ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/snapshots/20261117/ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef/catalog/metadata/ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef.json"
+    },
+    "verification/reference-presence.json": {
+      "bytes": 924399,
+      "sha256": "224c5233f098edcdd17873b93e689c9fa474fc25342c9dbc1546713809bde47b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/snapshots/20261117/ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef/catalog/metadata/224c5233f098edcdd17873b93e689c9fa474fc25342c9dbc1546713809bde47b.json"
+    },
+    "verification/s3-inventory.json.gz": {
+      "bytes": 4434448,
+      "sha256": "704fb6396e1f313d95a02a54014a95841b0e7f31e30ac508ae434dfce4d950a1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/snapshots/20261117/ea7449eec43d0d367e8a5646bcc1f791bac0a517647059ecfbec155b588c77ef/catalog/metadata/704fb6396e1f313d95a02a54014a95841b0e7f31e30ac508ae434dfce4d950a1.json.gz"
+    }
+  }
+}

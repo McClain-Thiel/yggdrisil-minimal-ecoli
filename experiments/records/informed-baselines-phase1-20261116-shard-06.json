@@ -1,0 +1,592 @@
+{
+  "child_runs": {
+    "informed-baselines-2000-20261116-greedy-block-annotated-safe-seed-101": {
+      "budget": 2000,
+      "completion": {
+        "checkpoint": {
+          "archive": {
+            "bytes": 68438890,
+            "sha256": "ce257fc0016a7d8e716d2f0768594cdffa666cf0e4a3522a0a9504ebed32501a",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-2000-20261116/informed-baselines-2000-20261116-greedy-block-annotated-safe-seed-101/archives/ce257fc0016a7d8e716d2f0768594cdffa666cf0e4a3522a0a9504ebed32501a.tar.gz"
+          },
+          "files": [
+            {
+              "bytes": 1796,
+              "path": "approval.json",
+              "sha256": "794fcdb03c559fc06af374ec59f7b32ed93b5a0dd99eed124166741fc226bd69"
+            },
+            {
+              "bytes": 352868,
+              "path": "checkpoints.jsonl",
+              "sha256": "bcb511f4e8832e5902164875cf4076890b7f886fec01f05f725849f0d72b7542"
+            },
+            {
+              "bytes": 16192,
+              "path": "config.json",
+              "sha256": "96e4ebafcb2a6a2532e5f2afebc0203651f4ea0a4703692ace3846d55f3f193f"
+            },
+            {
+              "bytes": 761305,
+              "path": "curves.json",
+              "sha256": "09e8b57919a7ceb1c55493d73e0891db49b1540fe59850cc8d14c4cfddefae43"
+            },
+            {
+              "bytes": 6868,
+              "path": "environment.json",
+              "sha256": "46b9563045ff9ba66da7d69487436506cbefd34caa284deb16653b68bf60a86f"
+            },
+            {
+              "bytes": 364064768,
+              "path": "graph.sqlite",
+              "sha256": "5e3855e6a3ac5013eef1d441c69d64078a14f599441d5c067bbfb15f8039f0e4"
+            },
+            {
+              "bytes": 13551,
+              "path": "inputs/starting-genotype.json",
+              "sha256": "9cbb7c3b1073697196a41940b3a8e50a2c0794daa6f2965a0828851f27189632"
+            },
+            {
+              "bytes": 9741,
+              "path": "jobs.json",
+              "sha256": "9ee810a485b993ab1830695c10af97fadf6c5e930e688c57f14f6abfcaacec8b"
+            },
+            {
+              "bytes": 108,
+              "path": "launch.json",
+              "sha256": "830bdd0f09dc05a9c378a0724f274124f244589fe7b59aed79520bf6fb08799b"
+            },
+            {
+              "bytes": 715,
+              "path": "manifest.json",
+              "sha256": "3d513e9b1f57b3d53bdfdb982bf77645f545e286c81cf39cb890f7c422d8aba3"
+            },
+            {
+              "bytes": 232,
+              "path": "process.json",
+              "sha256": "144f6dba6f6db9545e198cc49b36a6bd20e8d4d2c1fb7eb38c09dbe68c5e4fdd"
+            },
+            {
+              "bytes": 113,
+              "path": "progress.json",
+              "sha256": "79a89d15c06509203335c1b2d9092d74cf06ebaed940eb0047f6bfd9bd061910"
+            },
+            {
+              "bytes": 12283,
+              "path": "protocol.json",
+              "sha256": "261bffea5d98459a663703e5a4512e445adadbdaa0147c5830707e49f460c8f3"
+            },
+            {
+              "bytes": 283219,
+              "path": "result.json",
+              "sha256": "1e19474bcde1617112188ee7a5aeece5b365fed1df896b4b72be102341ed3b3c"
+            },
+            {
+              "bytes": 9409,
+              "path": "source-manifest.json",
+              "sha256": "3f6b6d3f2d2e64d87bf61a4cc9ec323b28a1874714a6d869ae6ae8507e461365"
+            },
+            {
+              "bytes": 129,
+              "path": "tracking.json",
+              "sha256": "ea6699b5cb313af92e0ef76c6841a8ed3114480fa0b8966d10409eff52c1c319"
+            }
+          ],
+          "full_get_verified": true,
+          "index": {
+            "bytes": 2902,
+            "sha256": "83f0f5e4d44f6ea89ab171cce0273c0c03a829161d05ecc547a0b48330115b7f",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-2000-20261116/informed-baselines-2000-20261116-greedy-block-annotated-safe-seed-101/indexes/83f0f5e4d44f6ea89ab171cce0273c0c03a829161d05ecc547a0b48330115b7f.json"
+          },
+          "member_count": 16,
+          "status": "verified",
+          "verified_at": "2026-11-16T21:00:16.029234+00:00",
+          "wandb_artifact": "mcclain/yggdrisil/informed-baselines-2000-20261116-greedy-block-annotated-safe-seed-101-data:v125",
+          "wandb_download_verified": true
+        },
+        "result_sha256": "1e19474bcde1617112188ee7a5aeece5b365fed1df896b4b72be102341ed3b3c",
+        "status": "completed_verified"
+      },
+      "exit_code": 0,
+      "finished_at": "2026-11-16T21:00:27.797459+00:00",
+      "kind": "greedy_block_annotated_safe",
+      "pid": 6170,
+      "seed": 101,
+      "start_ticks": "109266",
+      "started_at": "2026-11-16T19:03:48.600578+00:00",
+      "status": "completed_verified"
+    },
+    "informed-baselines-2000-20261116-greedy-block-m9-nonessential-seed-101": {
+      "budget": 2000,
+      "completion": {
+        "checkpoint": {
+          "archive": {
+            "bytes": 73131980,
+            "sha256": "c277bb44019f6386ee3e14faaed6a6d7a4121c7876af92118ee3e32d96acbd0c",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-2000-20261116/informed-baselines-2000-20261116-greedy-block-m9-nonessential-seed-101/archives/c277bb44019f6386ee3e14faaed6a6d7a4121c7876af92118ee3e32d96acbd0c.tar.gz"
+          },
+          "files": [
+            {
+              "bytes": 1796,
+              "path": "approval.json",
+              "sha256": "794fcdb03c559fc06af374ec59f7b32ed93b5a0dd99eed124166741fc226bd69"
+            },
+            {
+              "bytes": 353245,
+              "path": "checkpoints.jsonl",
+              "sha256": "50d66e8126572ec045c0679f7ff38e4438a6ec9c4e5c0e8a6516d694c5a96ef4"
+            },
+            {
+              "bytes": 16196,
+              "path": "config.json",
+              "sha256": "d7fc9c41bc61c82250be2a3ce49e1bc30a9e77178366cb0cda4badf4ea6668b4"
+            },
+            {
+              "bytes": 748164,
+              "path": "curves.json",
+              "sha256": "9c4efd5f4d03f774575d48963f99f57b036cb2a7061b4cff3d32d00191196aa7"
+            },
+            {
+              "bytes": 6868,
+              "path": "environment.json",
+              "sha256": "46b9563045ff9ba66da7d69487436506cbefd34caa284deb16653b68bf60a86f"
+            },
+            {
+              "bytes": 387506176,
+              "path": "graph.sqlite",
+              "sha256": "affd3cf4d64a55c17a46ef9ef795a0157a5af80572023c24017941cb91a8938e"
+            },
+            {
+              "bytes": 13551,
+              "path": "inputs/starting-genotype.json",
+              "sha256": "9cbb7c3b1073697196a41940b3a8e50a2c0794daa6f2965a0828851f27189632"
+            },
+            {
+              "bytes": 9741,
+              "path": "jobs.json",
+              "sha256": "9ee810a485b993ab1830695c10af97fadf6c5e930e688c57f14f6abfcaacec8b"
+            },
+            {
+              "bytes": 109,
+              "path": "launch.json",
+              "sha256": "25426e73b84ec4c7a400bc6392522fbd6326f7bb7431755e76e6c2e36831d3ec"
+            },
+            {
+              "bytes": 715,
+              "path": "manifest.json",
+              "sha256": "3d513e9b1f57b3d53bdfdb982bf77645f545e286c81cf39cb890f7c422d8aba3"
+            },
+            {
+              "bytes": 233,
+              "path": "process.json",
+              "sha256": "167d3b235d08aba610be163126654104228aaf3791ab08b7dcfbcba52765ff0c"
+            },
+            {
+              "bytes": 113,
+              "path": "progress.json",
+              "sha256": "79a89d15c06509203335c1b2d9092d74cf06ebaed940eb0047f6bfd9bd061910"
+            },
+            {
+              "bytes": 12283,
+              "path": "protocol.json",
+              "sha256": "261bffea5d98459a663703e5a4512e445adadbdaa0147c5830707e49f460c8f3"
+            },
+            {
+              "bytes": 290743,
+              "path": "result.json",
+              "sha256": "5b145584e7ec344bc79169793499d7dc98e2a6e5b96bbb51041adc72d7b41b53"
+            },
+            {
+              "bytes": 9409,
+              "path": "source-manifest.json",
+              "sha256": "3f6b6d3f2d2e64d87bf61a4cc9ec323b28a1874714a6d869ae6ae8507e461365"
+            },
+            {
+              "bytes": 129,
+              "path": "tracking.json",
+              "sha256": "a20afc141ee654b78bf96448a845a397b7ff6a8be393365904d6ab0e1b30c898"
+            }
+          ],
+          "full_get_verified": true,
+          "index": {
+            "bytes": 2904,
+            "sha256": "9ebe3af73ff76eb363c9e6f8885734613dee7066f65e4c583c4fb21a6e8d2f8b",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-2000-20261116/informed-baselines-2000-20261116-greedy-block-m9-nonessential-seed-101/indexes/9ebe3af73ff76eb363c9e6f8885734613dee7066f65e4c583c4fb21a6e8d2f8b.json"
+          },
+          "member_count": 16,
+          "status": "verified",
+          "verified_at": "2026-11-16T21:06:29.635515+00:00",
+          "wandb_artifact": "mcclain/yggdrisil/informed-baselines-2000-20261116-greedy-block-m9-nonessential-seed-101-data:v125",
+          "wandb_download_verified": true
+        },
+        "result_sha256": "5b145584e7ec344bc79169793499d7dc98e2a6e5b96bbb51041adc72d7b41b53",
+        "status": "completed_verified"
+      },
+      "exit_code": 0,
+      "finished_at": "2026-11-16T21:06:47.142421+00:00",
+      "kind": "greedy_block_m9_nonessential",
+      "pid": 6169,
+      "seed": 101,
+      "start_ticks": "109266",
+      "started_at": "2026-11-16T19:03:48.599790+00:00",
+      "status": "completed_verified"
+    },
+    "informed-baselines-2000-20261116-minesweeper-blind-seed-101": {
+      "budget": 2000,
+      "completion": {
+        "checkpoint": {
+          "archive": {
+            "bytes": 62560578,
+            "sha256": "8ec89445220f1b0d52e5b87244a955a309675b5b860dbccc239bc7058a1492dc",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-2000-20261116/informed-baselines-2000-20261116-minesweeper-blind-seed-101/archives/8ec89445220f1b0d52e5b87244a955a309675b5b860dbccc239bc7058a1492dc.tar.gz"
+          },
+          "files": [
+            {
+              "bytes": 1796,
+              "path": "approval.json",
+              "sha256": "794fcdb03c559fc06af374ec59f7b32ed93b5a0dd99eed124166741fc226bd69"
+            },
+            {
+              "bytes": 368652,
+              "path": "checkpoints.jsonl",
+              "sha256": "63a751efd496ef180dd56a366ad2e34479187de8a63af994713ea55a5b53e430"
+            },
+            {
+              "bytes": 16152,
+              "path": "config.json",
+              "sha256": "ae0f9cec8fecf09d5e575e5c4dda2a0957b2a506590fb3afe706bd0d1e89ffb2"
+            },
+            {
+              "bytes": 749699,
+              "path": "curves.json",
+              "sha256": "ed16c4fa169b47f6c6f5cda799a79abd23f374a0cfb4e43f09ddf2f1d6a5dc53"
+            },
+            {
+              "bytes": 6868,
+              "path": "environment.json",
+              "sha256": "46b9563045ff9ba66da7d69487436506cbefd34caa284deb16653b68bf60a86f"
+            },
+            {
+              "bytes": 328806400,
+              "path": "graph.sqlite",
+              "sha256": "db76dd8d4e0107787fbfb799a9973db2ac275e8dbb7d3a83cc648815a3777bde"
+            },
+            {
+              "bytes": 13551,
+              "path": "inputs/starting-genotype.json",
+              "sha256": "9cbb7c3b1073697196a41940b3a8e50a2c0794daa6f2965a0828851f27189632"
+            },
+            {
+              "bytes": 9741,
+              "path": "jobs.json",
+              "sha256": "9ee810a485b993ab1830695c10af97fadf6c5e930e688c57f14f6abfcaacec8b"
+            },
+            {
+              "bytes": 109,
+              "path": "launch.json",
+              "sha256": "cd03cad4c90dc9a30204473cf960aa3bb5118d9f4df0de58feea449695c4dc2e"
+            },
+            {
+              "bytes": 715,
+              "path": "manifest.json",
+              "sha256": "3d513e9b1f57b3d53bdfdb982bf77645f545e286c81cf39cb890f7c422d8aba3"
+            },
+            {
+              "bytes": 222,
+              "path": "process.json",
+              "sha256": "4ae9ff60735cd6874191b8e55ad34caf3ba2a49f7789ca0aa18abf21473f98d3"
+            },
+            {
+              "bytes": 113,
+              "path": "progress.json",
+              "sha256": "79a89d15c06509203335c1b2d9092d74cf06ebaed940eb0047f6bfd9bd061910"
+            },
+            {
+              "bytes": 12283,
+              "path": "protocol.json",
+              "sha256": "261bffea5d98459a663703e5a4512e445adadbdaa0147c5830707e49f460c8f3"
+            },
+            {
+              "bytes": 269063,
+              "path": "result.json",
+              "sha256": "187cfc749541aac83e041f11bc8586ee1d90679a82c7b744dba8f7954735f5bf"
+            },
+            {
+              "bytes": 9409,
+              "path": "source-manifest.json",
+              "sha256": "3f6b6d3f2d2e64d87bf61a4cc9ec323b28a1874714a6d869ae6ae8507e461365"
+            },
+            {
+              "bytes": 129,
+              "path": "tracking.json",
+              "sha256": "c2691499c107788826cd326ddad05e2fe3004deb462efd73a095090dcb7c9114"
+            }
+          ],
+          "full_get_verified": true,
+          "index": {
+            "bytes": 2882,
+            "sha256": "bfe7f674739ef1a300651638eccd13f28669095ad3369f749d0e5f916712d5b1",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-2000-20261116/informed-baselines-2000-20261116-minesweeper-blind-seed-101/indexes/bfe7f674739ef1a300651638eccd13f28669095ad3369f749d0e5f916712d5b1.json"
+          },
+          "member_count": 16,
+          "status": "verified",
+          "verified_at": "2026-11-16T21:01:57.637312+00:00",
+          "wandb_artifact": "mcclain/yggdrisil/informed-baselines-2000-20261116-minesweeper-blind-seed-101-data:v132",
+          "wandb_download_verified": true
+        },
+        "result_sha256": "187cfc749541aac83e041f11bc8586ee1d90679a82c7b744dba8f7954735f5bf",
+        "status": "completed_verified"
+      },
+      "exit_code": 0,
+      "finished_at": "2026-11-16T21:02:13.995536+00:00",
+      "kind": "minesweeper_blind",
+      "pid": 6167,
+      "seed": 101,
+      "start_ticks": "109265",
+      "started_at": "2026-11-16T19:03:48.589965+00:00",
+      "status": "completed_verified"
+    },
+    "informed-baselines-2000-20261116-minesweeper-m9-nonessential-seed-101": {
+      "budget": 2000,
+      "completion": {
+        "checkpoint": {
+          "archive": {
+            "bytes": 76721835,
+            "sha256": "b49a8474dedac405003812f95bf73cd419f17ad133e89677a3651f9bd254add6",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-2000-20261116/informed-baselines-2000-20261116-minesweeper-m9-nonessential-seed-101/archives/b49a8474dedac405003812f95bf73cd419f17ad133e89677a3651f9bd254add6.tar.gz"
+          },
+          "files": [
+            {
+              "bytes": 1796,
+              "path": "approval.json",
+              "sha256": "794fcdb03c559fc06af374ec59f7b32ed93b5a0dd99eed124166741fc226bd69"
+            },
+            {
+              "bytes": 366985,
+              "path": "checkpoints.jsonl",
+              "sha256": "ec0aa7ad1e477e3181dff71b7d35fd0d665ca27fd73227c1b03d9bdc19a4c2f7"
+            },
+            {
+              "bytes": 16192,
+              "path": "config.json",
+              "sha256": "e5915e0e1f10e43113288900d6b8ebc288ca566ba474c331b3562a2a61315b0d"
+            },
+            {
+              "bytes": 750923,
+              "path": "curves.json",
+              "sha256": "9f5470b9b774b9400bceff90dc8e5e5319265b0bfcb14fd97dc1b7df45bf6125"
+            },
+            {
+              "bytes": 6868,
+              "path": "environment.json",
+              "sha256": "46b9563045ff9ba66da7d69487436506cbefd34caa284deb16653b68bf60a86f"
+            },
+            {
+              "bytes": 403648512,
+              "path": "graph.sqlite",
+              "sha256": "93f457adc0bde720eae63b26f618cf354c1326523a6749dd574c54540c18ce28"
+            },
+            {
+              "bytes": 13551,
+              "path": "inputs/starting-genotype.json",
+              "sha256": "9cbb7c3b1073697196a41940b3a8e50a2c0794daa6f2965a0828851f27189632"
+            },
+            {
+              "bytes": 9741,
+              "path": "jobs.json",
+              "sha256": "9ee810a485b993ab1830695c10af97fadf6c5e930e688c57f14f6abfcaacec8b"
+            },
+            {
+              "bytes": 109,
+              "path": "launch.json",
+              "sha256": "d4a21b487af5995b727a5b4d5c5aeabcacacf5d5e57d1d22fad57ef4b016bc5d"
+            },
+            {
+              "bytes": 715,
+              "path": "manifest.json",
+              "sha256": "3d513e9b1f57b3d53bdfdb982bf77645f545e286c81cf39cb890f7c422d8aba3"
+            },
+            {
+              "bytes": 232,
+              "path": "process.json",
+              "sha256": "bacd92ef1447fc6df639f81c1697d0eee6f9e9c3966061ff7add5d8b1c3b6958"
+            },
+            {
+              "bytes": 113,
+              "path": "progress.json",
+              "sha256": "79a89d15c06509203335c1b2d9092d74cf06ebaed940eb0047f6bfd9bd061910"
+            },
+            {
+              "bytes": 12283,
+              "path": "protocol.json",
+              "sha256": "261bffea5d98459a663703e5a4512e445adadbdaa0147c5830707e49f460c8f3"
+            },
+            {
+              "bytes": 296485,
+              "path": "result.json",
+              "sha256": "c8c5d36ecd5e2892762ad3797915ce632562571820b07ee3dceaf40fe5f2df91"
+            },
+            {
+              "bytes": 9409,
+              "path": "source-manifest.json",
+              "sha256": "3f6b6d3f2d2e64d87bf61a4cc9ec323b28a1874714a6d869ae6ae8507e461365"
+            },
+            {
+              "bytes": 129,
+              "path": "tracking.json",
+              "sha256": "606228a13dcdfd119df0acbb991ba91d15b5d3125025578b7862f99d70c06b03"
+            }
+          ],
+          "full_get_verified": true,
+          "index": {
+            "bytes": 2902,
+            "sha256": "1ec041d15a9c8379b7a54604e26ba3722ef2f4dd84c914c3edceba996bf28110",
+            "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-2000-20261116/informed-baselines-2000-20261116-minesweeper-m9-nonessential-seed-101/indexes/1ec041d15a9c8379b7a54604e26ba3722ef2f4dd84c914c3edceba996bf28110.json"
+          },
+          "member_count": 16,
+          "status": "verified",
+          "verified_at": "2026-11-16T21:19:32.846661+00:00",
+          "wandb_artifact": "mcclain/yggdrisil/informed-baselines-2000-20261116-minesweeper-m9-nonessential-seed-101-data:v130",
+          "wandb_download_verified": true
+        },
+        "result_sha256": "c8c5d36ecd5e2892762ad3797915ce632562571820b07ee3dceaf40fe5f2df91",
+        "status": "completed_verified"
+      },
+      "exit_code": 0,
+      "finished_at": "2026-11-16T21:19:41.064612+00:00",
+      "kind": "minesweeper_m9_nonessential",
+      "pid": 6168,
+      "seed": 101,
+      "start_ticks": "109266",
+      "started_at": "2026-11-16T19:03:48.596012+00:00",
+      "status": "completed_verified"
+    }
+  },
+  "cleanup": {
+    "coordinator_receipt": {
+      "at": "2026-11-16T21:25:08.817189+00:00",
+      "final_archive": {
+        "bytes": 280986783,
+        "sha256": "cc5b310a01aa266659e57d0331cdecc2e426c90f7d7835c430c90e7e2492308b",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-phase1-20261116-shard-06/study/final/cc5b310a01aa266659e57d0331cdecc2e426c90f7d7835c430c90e7e2492308b.tar.gz"
+      },
+      "final_index": {
+        "bytes": 15722,
+        "sha256": "a23114c8df2359ed6e709f7575f70790cbea5b9c900dd504ca1b53e7c7769634",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-phase1-20261116-shard-06/study/final/a23114c8df2359ed6e709f7575f70790cbea5b9c900dd504ca1b53e7c7769634.json"
+      },
+      "full_archive_and_members_verified": true,
+      "instance_id": "i-0aaf0c4e54b45a282",
+      "status": "termination_requested_after_full_archive_verification",
+      "termination_response": [
+        {
+          "CurrentState": {
+            "Code": 32,
+            "Name": "shutting-down"
+          },
+          "InstanceId": "i-0aaf0c4e54b45a282",
+          "PreviousState": {
+            "Code": 16,
+            "Name": "running"
+          }
+        }
+      ]
+    },
+    "instance_id": "i-0aaf0c4e54b45a282",
+    "receipt_uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-phase1-20261116-shard-06/cleanup-request.json",
+    "status": "terminated_verified"
+  },
+  "data_backup": {
+    "final_backup": {
+      "archive": {
+        "bytes": 280986783,
+        "sha256": "cc5b310a01aa266659e57d0331cdecc2e426c90f7d7835c430c90e7e2492308b",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-phase1-20261116-shard-06/study/final/cc5b310a01aa266659e57d0331cdecc2e426c90f7d7835c430c90e7e2492308b.tar.gz"
+      },
+      "full_s3_get_verified": true,
+      "index": {
+        "bytes": 15722,
+        "sha256": "a23114c8df2359ed6e709f7575f70790cbea5b9c900dd504ca1b53e7c7769634",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-phase1-20261116-shard-06/study/final/a23114c8df2359ed6e709f7575f70790cbea5b9c900dd504ca1b53e7c7769634.json"
+      },
+      "member_count": 74,
+      "status": "verified",
+      "verified_at": "2026-11-16T21:23:20.882731+00:00",
+      "wandb_artifact": "mcclain/yggdrisil/informed-baselines-phase1-20261116-shard-06-final-data:v0",
+      "wandb_download_verified": true
+    },
+    "status": "verified_final_archive"
+  },
+  "execution": {
+    "aggregate_maximum_compute_usd": 19.089,
+    "aggregate_storage_transfer_reserve_usd": 5.911000000000001,
+    "budget_group": "informed-baselines-phase1-20261116-shard-06",
+    "bundles": [
+      {
+        "bundle_manifest_sha256": "241eb531ab40bc0eeb96b2a42ca03ab2e68fda1b26185ffc6972a0bcc786dd02",
+        "id": "informed-baselines-100-20261116",
+        "local_root": "runs/informed-baselines-100-20261116",
+        "protocol_sha256": "984942fe44d82b4b1973d4c2a5ccdff7eb3cd8c469499df3b8284101f924233f"
+      },
+      {
+        "bundle_manifest_sha256": "3d513e9b1f57b3d53bdfdb982bf77645f545e286c81cf39cb890f7c422d8aba3",
+        "id": "informed-baselines-2000-20261116",
+        "local_root": "runs/informed-baselines-2000-20261116/bundle-v2",
+        "protocol_sha256": "261bffea5d98459a663703e5a4512e445adadbdaa0147c5830707e49f460c8f3"
+      }
+    ],
+    "hourly_usd": 0.5292,
+    "instance_id": "i-0aaf0c4e54b45a282",
+    "instance_state": "terminated",
+    "instance_type": "r7i.2xlarge",
+    "job_indices": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "launch_time": "2026-11-16T18:45:30+00:00",
+    "max_concurrent_jobs": 4,
+    "model_calls_allowed": false,
+    "paid_launch": true,
+    "parent_budget_group": "informed-baselines-phase1-20261116",
+    "public_ip": "52.23.208.148",
+    "region": "us-east-1",
+    "remote_root": "/home/ubuntu/informed-baselines-phase1-20261116",
+    "science_deadline_unix": 1794866429,
+    "status": "search_completed",
+    "stop_deadline_unix": 1794867329,
+    "total_cap_usd": 25,
+    "user_authorization": "User: spin up more compute and distribute if it will help; existing $25 total cap preserved.",
+    "volume_id": "vol-0ede3230a1f768c76"
+  },
+  "id": "informed-baselines-phase1-20261116-shard-06",
+  "job_indices": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "kind": "baseline_search_worker",
+  "local_root": "runs/informed-baselines-phase1-20261116/distribution/informed-baselines-phase1-20261116-shard-06",
+  "model_calls": 0,
+  "parent_budget_group": "informed-baselines-phase1-20261116",
+  "remote_status": {
+    "reference": {
+      "bytes": 22220,
+      "sha256": "43f97c42d854794bcee46eccf48d2b3e9a5f390b9685effa0cffada526fd55d8",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-phase1-20261116-shard-06/study/status/43f97c42d854794bcee46eccf48d2b3e9a5f390b9685effa0cffada526fd55d8.json"
+    },
+    "updated_at": "2026-11-16T21:23:21.053570+00:00"
+  },
+  "remote_status_uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/informed-baselines-phase1-20261116-shard-06/latest.json",
+  "status": "search_completed",
+  "verification": {
+    "evaluator_ids": "frozen_identities_verified",
+    "preflight": "passed",
+    "remote_fixture_tests": 37,
+    "scientific_inputs": "remote_sha256_verified"
+  },
+  "wandb_run_urls": [
+    "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/2b17f7f3151e065d"
+  ]
+}

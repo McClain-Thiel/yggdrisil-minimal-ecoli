@@ -17,6 +17,17 @@
   "id": "adk-make24-validation-20261026-233908",
   "kind": "historical_validation_or_pilot",
   "local_root": "runs/adk-make24-validation-20261026-233908",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 588,
+      "sha256": "a3401c7b42bc4c0eca824ca15234b22a05ef2172905cd85ae45891575266e602",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/adk-make24-validation-20261026-233908/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "records": [
     "runs/adk-make24-validation-20261026-233908/summary.json"
   ],

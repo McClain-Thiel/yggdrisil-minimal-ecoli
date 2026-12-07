@@ -54,6 +54,17 @@
   "manifest": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/vecoli-kimi-full-diagnostic-20261105/manifest.json",
   "model_budget_usd": 0,
   "new_edison_jobs": 0,
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 574,
+      "sha256": "bb013fb052d664a6ffead96b0655736c6f13815781280bda9d0183c7054e3369",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/vecoli-kimi-full-diagnostic-20261105/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "paid_compute": false,
   "parent_ids": [
     "literature-ablation-kimi-full-20261105"

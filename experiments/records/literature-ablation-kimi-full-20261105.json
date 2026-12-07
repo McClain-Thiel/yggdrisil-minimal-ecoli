@@ -848,6 +848,17 @@
   "maximum_new_model_spend_usd": 24,
   "monitoring": "completed; monitor-kimi-genome-continuation deleted after final verification",
   "monitoring_finished_at": "2026-11-05T15:06:39.580494+00:00",
+  "organized_data": {
+    "access": "private",
+    "manifest": {
+      "bytes": 616,
+      "sha256": "888341ebc921abb6cace11355c6e562b0e16641d82c241aec1e6fceb7aee8fef",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/organized/literature-ablation-kimi-full-20261105/v1/manifest.json",
+      "verification": "full_get_sha256"
+    },
+    "organization_status": "source_locations_indexed",
+    "version": "v1"
+  },
   "preflight": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/literature-ablation-kimi-full-20261105/preflight.json",
   "preflight_failed_provider_accounting": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/literature-ablation-kimi-full-20261105/preflight-failed-provider-accounting.json",
   "process": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/literature-ablation-kimi-full-20261105/local/process.json",

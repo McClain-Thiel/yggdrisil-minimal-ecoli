@@ -1,0 +1,971 @@
+{
+  "approval": {
+    "approved_scope": "84 frozen depth-panel genomes, three seeds, 20 generations, six matched controls, no model calls.",
+    "authorized_start_unix": 1794910052.908157,
+    "created_at": "2026-11-17T10:07:32.908157+00:00",
+    "experiment_id": "vecoli-depth-panel-20261117",
+    "hourly_usd_per_worker": 1.6128,
+    "maximum_compute_usd": 67.7376,
+    "maximum_parallel_cells_per_worker": 24,
+    "maximum_workers": 3,
+    "model_calls_allowed": false,
+    "nominations_sha256": "6b4d859cc7cbb2fb698ec6680277d4761b02240ba21fb4b096544a4eee721247",
+    "paid_launch": true,
+    "region": "us-east-1",
+    "remote_root": "/home/ubuntu/vecoli-depth-panel-20261117",
+    "science_deadline": "2026-11-17T22:07:32.908157+00:00",
+    "science_deadline_unix": 1794953252.908157,
+    "stop_deadline": "2026-11-18T00:07:32.908157+00:00",
+    "stop_deadline_unix": 1794960452.908157,
+    "storage_transfer_request_reserve_usd": 27.3857,
+    "total_session_cap_usd": 100,
+    "user_authorization": "run it"
+  },
+  "calibration_started": true,
+  "candidate_dispatch_started": true,
+  "cleanup_policy": "12-hour science deadline; 14-hour absolute CPU stop. Full S3 archive/member verification before deleting dedicated workers. Unverified disks retained for recovery.",
+  "cost_proposal": {
+    "calibration_divisions_per_worker": 2,
+    "candidate_genotypes": 84,
+    "candidate_lineages": 252,
+    "control_lineages": 6,
+    "costs_separate_from_repair_budget": true,
+    "execution_policy": "Absolute science and worker shutdown deadlines; retain disk on unverified backup. Independently verify before termination/deletion. Data volume and transfer exposure monitored against reserve.",
+    "expected_runtime_hours_range": [
+      6,
+      12
+    ],
+    "expected_total_usd_range": [
+      35,
+      70
+    ],
+    "experiment_id": "vecoli-depth-panel-20261117",
+    "hourly_usd_per_worker": "1.6128",
+    "instance_type": "m7i.8xlarge",
+    "maximum_compute_usd": "67.7376",
+    "maximum_disk_14h_estimate_usd": "4.6667",
+    "maximum_paid_hours_per_worker": 14,
+    "no_model_calls": true,
+    "other_running_studies_unchanged": true,
+    "parallel_cells_per_worker": 24,
+    "preservation_hours": 2,
+    "price_quote_sha256": "942cdb488126f27e66f1e334e826f45dbd59b57869c22021c4f03dfa921f29d9",
+    "proposed_additional_cap_usd": 100,
+    "public_ipv4_14h_estimate_usd": "0.21",
+    "science_hours": 12,
+    "status": "awaiting_user_cost_approval",
+    "storage_transfer_request_reserve_usd": "27.3857",
+    "volume_gib_per_worker": 1000,
+    "workers": 3
+  },
+  "description": "84 frozen unique genomes sampled by depth from existing searches; 252 candidate lineages plus six controls, 20 generations. No model calls.",
+  "execution": {
+    "approval": {
+      "approved_scope": "84 frozen depth-panel genomes, three seeds, 20 generations, six matched controls, no model calls.",
+      "authorized_start_unix": 1794910052.908157,
+      "created_at": "2026-11-17T10:07:32.908157+00:00",
+      "experiment_id": "vecoli-depth-panel-20261117",
+      "hourly_usd_per_worker": 1.6128,
+      "maximum_compute_usd": 67.7376,
+      "maximum_parallel_cells_per_worker": 24,
+      "maximum_workers": 3,
+      "model_calls_allowed": false,
+      "nominations_sha256": "6b4d859cc7cbb2fb698ec6680277d4761b02240ba21fb4b096544a4eee721247",
+      "paid_launch": true,
+      "region": "us-east-1",
+      "remote_root": "/home/ubuntu/vecoli-depth-panel-20261117",
+      "science_deadline": "2026-11-17T22:07:32.908157+00:00",
+      "science_deadline_unix": 1794953252.908157,
+      "stop_deadline": "2026-11-18T00:07:32.908157+00:00",
+      "stop_deadline_unix": 1794960452.908157,
+      "storage_transfer_request_reserve_usd": 27.3857,
+      "total_session_cap_usd": 100,
+      "user_authorization": "run it"
+    },
+    "experiment_id": "vecoli-depth-panel-20261117",
+    "workers": [
+      {
+        "hourly_usd": 1.6128,
+        "iam_instance_profile": "vecoli-depth-panel-20261117-worker",
+        "instance_id": "i-05b1f072c01e8e1b4",
+        "instance_type": "m7i.8xlarge",
+        "launch_time": "2026-11-17T10:07:34+00:00",
+        "public_ip": "32.198.92.204",
+        "region": "us-east-1",
+        "remote_root": "/home/ubuntu/vecoli-depth-panel-20261117",
+        "seed": 101,
+        "state": "running",
+        "volume_ids": [
+          "vol-069fc822f400adc57"
+        ]
+      },
+      {
+        "hourly_usd": 1.6128,
+        "iam_instance_profile": "vecoli-depth-panel-20261117-worker",
+        "instance_id": "i-045f2992a0455b095",
+        "instance_type": "m7i.8xlarge",
+        "launch_time": "2026-11-17T10:07:35+00:00",
+        "public_ip": "18.207.213.148",
+        "region": "us-east-1",
+        "remote_root": "/home/ubuntu/vecoli-depth-panel-20261117",
+        "seed": 211,
+        "state": "running",
+        "volume_ids": [
+          "vol-01d3b2c78d6ad3d6b"
+        ]
+      },
+      {
+        "hourly_usd": 1.6128,
+        "iam_instance_profile": "vecoli-depth-panel-20261117-worker",
+        "instance_id": "i-0af91f1709f6f14fa",
+        "instance_type": "m7i.8xlarge",
+        "launch_time": "2026-11-17T10:07:36+00:00",
+        "public_ip": "32.192.74.119",
+        "region": "us-east-1",
+        "remote_root": "/home/ubuntu/vecoli-depth-panel-20261117",
+        "seed": 307,
+        "state": "running",
+        "volume_ids": [
+          "vol-0e7671072d4ca410b"
+        ]
+      }
+    ]
+  },
+  "final_archive_verification": [
+    {
+      "archive_members_verified": 14025,
+      "audit": {
+        "bytes": 57480485,
+        "sha256": "79eee855091bf71a9a6cbc18ddc487de46ff0f345a59ac1e3fe021e8684829b9",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-101/audit/79eee855091bf71a9a6cbc18ddc487de46ff0f345a59ac1e3fe021e8684829b9/verified-worker-101.json",
+        "verification": "full_get_sha256"
+      },
+      "cleanup_receipt": {
+        "bytes": 1130,
+        "sha256": "f0621a4ea6113175546f380b763b9eb1c25b387b7d44a6fff4ba0f3d717d4c81",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-101/audit/f0621a4ea6113175546f380b763b9eb1c25b387b7d44a6fff4ba0f3d717d4c81/cleanup-worker-101.json"
+      },
+      "final_backup": {
+        "archive": {
+          "bytes": 5067301036,
+          "sha256": "048ae2a64645d00083a43b6ded4ba78051c0901aa80918e573480cf8a28077e9",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-101/final/048ae2a64645d00083a43b6ded4ba78051c0901aa80918e573480cf8a28077e9.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "index": {
+          "bytes": 4438986,
+          "sha256": "3b080141df2f479dc7fc0422afa346e12f594c49ef48e401479ada91395ae51f",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-101/final/3b080141df2f479dc7fc0422afa346e12f594c49ef48e401479ada91395ae51f.json"
+        },
+        "members": 14025,
+        "status": "verified",
+        "verified_at": "2026-11-17T18:15:12.725310+00:00",
+        "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-101-final-data:v0",
+        "wandb_download_verified": true
+      },
+      "instance_id": "i-05b1f072c01e8e1b4",
+      "seed": 101
+    },
+    {
+      "archive_members_verified": 14274,
+      "audit": {
+        "bytes": 57504779,
+        "sha256": "8a4b252dc859312be059731ae401522bc94ab19792dfd631d8a3ec50211a85f9",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-211/audit/8a4b252dc859312be059731ae401522bc94ab19792dfd631d8a3ec50211a85f9/verified-worker-211.json",
+        "verification": "full_get_sha256"
+      },
+      "cleanup_receipt": {
+        "bytes": 1130,
+        "sha256": "00da4079d2f52aefa146e68890cb1f2658a00f38805b6fabe57ddc040e1ca18f",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-211/audit/00da4079d2f52aefa146e68890cb1f2658a00f38805b6fabe57ddc040e1ca18f/cleanup-worker-211.json"
+      },
+      "final_backup": {
+        "archive": {
+          "bytes": 5090637241,
+          "sha256": "e7f052c9995fc4cf3ea226e784988fee6a988733b89bfa684afc0da71a8c70f4",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-211/final/e7f052c9995fc4cf3ea226e784988fee6a988733b89bfa684afc0da71a8c70f4.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "index": {
+          "bytes": 4519271,
+          "sha256": "3ec39bf34efd26eda3ea4cad1f79da9ce12e00b81ff35531fbf4e0e0eb0b274d",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-211/final/3ec39bf34efd26eda3ea4cad1f79da9ce12e00b81ff35531fbf4e0e0eb0b274d.json"
+        },
+        "members": 14274,
+        "status": "verified",
+        "verified_at": "2026-11-17T18:01:28.705295+00:00",
+        "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-211-final-data:v0",
+        "wandb_download_verified": true
+      },
+      "instance_id": "i-045f2992a0455b095",
+      "seed": 211
+    },
+    {
+      "archive_members_verified": 13995,
+      "audit": {
+        "bytes": 57488750,
+        "sha256": "55be206ff88b7e2d2222e0590ff0b444162183462ac53e15c9d0584e6812d476",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-307/audit/55be206ff88b7e2d2222e0590ff0b444162183462ac53e15c9d0584e6812d476/verified-worker-307.json",
+        "verification": "full_get_sha256"
+      },
+      "cleanup_receipt": {
+        "bytes": 1130,
+        "sha256": "c229c864933326af8e78dd628ab7a3164420c5b3b37b12d609aab0fca5f21887",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-307/audit/c229c864933326af8e78dd628ab7a3164420c5b3b37b12d609aab0fca5f21887/cleanup-worker-307.json"
+      },
+      "final_backup": {
+        "archive": {
+          "bytes": 5026239436,
+          "sha256": "692ed21bc431f8e4daab655e9b3d35181185655a635ae4125212b8cdc6157a7d",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-307/final/692ed21bc431f8e4daab655e9b3d35181185655a635ae4125212b8cdc6157a7d.tar.gz"
+        },
+        "full_s3_get_verified": true,
+        "index": {
+          "bytes": 4433323,
+          "sha256": "f307124001eb40f5e374e785d352393b37b84a796191b35d1e55afe57a77b4dc",
+          "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-307/final/f307124001eb40f5e374e785d352393b37b84a796191b35d1e55afe57a77b4dc.json"
+        },
+        "members": 13995,
+        "status": "verified",
+        "verified_at": "2026-11-17T18:10:24.019063+00:00",
+        "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-307-final-data:v0",
+        "wandb_download_verified": true
+      },
+      "instance_id": "i-0af91f1709f6f14fa",
+      "seed": 307
+    }
+  ],
+  "final_result": {
+    "all_controls_passed": true,
+    "candidate_genomes_all_three_reached20": 28,
+    "candidate_lineages": 252,
+    "candidate_outcomes": {
+      "model_exception": 49,
+      "nondivision_max_duration": 116,
+      "reached_max_generations": 87
+    },
+    "cleanup_verified": true,
+    "completed_divisions_including_controls": 2208,
+    "controls_reached20": 6,
+    "experiment_id": "vecoli-depth-panel-20261117",
+    "interpretation": "Retrospective depth panel; compare within deletion-depth strata. Model exceptions are inconclusive for viability.",
+    "method_overlap_note": "Three genotypes are shared between greedy and randomized baseline methods. Their nine simulated lineages appear in both method rows; pooled totals are deduplicated.",
+    "methods": [
+      {
+        "genomes": 10,
+        "genomes_all_three_reached20": 8,
+        "lineages": 30,
+        "method": "adaptive_literature",
+        "outcomes": {
+          "model_exception": 4,
+          "nondivision_max_duration": 2,
+          "reached_max_generations": 24
+        }
+      },
+      {
+        "genomes": 14,
+        "genomes_all_three_reached20": 9,
+        "lineages": 42,
+        "method": "frozen_dossier",
+        "outcomes": {
+          "model_exception": 8,
+          "nondivision_max_duration": 5,
+          "reached_max_generations": 29
+        }
+      },
+      {
+        "genomes": 21,
+        "genomes_all_three_reached20": 1,
+        "lineages": 63,
+        "method": "greedy_block",
+        "outcomes": {
+          "model_exception": 11,
+          "nondivision_max_duration": 49,
+          "reached_max_generations": 3
+        }
+      },
+      {
+        "genomes": 17,
+        "genomes_all_three_reached20": 10,
+        "lineages": 51,
+        "method": "no_retrieval",
+        "outcomes": {
+          "model_exception": 9,
+          "nondivision_max_duration": 11,
+          "reached_max_generations": 31
+        }
+      },
+      {
+        "genomes": 25,
+        "genomes_all_three_reached20": 1,
+        "lineages": 75,
+        "method": "randomized_block",
+        "outcomes": {
+          "model_exception": 18,
+          "nondivision_max_duration": 54,
+          "reached_max_generations": 3
+        }
+      }
+    ],
+    "new_model_calls": 0,
+    "status": "completed_verified_and_cleaned_up",
+    "summarized_at": "2026-11-17T18:25:56.138722+00:00",
+    "unique_genomes": 84
+  },
+  "final_tracking": {
+    "files": {
+      "cleanup-verification.json": {
+        "bytes": 514,
+        "sha256": "b3a96e57b54d96a0a6a366ac58732a736e654c7a8481e1592636fd829c2a6fda"
+      },
+      "deployment-manifest.json": {
+        "bytes": 16945,
+        "sha256": "54f5cf8aa5461f3dbb77453417e1944c3466cb66ddfc4f1362a6113c6d592dbe"
+      },
+      "final-summary.json": {
+        "bytes": 8433,
+        "sha256": "9471b8ff3503ee813024e254e3b61fdd0a9261750ce30cd926e89885a66cb22b"
+      },
+      "protocol.json": {
+        "bytes": 2800,
+        "sha256": "3bc0ea77f7ff075b605e7117ca6032b1dba1c164c42edcf96470d38339dbfd2c"
+      }
+    },
+    "status": "verified",
+    "uncached_download_verified": true,
+    "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-final-summary-data:v0",
+    "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-depth-panel-20261117-final-summary"
+  },
+  "id": "vecoli-depth-panel-20261117",
+  "interpretation": "Retrospective comparison. Simulation seeds, shared genotypes and baseline continuations are not independent searches. Missing strata and technical failures remain explicit.",
+  "kind": "depth_stratified_whole_cell_validation",
+  "latest_observation": {
+    "at": "2026-11-17T18:25:56.567450+00:00",
+    "counts_note": "Job counts are periodic heartbeats, not final endpoints. Calibration results are independently verified; final candidate endpoints come from archived results.",
+    "workers": [
+      {
+        "calibration": {
+          "divisions": 2,
+          "peak_rss_bytes": 1414991872,
+          "status": "passed"
+        },
+        "instance_id": "i-05b1f072c01e8e1b4",
+        "jobs": {
+          "calibration": {
+            "completed_divisions": 1,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 2,
+              "parent_artifact": "mcclain/yggdrisil/search-replication-20261109-no-retrieval-seed-227-service-resume2-data:v18",
+              "progress_sha256": "4d4fe325fe6d9cd265d82b3f85e0bed3e80bea0dbba1153f3263a8e2d42e36e5",
+              "s3_checkpoint": {
+                "bytes": 47320,
+                "sha256": "f983c4984775273bec847bce4de639c2c30a4932512ced77a46cdf051b24e66f",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-101/calibration/checkpoints/f983c4984775273bec847bce4de639c2c30a4932512ced77a46cdf051b24e66f.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T10:36:30.006195+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-101-calibration-data:v4"
+            },
+            "error": null,
+            "exit_code": 0,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T10:36:42.887468+00:00",
+            "lineages_at20": 0,
+            "pid": 12057,
+            "started_at": "2026-11-17T10:19:56.628656+00:00",
+            "status": "completed"
+          },
+          "seed-101": {
+            "completed_divisions": 736,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 736,
+              "parent_artifact": "mcclain/yggdrisil/search-replication-20261109-no-retrieval-seed-227-service-resume2-data:v18",
+              "progress_sha256": "b94cc99918c9d5d17451d6e73f158bf57eada1f3c1669e4b0ce4e54fb4aa9770",
+              "s3_checkpoint": {
+                "bytes": 5793738,
+                "sha256": "68facd57c541af6413c795b508e0c81ce72fde52f66d37a71f918d1bbca78ab7",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-101/seed-101/checkpoints/68facd57c541af6413c795b508e0c81ce72fde52f66d37a71f918d1bbca78ab7.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T18:07:37.123309+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-101-seed-101-data:v281"
+            },
+            "error": null,
+            "exit_code": 1,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T18:07:56.900933+00:00",
+            "lineages_at20": 30,
+            "pid": 21544,
+            "started_at": "2026-11-17T10:38:28.070083+00:00",
+            "status": "failed"
+          }
+        },
+        "runtime_ready": true,
+        "seed": 101,
+        "status": "completed_with_exceptions_verified",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-depth-panel-20261117-worker-101"
+      },
+      {
+        "calibration": {
+          "divisions": 2,
+          "peak_rss_bytes": 1404858368,
+          "status": "passed"
+        },
+        "instance_id": "i-045f2992a0455b095",
+        "jobs": {
+          "calibration": {
+            "completed_divisions": 1,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 2,
+              "parent_artifact": "mcclain/yggdrisil/search-replication-20261109-no-retrieval-seed-227-service-resume2-data:v18",
+              "progress_sha256": "766dc78a450bdd768560f1c5d293b76c7315c459946b0c22a2bd24c460531002",
+              "s3_checkpoint": {
+                "bytes": 47320,
+                "sha256": "a9e243d1e34c5f3d33fec4b01576e0d5296ac15e4a71b29c54b9dfe1d2aeddf3",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-211/calibration/checkpoints/a9e243d1e34c5f3d33fec4b01576e0d5296ac15e4a71b29c54b9dfe1d2aeddf3.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T10:34:51.140053+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-211-calibration-data:v4"
+            },
+            "error": null,
+            "exit_code": 0,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T10:34:57.564261+00:00",
+            "lineages_at20": 0,
+            "pid": 12062,
+            "started_at": "2026-11-17T10:19:56.496083+00:00",
+            "status": "completed"
+          },
+          "seed-211": {
+            "completed_divisions": 744,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 744,
+              "parent_artifact": "mcclain/yggdrisil/search-replication-20261109-no-retrieval-seed-227-service-resume2-data:v18",
+              "progress_sha256": "ed51c8ce87b367d7353d3191799f72790b64c5d238aa98b63dd0980daf24f9ea",
+              "s3_checkpoint": {
+                "bytes": 5901174,
+                "sha256": "ee3c40749bf02cd0bfd23f9b69048dc09ed7d251005b16c7a1828e2f87d30a46",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-211/seed-211/checkpoints/ee3c40749bf02cd0bfd23f9b69048dc09ed7d251005b16c7a1828e2f87d30a46.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T17:54:03.675037+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-211-seed-211-data:v266"
+            },
+            "error": null,
+            "exit_code": 1,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T17:54:24.129289+00:00",
+            "lineages_at20": 31,
+            "pid": 20500,
+            "started_at": "2026-11-17T10:38:27.788901+00:00",
+            "status": "failed"
+          }
+        },
+        "runtime_ready": true,
+        "seed": 211,
+        "status": "completed_with_exceptions_verified",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-depth-panel-20261117-worker-211"
+      },
+      {
+        "calibration": {
+          "divisions": 2,
+          "peak_rss_bytes": 1404579840,
+          "status": "passed"
+        },
+        "instance_id": "i-0af91f1709f6f14fa",
+        "jobs": {
+          "calibration": {
+            "completed_divisions": 2,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 2,
+              "parent_artifact": "mcclain/yggdrisil/search-replication-20261109-no-retrieval-seed-227-service-resume2-data:v18",
+              "progress_sha256": "802db95241b9dbf5fbc531c5dd966b038e4cb7bf35e71610b57a1c565fc9635a",
+              "s3_checkpoint": {
+                "bytes": 47320,
+                "sha256": "22c2c279610f5ebf95d86d8b7b521b6ebb840c02838d8e813b805c858fdce9f6",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-307/calibration/checkpoints/22c2c279610f5ebf95d86d8b7b521b6ebb840c02838d8e813b805c858fdce9f6.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T10:36:14.238640+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-307-calibration-data:v4"
+            },
+            "error": null,
+            "exit_code": 0,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T10:36:27.850926+00:00",
+            "lineages_at20": 0,
+            "pid": 12059,
+            "started_at": "2026-11-17T10:19:56.621085+00:00",
+            "status": "completed"
+          },
+          "seed-307": {
+            "completed_divisions": 728,
+            "data_backup": {
+              "all_changed_wandb_files_download_verified": true,
+              "completed_cell_cycles": 728,
+              "parent_artifact": "mcclain/yggdrisil/search-replication-20261109-no-retrieval-seed-227-service-resume2-data:v18",
+              "progress_sha256": "a413eeea9b09298b4793f827554327657270183247b411bb971d677bac107a19",
+              "s3_checkpoint": {
+                "bytes": 5788456,
+                "sha256": "5780005c72b42887641b7f0637897abd135ca3fed2b68f856b574cec5b87d28e",
+                "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-307/seed-307/checkpoints/5780005c72b42887641b7f0637897abd135ca3fed2b68f856b574cec5b87d28e.json"
+              },
+              "scope": "Closed cell outputs; running cells are backed up after completion.",
+              "status": "verified",
+              "verified_at": "2026-11-17T18:02:45.821259+00:00",
+              "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-worker-307-seed-307-data:v277"
+            },
+            "error": null,
+            "exit_code": 1,
+            "failure_phase": null,
+            "finished_at": "2026-11-17T18:03:11.296459+00:00",
+            "lineages_at20": 32,
+            "pid": 21090,
+            "started_at": "2026-11-17T10:38:28.057509+00:00",
+            "status": "failed"
+          }
+        },
+        "runtime_ready": true,
+        "seed": 307,
+        "status": "completed_with_exceptions_verified",
+        "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-depth-panel-20261117-worker-307"
+      }
+    ]
+  },
+  "live_worker_status": [
+    {
+      "meaning": "Latest controller state; immutable health snapshots are in operational_metadata.",
+      "mutable": true,
+      "seed": 101,
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-101/status.json"
+    },
+    {
+      "meaning": "Latest controller state; immutable health snapshots are in operational_metadata.",
+      "mutable": true,
+      "seed": 211,
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-211/status.json"
+    },
+    {
+      "meaning": "Latest controller state; immutable health snapshots are in operational_metadata.",
+      "mutable": true,
+      "seed": 307,
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/worker-307/status.json"
+    }
+  ],
+  "local_operation_path": "/Users/mcclainthiel/Documents/ChatGPT/yggdrisil/runs/vecoli-depth-panel-20261117",
+  "metadata": {
+    "cost-proposal.json": {
+      "bytes": 1209,
+      "sha256": "c405da4c62cd783fc7352f4ed6972414b3f23a33904ff15b8d4ca29cc0c303c7",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/c405da4c62cd783fc7352f4ed6972414b3f23a33904ff15b8d4ca29cc0c303c7.json"
+    },
+    "deployment-manifest.json": {
+      "bytes": 15933,
+      "sha256": "40a56ee65c9f0778b19ae881f386e46d4153cf78ef543a35373c061a27c99420",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/40a56ee65c9f0778b19ae881f386e46d4153cf78ef543a35373c061a27c99420.json"
+    },
+    "depth-selection.json": {
+      "bytes": 8702339,
+      "sha256": "5b97713242d62919a8181772a2ee5abd4beeea2dfb569e1992e0d64dccb120fd",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/5b97713242d62919a8181772a2ee5abd4beeea2dfb569e1992e0d64dccb120fd.json"
+    },
+    "gp3-price-quote.json": {
+      "bytes": 1644,
+      "sha256": "ce990a55a8b9c557bc6168f22adba4d7dc37d9a88a12e9479e844b34f44dee9b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/ce990a55a8b9c557bc6168f22adba4d7dc37d9a88a12e9479e844b34f44dee9b.json"
+    },
+    "ipv4-price-quote.json": {
+      "bytes": 2492,
+      "sha256": "6408893446e42f022b590388fba3c81ba4430fab2415b8eb575eb0eb734e4e67",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/6408893446e42f022b590388fba3c81ba4430fab2415b8eb575eb0eb734e4e67.json"
+    },
+    "local-tests-frozen.log": {
+      "bytes": 99,
+      "sha256": "e632d6f55e5aa58f075da27604185a9f35a0936c4ea78ae6a1a46d0db9f64523",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/e632d6f55e5aa58f075da27604185a9f35a0936c4ea78ae6a1a46d0db9f64523.log"
+    },
+    "local-tests.log": {
+      "bytes": 2061,
+      "sha256": "81aab78519c6514e53e9b52635a8c001ac863f461c0a9f9b52389a6213b26ed2",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/81aab78519c6514e53e9b52635a8c001ac863f461c0a9f9b52389a6213b26ed2.log"
+    },
+    "nominations.json": {
+      "bytes": 2617836,
+      "sha256": "6b4d859cc7cbb2fb698ec6680277d4761b02240ba21fb4b096544a4eee721247",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/6b4d859cc7cbb2fb698ec6680277d4761b02240ba21fb4b096544a4eee721247.json"
+    },
+    "price-quote.json": {
+      "bytes": 11229,
+      "sha256": "942cdb488126f27e66f1e334e826f45dbd59b57869c22021c4f03dfa921f29d9",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/942cdb488126f27e66f1e334e826f45dbd59b57869c22021c4f03dfa921f29d9.json"
+    },
+    "protocol.json": {
+      "bytes": 2800,
+      "sha256": "3bc0ea77f7ff075b605e7117ca6032b1dba1c164c42edcf96470d38339dbfd2c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/3bc0ea77f7ff075b605e7117ca6032b1dba1c164c42edcf96470d38339dbfd2c.json"
+    },
+    "restore-plan.json": {
+      "bytes": 913,
+      "sha256": "544d2a88a78b77818ff7951e835a901f1b2f14b7ab63abc74256551a9e54d6ea",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/544d2a88a78b77818ff7951e835a901f1b2f14b7ab63abc74256551a9e54d6ea.json"
+    },
+    "review.json": {
+      "bytes": 3341,
+      "sha256": "ac356b1816d4ef17f623d972207db7ca4862261e8c4e70f63c6005d4c1c67cc7",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/ac356b1816d4ef17f623d972207db7ca4862261e8c4e70f63c6005d4c1c67cc7.json"
+    },
+    "runtime-sizing-observation.json": {
+      "bytes": 41004,
+      "sha256": "f591231a593c88a75e64cffbf758a171a3f26f895f9a01d02d925e9a06f88e4c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/f591231a593c88a75e64cffbf758a171a3f26f895f9a01d02d925e9a06f88e4c.json"
+    },
+    "source-indices/0142a0173987eba5cb0d397564c13de61c99ce5b84208bdfbd604f84afa210de.json": {
+      "bytes": 12280,
+      "sha256": "0142a0173987eba5cb0d397564c13de61c99ce5b84208bdfbd604f84afa210de",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/0142a0173987eba5cb0d397564c13de61c99ce5b84208bdfbd604f84afa210de.json"
+    },
+    "source-indices/133becc19a76d89e9edc470ae3ad9b5a86a39fac176c915a5e4a89dd99375f45.json": {
+      "bytes": 3658,
+      "sha256": "133becc19a76d89e9edc470ae3ad9b5a86a39fac176c915a5e4a89dd99375f45",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/133becc19a76d89e9edc470ae3ad9b5a86a39fac176c915a5e4a89dd99375f45.json"
+    },
+    "source-indices/14e3fee2fc7315f8874f597e1c9d09c0b49d3ac95f31ba31ec906d4bd002ff35.json": {
+      "bytes": 3658,
+      "sha256": "14e3fee2fc7315f8874f597e1c9d09c0b49d3ac95f31ba31ec906d4bd002ff35",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/14e3fee2fc7315f8874f597e1c9d09c0b49d3ac95f31ba31ec906d4bd002ff35.json"
+    },
+    "source-indices/1be2243e56c8dc5c0a722b3f846af8bc4233ffb733ab29a498f45e251ece9a19.json": {
+      "bytes": 3658,
+      "sha256": "1be2243e56c8dc5c0a722b3f846af8bc4233ffb733ab29a498f45e251ece9a19",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/1be2243e56c8dc5c0a722b3f846af8bc4233ffb733ab29a498f45e251ece9a19.json"
+    },
+    "source-indices/1c956e4522e1778e08b440e79a2a21b4d4bb6ca30887021bfc9447024b6aaf57.json": {
+      "bytes": 982,
+      "sha256": "1c956e4522e1778e08b440e79a2a21b4d4bb6ca30887021bfc9447024b6aaf57",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/1c956e4522e1778e08b440e79a2a21b4d4bb6ca30887021bfc9447024b6aaf57.json"
+    },
+    "source-indices/311ea29860483c0ab4ef4e8e66ed5c6262e9640d92589f71c8264ba578286587.json": {
+      "bytes": 3986,
+      "sha256": "311ea29860483c0ab4ef4e8e66ed5c6262e9640d92589f71c8264ba578286587",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/311ea29860483c0ab4ef4e8e66ed5c6262e9640d92589f71c8264ba578286587.json"
+    },
+    "source-indices/4ba9b49b154f9fe787dccd71c0598b8abd062ba93dff4733243b524224c76a5d.json": {
+      "bytes": 3978,
+      "sha256": "4ba9b49b154f9fe787dccd71c0598b8abd062ba93dff4733243b524224c76a5d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/4ba9b49b154f9fe787dccd71c0598b8abd062ba93dff4733243b524224c76a5d.json"
+    },
+    "source-indices/5e64af8e7b0ae057f6a6bf794e7be626a001ac108a7748e9f5f752543a23df87.json": {
+      "bytes": 3689,
+      "sha256": "5e64af8e7b0ae057f6a6bf794e7be626a001ac108a7748e9f5f752543a23df87",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/5e64af8e7b0ae057f6a6bf794e7be626a001ac108a7748e9f5f752543a23df87.json"
+    },
+    "source-indices/6987d5fc15f6b7d66a05dbdf6dd872b1c52747264c580d35fe0f24ae0507f3cb.json": {
+      "bytes": 985,
+      "sha256": "6987d5fc15f6b7d66a05dbdf6dd872b1c52747264c580d35fe0f24ae0507f3cb",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/6987d5fc15f6b7d66a05dbdf6dd872b1c52747264c580d35fe0f24ae0507f3cb.json"
+    },
+    "source-indices/7a6dca36b75bdcd4a77f49b1d0d3eb3b2808f8b59f46f4dacb2d3e8c6b04371e.json": {
+      "bytes": 987,
+      "sha256": "7a6dca36b75bdcd4a77f49b1d0d3eb3b2808f8b59f46f4dacb2d3e8c6b04371e",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/7a6dca36b75bdcd4a77f49b1d0d3eb3b2808f8b59f46f4dacb2d3e8c6b04371e.json"
+    },
+    "source-indices/8065006b5e6de53e6ebcb4e6ae61400b9e0ab88df67315e93d3045e89628870e.json": {
+      "bytes": 985,
+      "sha256": "8065006b5e6de53e6ebcb4e6ae61400b9e0ab88df67315e93d3045e89628870e",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/8065006b5e6de53e6ebcb4e6ae61400b9e0ab88df67315e93d3045e89628870e.json"
+    },
+    "source-indices/81bd7035df1b040062d698829607ba0bca2e3d0eff0121dc093273ee8ef483ef.json": {
+      "bytes": 3980,
+      "sha256": "81bd7035df1b040062d698829607ba0bca2e3d0eff0121dc093273ee8ef483ef",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/81bd7035df1b040062d698829607ba0bca2e3d0eff0121dc093273ee8ef483ef.json"
+    },
+    "source-indices/877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75.json": {
+      "bytes": 11190,
+      "sha256": "877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/877f6a76c6d30e22778346e582e3d4602ae0e56f10d2cb007fa9ce98277c3e75.json"
+    },
+    "source-indices/a12a3b03aecf3ec3edb60a051a3bada999cdd2ca2d6668e0ae8dd18736e41043.json": {
+      "bytes": 3828,
+      "sha256": "a12a3b03aecf3ec3edb60a051a3bada999cdd2ca2d6668e0ae8dd18736e41043",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/a12a3b03aecf3ec3edb60a051a3bada999cdd2ca2d6668e0ae8dd18736e41043.json"
+    },
+    "source-indices/b7662ec13b3c99d8176924990db0333c62ea290d6d518f1579153f3bbeb90d6e.json": {
+      "bytes": 987,
+      "sha256": "b7662ec13b3c99d8176924990db0333c62ea290d6d518f1579153f3bbeb90d6e",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/b7662ec13b3c99d8176924990db0333c62ea290d6d518f1579153f3bbeb90d6e.json"
+    },
+    "source-indices/beafd408184847a772993446c3da4b2b17c510cd627ccb3be531c9d767ba6172.json": {
+      "bytes": 987,
+      "sha256": "beafd408184847a772993446c3da4b2b17c510cd627ccb3be531c9d767ba6172",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/beafd408184847a772993446c3da4b2b17c510cd627ccb3be531c9d767ba6172.json"
+    },
+    "source-indices/cbc228b3496e4ee2dd9bb780ebdd8fbdba89907bcca8aaf8a4a30fbc5592fc78.json": {
+      "bytes": 3983,
+      "sha256": "cbc228b3496e4ee2dd9bb780ebdd8fbdba89907bcca8aaf8a4a30fbc5592fc78",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/cbc228b3496e4ee2dd9bb780ebdd8fbdba89907bcca8aaf8a4a30fbc5592fc78.json"
+    },
+    "source-indices/d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304.json": {
+      "bytes": 25216,
+      "sha256": "d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/d6b344d019e40630161acb2731eae613bf377ba4cd0c553be6814cc4f059c304.json"
+    },
+    "source-indices/dce4ca2fe386bde2d14ea17979332036c2c93120ab3474242f8569ed6355650e.json": {
+      "bytes": 16883,
+      "sha256": "dce4ca2fe386bde2d14ea17979332036c2c93120ab3474242f8569ed6355650e",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/dce4ca2fe386bde2d14ea17979332036c2c93120ab3474242f8569ed6355650e.json"
+    },
+    "source-indices/e6301c3bd9da6f23d8da946b65cdc03a720b4a2be0a30f033b0c3d3b7cdab1d9.json": {
+      "bytes": 3981,
+      "sha256": "e6301c3bd9da6f23d8da946b65cdc03a720b4a2be0a30f033b0c3d3b7cdab1d9",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/e6301c3bd9da6f23d8da946b65cdc03a720b4a2be0a30f033b0c3d3b7cdab1d9.json"
+    },
+    "source-indices/e6b1ba703c84987a2928a027c07fb44cb29593f93a0aa918636aa685ddaec763.json": {
+      "bytes": 3976,
+      "sha256": "e6b1ba703c84987a2928a027c07fb44cb29593f93a0aa918636aa685ddaec763",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/e6b1ba703c84987a2928a027c07fb44cb29593f93a0aa918636aa685ddaec763.json"
+    },
+    "source-indices/e8b317f6cb709abd952ca056a50ebd763733554f59d55afd2238b9ec05f026aa.json": {
+      "bytes": 3978,
+      "sha256": "e8b317f6cb709abd952ca056a50ebd763733554f59d55afd2238b9ec05f026aa",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/e8b317f6cb709abd952ca056a50ebd763733554f59d55afd2238b9ec05f026aa.json"
+    },
+    "source-indices/e8edf882070e9bd0f1766810c0ed135b6486c097177207a4c2a728061a479007.json": {
+      "bytes": 3981,
+      "sha256": "e8edf882070e9bd0f1766810c0ed135b6486c097177207a4c2a728061a479007",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/e8edf882070e9bd0f1766810c0ed135b6486c097177207a4c2a728061a479007.json"
+    },
+    "source-indices/e99b714013ab2abb3a9da8d24b1da5f8acbe6a62c7d2074809da072a96166bc3.json": {
+      "bytes": 3985,
+      "sha256": "e99b714013ab2abb3a9da8d24b1da5f8acbe6a62c7d2074809da072a96166bc3",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/preparation/review/e99b714013ab2abb3a9da8d24b1da5f8acbe6a62c7d2074809da072a96166bc3.json"
+    }
+  },
+  "operational_metadata": {
+    "approval.json": {
+      "bytes": 960,
+      "sha256": "c4bb618264e6397fda9826f072578384388a943b2ccb66a5bf4a1833ed5dbdc2",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/c4bb618264e6397fda9826f072578384388a943b2ccb66a5bf4a1833ed5dbdc2.json"
+    },
+    "calibration-launch.json": {
+      "bytes": 13761,
+      "sha256": "b708646720f054ba29a85b22fda95435be3c4c37b96ee633112c606167d064ad",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/b708646720f054ba29a85b22fda95435be3c4c37b96ee633112c606167d064ad.json"
+    },
+    "cleanup-permission-check.json": {
+      "bytes": 591,
+      "sha256": "48b1a61948e34d6d3462eaafb20f52a4da2a086074793894496b15f2a1070992",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/48b1a61948e34d6d3462eaafb20f52a4da2a086074793894496b15f2a1070992.json"
+    },
+    "cleanup-verification.json": {
+      "bytes": 514,
+      "sha256": "b3a96e57b54d96a0a6a366ac58732a736e654c7a8481e1592636fd829c2a6fda",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/b3a96e57b54d96a0a6a366ac58732a736e654c7a8481e1592636fd829c2a6fda.json"
+    },
+    "cleanup-worker-101.json": {
+      "bytes": 1130,
+      "sha256": "f0621a4ea6113175546f380b763b9eb1c25b387b7d44a6fff4ba0f3d717d4c81",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/f0621a4ea6113175546f380b763b9eb1c25b387b7d44a6fff4ba0f3d717d4c81.json"
+    },
+    "cleanup-worker-211.json": {
+      "bytes": 1130,
+      "sha256": "00da4079d2f52aefa146e68890cb1f2658a00f38805b6fabe57ddc040e1ca18f",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/00da4079d2f52aefa146e68890cb1f2658a00f38805b6fabe57ddc040e1ca18f.json"
+    },
+    "cleanup-worker-307.json": {
+      "bytes": 1130,
+      "sha256": "c229c864933326af8e78dd628ab7a3164420c5b3b37b12d609aab0fca5f21887",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/c229c864933326af8e78dd628ab7a3164420c5b3b37b12d609aab0fca5f21887.json"
+    },
+    "cost-authorization.json": {
+      "bytes": 407,
+      "sha256": "a3de5a086ff7f422fadaece2b3bad44f690386210f1ff30da3295d3c378fbac1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/a3de5a086ff7f422fadaece2b3bad44f690386210f1ff30da3295d3c378fbac1.json"
+    },
+    "deployment-manifest.json": {
+      "bytes": 16945,
+      "sha256": "54f5cf8aa5461f3dbb77453417e1944c3466cb66ddfc4f1362a6113c6d592dbe",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/54f5cf8aa5461f3dbb77453417e1944c3466cb66ddfc4f1362a6113c6d592dbe.json"
+    },
+    "deployment.json": {
+      "bytes": 777,
+      "sha256": "1f44823cc066d9dabe1ccef9f94b92ed24cf676c9284410dd42da9eb304885cd",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/1f44823cc066d9dabe1ccef9f94b92ed24cf676c9284410dd42da9eb304885cd.json"
+    },
+    "dispatch.json": {
+      "bytes": 6492,
+      "sha256": "53d31134dd30120a70ab3ae5c65eefc97550ca8cc6f8b3a8a56e2ebbefe1d108",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/53d31134dd30120a70ab3ae5c65eefc97550ca8cc6f8b3a8a56e2ebbefe1d108.json"
+    },
+    "final-publication.json": {
+      "bytes": 854,
+      "sha256": "29b20b2ceb50aa1412e8c99a56385863134c93180ed89082a8663cabae980bf0",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/29b20b2ceb50aa1412e8c99a56385863134c93180ed89082a8663cabae980bf0.json"
+    },
+    "final-summary.json": {
+      "bytes": 8433,
+      "sha256": "9471b8ff3503ee813024e254e3b61fdd0a9261750ce30cd926e89885a66cb22b",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/9471b8ff3503ee813024e254e3b61fdd0a9261750ce30cd926e89885a66cb22b.json"
+    },
+    "fleet.json": {
+      "bytes": 2524,
+      "sha256": "6a478c48ac4fa0ea8858d7e784f9fe742813ffef0f87dd100953ef0e03b28426",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/6a478c48ac4fa0ea8858d7e784f9fe742813ffef0f87dd100953ef0e03b28426.json"
+    },
+    "health-latest.json": {
+      "bytes": 274031,
+      "sha256": "b783215b0075aba15fbfdbc955ece740908741d72a22f5fbb24b495a362b7d6a",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/b783215b0075aba15fbfdbc955ece740908741d72a22f5fbb24b495a362b7d6a.json"
+    },
+    "launch-price.json": {
+      "bytes": 11229,
+      "sha256": "e8b7e0051b022c21ef1a566468283bb045644a625a2d49a9ed5ab79ca4870fa7",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/e8b7e0051b022c21ef1a566468283bb045644a625a2d49a9ed5ab79ca4870fa7.json"
+    },
+    "local-nomination-verification.json": {
+      "bytes": 26168,
+      "sha256": "7d29dfca488ce9bbbec337b0ade1163087dc90cc7cd92110e0db7c4c2dcb8d56",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/7d29dfca488ce9bbbec337b0ade1163087dc90cc7cd92110e0db7c4c2dcb8d56.json"
+    },
+    "preparation-worker-101.json": {
+      "bytes": 4099,
+      "sha256": "e61ad692d3585dca4ba879719be503cba71a13318216426d29053b35cf559587",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/e61ad692d3585dca4ba879719be503cba71a13318216426d29053b35cf559587.json"
+    },
+    "preparation-worker-211.json": {
+      "bytes": 4099,
+      "sha256": "b3ba5b4716a619978758703070224985b99c0919178e0391249337ebd4ba4d9f",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/b3ba5b4716a619978758703070224985b99c0919178e0391249337ebd4ba4d9f.json"
+    },
+    "preparation-worker-307.json": {
+      "bytes": 4099,
+      "sha256": "2054ec53e4c669bc8d9a53347c928a647a23f95f9cf9e6d6a1422a1253b8e8e0",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/2054ec53e4c669bc8d9a53347c928a647a23f95f9cf9e6d6a1422a1253b8e8e0.json"
+    },
+    "storage-preflight-repair/deployment.json": {
+      "bytes": 207,
+      "sha256": "464618d2702a79788b9b4c712344640211815b6b364b814488bca1e4b0b6617c",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/464618d2702a79788b9b4c712344640211815b6b364b814488bca1e4b0b6617c.json"
+    },
+    "storage-preflight-repair/original-deployment-manifest.json": {
+      "bytes": 16022,
+      "sha256": "51f821f35b858f0f37895b7e0900c0eceffbbd9a1a9ccebca3f59964abbbac81",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/51f821f35b858f0f37895b7e0900c0eceffbbd9a1a9ccebca3f59964abbbac81.json"
+    },
+    "storage-preflight-repair/repair.json": {
+      "bytes": 753,
+      "sha256": "62e56aaab76cf8a12fd2026f2432d4727e7b5cdb4e2f5bb3f8fa4d70a6b18001",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/62e56aaab76cf8a12fd2026f2432d4727e7b5cdb4e2f5bb3f8fa4d70a6b18001.json"
+    },
+    "storage-preflight-repair/tests.json": {
+      "bytes": 523,
+      "sha256": "db0d1be69288e8ce35dd0c7e08825c17138d058b9015c55fd80f16f42f8aa5f2",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/db0d1be69288e8ce35dd0c7e08825c17138d058b9015c55fd80f16f42f8aa5f2.json"
+    },
+    "verified-worker-101-reference.json": {
+      "bytes": 347,
+      "sha256": "4046ed1fcf19ab3c806341d037591c7d4cf5ade764c5dc99b2a4f1e9d0e8a27d",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/4046ed1fcf19ab3c806341d037591c7d4cf5ade764c5dc99b2a4f1e9d0e8a27d.json"
+    },
+    "verified-worker-211-reference.json": {
+      "bytes": 347,
+      "sha256": "3760105a1f6c2f91aeb491e63f5be64c71cf930fe582ff8bd795fe306b14a1f0",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/3760105a1f6c2f91aeb491e63f5be64c71cf930fe582ff8bd795fe306b14a1f0.json"
+    },
+    "verified-worker-307-reference.json": {
+      "bytes": 347,
+      "sha256": "53095c80484a74650bc01f2e20a5e372fbf73b33b37a0c55bd9689e7d0a2dde1",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/53095c80484a74650bc01f2e20a5e372fbf73b33b37a0c55bd9689e7d0a2dde1.json"
+    },
+    "worker-role.json": {
+      "bytes": 10220,
+      "sha256": "4de14b739c27046e04b89368b55a53ed29d6d2a7f52835d990bb5d6ee688e372",
+      "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-depth-panel-20261117/operations/metadata/4de14b739c27046e04b89368b55a53ed29d6d2a7f52835d990bb5d6ee688e372.json"
+    }
+  },
+  "paid_compute_started": true,
+  "parent_experiment_id": "search-crash-repair-20261116",
+  "planned_remote_root": "/home/ubuntu/vecoli-depth-panel-20261117",
+  "publication": {
+    "full_s3_get_verified": true,
+    "status": "verified",
+    "uncached_wandb_download_verified": true,
+    "wandb_artifact": "mcclain/yggdrisil/vecoli-depth-panel-20261117-preparation-data:v0",
+    "wandb_url": "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/vecoli-depth-panel-20261117-preparation"
+  },
+  "remote_locations": [
+    {
+      "instance_id": "i-05b1f072c01e8e1b4",
+      "path": "/home/ubuntu/vecoli-depth-panel-20261117",
+      "seed": 101,
+      "volume_ids": [
+        "vol-069fc822f400adc57"
+      ]
+    },
+    {
+      "instance_id": "i-045f2992a0455b095",
+      "path": "/home/ubuntu/vecoli-depth-panel-20261117",
+      "seed": 211,
+      "volume_ids": [
+        "vol-01d3b2c78d6ad3d6b"
+      ]
+    },
+    {
+      "instance_id": "i-0af91f1709f6f14fa",
+      "path": "/home/ubuntu/vecoli-depth-panel-20261117",
+      "seed": 307,
+      "volume_ids": [
+        "vol-0e7671072d4ca410b"
+      ]
+    }
+  ],
+  "resource_cleanup": {
+    "checked_at": "2026-11-17T18:25:11.563241+00:00",
+    "compute_and_disks_cleaned_up": true,
+    "expected_volume_ids": [
+      "vol-069fc822f400adc57",
+      "vol-01d3b2c78d6ad3d6b",
+      "vol-0e7671072d4ca410b"
+    ],
+    "instance_states": {
+      "i-045f2992a0455b095": "terminated",
+      "i-05b1f072c01e8e1b4": "terminated",
+      "i-0af91f1709f6f14fa": "terminated"
+    },
+    "remaining_volumes": [],
+    "role_name": "vecoli-depth-panel-20261117-worker",
+    "temporary_profile_removed": true,
+    "temporary_role_removed": true
+  },
+  "selection": {
+    "candidate_lineages": 252,
+    "control_lineages": 6,
+    "generations": 20,
+    "genotypes": 84,
+    "independent_searches": 25,
+    "simulation_seeds": [
+      101,
+      211,
+      307
+    ],
+    "source_trajectories_including_continuations": 35
+  },
+  "status": "completed_verified_and_cleaned_up",
+  "temporary_access_cleanup": {
+    "permissions_expire_at": "2026-11-18T00:07:32.908157+00:00",
+    "remove_after_all_workers_terminal": false,
+    "role_name": "vecoli-depth-panel-20261117-worker",
+    "status": "role_and_profile_removed"
+  },
+  "updated_at": "2026-11-17T18:27:28.816162+00:00"
+}

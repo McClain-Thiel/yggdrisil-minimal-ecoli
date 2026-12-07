@@ -1,0 +1,147 @@
+{
+  "cleanup": {
+    "deleted_volumes": [
+      "vol-05419d832224e9a66"
+    ],
+    "shared_hosts_retained": [
+      "i-0cda00ffb3cacfc12",
+      "i-06b455f0f1e5e7bc1"
+    ],
+    "status": "dedicated_worker_terminated",
+    "terminated_instances": [
+      "i-07a459bd4fd201477"
+    ]
+  },
+  "completed_at": "2026-12-06T22:02:49.631931+00:00",
+  "created_at": "2026-12-06T18:45:00+00:00",
+  "id": "vecoli-crash-repair-finalists-20261206",
+  "kind": "held_out_vecoli_validation",
+  "nominations": {
+    "bytes": 80826,
+    "finalists": [
+      "repaired-seed-103",
+      "repaired-seed-461",
+      "repaired-seed-587"
+    ],
+    "sha256": "4a3b5f1577f3a5b831503ddfcf0054abdf7a6faf6e35118d9a4429ffe37653f7",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-crash-repair-finalists-20261206/inputs/repaired-nominations.json"
+  },
+  "outcomes": {
+    "mg1655-control": {
+      "deletions": 0,
+      "divisions": [
+        20,
+        20,
+        20
+      ],
+      "pass20": true,
+      "solver_recoveries": 0
+    },
+    "repaired-seed-103": {
+      "deletions": 1628,
+      "divisions": [
+        2,
+        3,
+        3
+      ],
+      "pass20": false,
+      "solver_recoveries": 0
+    },
+    "repaired-seed-461": {
+      "deletions": 1597,
+      "divisions": [
+        8,
+        5,
+        6
+      ],
+      "pass20": false,
+      "solver_recoveries": 0
+    },
+    "repaired-seed-587": {
+      "deletions": 1375,
+      "divisions": [
+        20,
+        20,
+        20
+      ],
+      "pass20": true,
+      "solver_recoveries": 0
+    },
+    "starting-genome-control": {
+      "deletions": 1030,
+      "divisions": [
+        20,
+        20,
+        20
+      ],
+      "pass20": true,
+      "solver_recoveries": 0
+    }
+  },
+  "parent_experiment_id": "search-crash-repair-20261116",
+  "s3_prefix": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-crash-repair-finalists-20261206/",
+  "simulation_seeds": [
+    101,
+    211,
+    307
+  ],
+  "status": "completed_verified_resources_removed",
+  "waves": {
+    "101": {
+      "completed_cell_cycles": 70,
+      "finished_at": "2026-12-06T22:00:31.664934+00:00",
+      "full_get_verified": true,
+      "id": "vecoli-crash-repair-finalists-20261206-wave1-seed-101",
+      "ok": true,
+      "s3_checkpoint": {
+        "bytes": 527285,
+        "sha256": "18b14595c5fe52b341aea013ebf5afc11e9945c5fdbdca56a01369a77f452f7d",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-crash-repair-finalists-20261206/wave1-seed-101/checkpoints/18b14595c5fe52b341aea013ebf5afc11e9945c5fdbdca56a01369a77f452f7d.json"
+      },
+      "status": "completed_with_nondivision",
+      "wandb_artifact": "mcclain/yggdrisil/vecoli-crash-repair-finalists-20261206-wave1-seed-101-data:v65",
+      "wandb_run_urls": [
+        "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/5decf9ecbb47"
+      ]
+    },
+    "211": {
+      "completed_cell_cycles": 68,
+      "finished_at": "2026-12-06T22:02:29.802745+00:00",
+      "full_get_verified": true,
+      "id": "vecoli-crash-repair-finalists-20261206-wave1-seed-211",
+      "ok": true,
+      "s3_checkpoint": {
+        "bytes": 510045,
+        "sha256": "aaaa3b9db6569e8fabef67df0dd6c2ca4d76aedcf315b6d1453b5456a673dcb7",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-crash-repair-finalists-20261206/wave1-seed-211/checkpoints/aaaa3b9db6569e8fabef67df0dd6c2ca4d76aedcf315b6d1453b5456a673dcb7.json"
+      },
+      "status": "failed",
+      "wandb_artifact": "mcclain/yggdrisil/vecoli-crash-repair-finalists-20261206-wave1-seed-211-data:v64",
+      "wandb_run_urls": [
+        "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/f4a5dec5290f"
+      ]
+    },
+    "307": {
+      "completed_cell_cycles": 69,
+      "finished_at": "2026-12-06T22:01:26.308810+00:00",
+      "full_get_verified": true,
+      "id": "vecoli-crash-repair-finalists-20261206-wave1-seed-307",
+      "ok": true,
+      "s3_checkpoint": {
+        "bytes": 526990,
+        "sha256": "e0776e11f05bacda600feab5e88a50632a1eb30b09d4657384f95fdc2ac6c1d0",
+        "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-crash-repair-finalists-20261206/wave1-seed-307/checkpoints/e0776e11f05bacda600feab5e88a50632a1eb30b09d4657384f95fdc2ac6c1d0.json"
+      },
+      "status": "failed",
+      "wandb_artifact": "mcclain/yggdrisil/vecoli-crash-repair-finalists-20261206-wave1-seed-307-data:v66",
+      "wandb_run_urls": [
+        "https://forge.coreweave.com/wandb/mcclain/yggdrisil/runs/a1c4c6c09065"
+      ]
+    }
+  },
+  "worker_done": {
+    "bytes": 2666,
+    "sha256": "c51e55bca2299f22998ec34bac2db9ac03663e0a67f2a394a1d9b8eee8e8e7bd",
+    "uri": "s3://phd-research-storage-1758274488/yggdrisil/experiments/vecoli-crash-repair-finalists-20261206/worker-done.json"
+  }
+}
