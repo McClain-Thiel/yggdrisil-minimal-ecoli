@@ -22,6 +22,10 @@ from yggdrisil_ecoli.state import GenomeState, genome_state_key
 
 VECOLI_COMMIT = "b2078bd8e226c5d319bb9ddaa10a1f2f1fcfdbbc"
 VECOLI_NEXTFLOW_VERSION = "25.10.4"
+VECOLI_SOLVER_V2_PATH = "wholecell/utils/_netflow/nf_glpk.py"
+VECOLI_SOLVER_V2_SHA256 = (
+    "5ad8cd9ca727381032bb852b2b786465424598fbba1c261ac36741377db01686"
+)
 ADAPTER_MODULE = "yggdrisil_multi_gene_knockout"
 SELECTION_CONTRACT_VERSION = 1
 DEFAULT_FINALISTS = 5
@@ -274,7 +278,14 @@ def validate_vecoli_checkout(checkout: Path) -> dict[str, object]:
         raise ValueError(f"expected vEcoli {VECOLI_COMMIT}, found {commit}")
     tracked_status = _git(checkout, "status", "--porcelain", "--untracked-files=no")
     if tracked_status:
-        raise ValueError("vEcoli checkout has tracked changes")
+        lines = [line.strip() for line in tracked_status.splitlines() if line.strip()]
+        if not (
+            lines == [f"M {VECOLI_SOLVER_V2_PATH}"]
+            and (checkout / VECOLI_SOLVER_V2_PATH).is_file()
+            and file_sha256(checkout / VECOLI_SOLVER_V2_PATH)
+            == VECOLI_SOLVER_V2_SHA256
+        ):
+            raise ValueError("vEcoli checkout has tracked changes")
     environment = (checkout / ".env").read_text().splitlines()
     nextflow_versions = [
         line.split("=", 1)[1] for line in environment if line.startswith("NXF_VER=")

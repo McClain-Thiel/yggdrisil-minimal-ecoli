@@ -98,6 +98,74 @@ def test_model_seed_can_be_omitted_without_changing_candidate_order(evidence):
     assert unseeded.settings["extra_body"]["provider"]["require_parameters"]
 
 
+@pytest.mark.parametrize("route", [None, "test/provider"])
+@pytest.mark.parametrize("allowed", [True, False])
+def test_provider_fallback_setting_is_explicit(route, allowed):
+    config = AgentSearchConfig(
+        model="vendor/model", provider_route=route, provider_fallback_allowed=allowed
+    )
+    provider = config.settings["extra_body"]["provider"]
+    assert provider["allow_fallbacks"] is allowed
+    assert provider.get("only") == ([route] if route else None)
+
+
+def test_masked_tools_do_not_read_withheld_columns(evidence):
+    withheld = {
+        "classification",
+        "coverage",
+        "condition_disagreement",
+        "evidence_conflict",
+        "lb_call_raw",
+        "lb_ecipkm",
+        "m9_call_raw",
+        "m9_ecipkm",
+    }
+    tools = replace(
+        evidence,
+        genes=evidence.genes.drop(columns=list(withheld)),
+        mask_essentiality=True,
+    )
+    row = tools.inspect_gene_evidence("b0001")
+    assert not withheld & row.keys()
+    assert {"symbol", "description", "ko_ids", "in_iml1515"} <= row.keys()
+    assert "essentiality" not in tools.analyze_deletion_bundle(["b0001"])
+    assert "classification" in evidence.inspect_gene_evidence("b0001")
+    assert "essentiality" in evidence.analyze_deletion_bundle(["b0001"])
+
+
+def test_masked_explorer_and_scheduler_do_not_receive_ground_truth(evidence):
+    config = AgentSearchConfig(model="vendor/model", mask_essentiality=True)
+    identities = {
+        "fba": "fba-fixture",
+        "resource_allocation": "resource-fixture",
+        "essentiality": "hidden",
+    }
+    p = make_agent_policy(
+        genes=evidence.genes,
+        modules=evidence.modules,
+        config=config,
+        evaluator_ids=identities,
+    )
+    assert "essentiality" in identities
+    assert "essentiality" not in p.request_selector.evaluator_ids
+    c = context()
+    c.evaluations.append(
+        EvaluationRecord(
+            "hidden-record",
+            "hidden",
+            "fixture",
+            "essentiality",
+            "fixture",
+            "fixture",
+            {"n_essential_deleted": 987654},
+        )
+    )
+    prompt = p.explorer.format_prompt(c)
+    assert "987654" not in prompt
+    assert "n_essential_deleted" not in prompt
+    assert "classification" not in prompt
+
+
 def test_reasoning_effort_is_explicit_and_preserved_in_metadata(evidence):
     default = AgentSearchConfig(model="vendor/model")
     assert "reasoning" not in default.settings["extra_body"]

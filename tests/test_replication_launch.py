@@ -356,11 +356,30 @@ class TransientRecoveryTests(unittest.IsolatedAsyncioTestCase):
             ValueError("bad input"),
             RuntimeError("ADK request_limit exhausted"),
             RuntimeError("GLP_UNBND"),
+            RuntimeError("Tool report mentions ADK RateLimitError: unrelated"),
         ):
             with self.subTest(error=error), self.assertRaises(type(error)):
                 await self.invoke([error])
             self.assertEqual(self.policy.step.await_count, 1)
             self.assertEqual(self.archive.checkpoint.call_count, 0)
+
+    async def test_adk_wrapped_rate_limit_preserves_checkpoint_and_retry_bound(self):
+        result = [object()]
+        actual = await self.invoke(
+            [RuntimeError("ADK RateLimitError: upstream provider overloaded"), result]
+        )
+        self.assertIs(actual, result)
+        self.assertEqual(self.policy.step.await_count, 2)
+        self.assertEqual(self.archive.checkpoint.call_count, 1)
+        for call in self.policy.step.await_args_list:
+            self.assertIs(call.args[0], self.graph)
+            self.assertIs(call.args[1], self.status)
+        with self.assertRaisesRegex(RuntimeError, "ADK RateLimitError"):
+            await self.invoke(
+                [RuntimeError("ADK RateLimitError: upstream overloaded") for _ in range(7)]
+            )
+        self.assertEqual(self.policy.step.await_count, 7)
+        self.assertEqual(self.sleeps.await_count, 6)
 
     async def test_persistent_transient_error_fails_loudly_after_bound(self):
         with self.assertRaisesRegex(RuntimeError, "ADK TimeoutError"):

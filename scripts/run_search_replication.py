@@ -38,6 +38,105 @@ def worker_identity() -> str:
         return response.read().decode()
 
 
+def validate_phase2_budget(spec: dict[str, Any], approval: dict[str, Any]) -> None:
+    """Require a new all-in cap that covers both model ceilings and the worker window."""
+    from scripts.plan_phase2 import build_plan
+
+    _, jobs = build_plan(spec, spec["experiment_id"])
+    indices = approved_job_indices(spec, jobs, approval)
+    cap = approval.get(
+        "per_agent_model_cap_usd", spec["budget_proposal"]["model_per_run_cap_usd"]
+    )
+    if (
+        type(cap) not in (int, float)
+        or not math.isfinite(cap)
+        or not 1.25 < cap <= spec["budget_proposal"]["model_per_run_cap_usd"]
+    ):
+        raise ValueError("Invalid Phase 2 per-agent model cap")
+    model = sum(cap for i in indices if jobs[i]["model_cap_usd"])
+    values = [
+        approval.get(k)
+        for k in ("total_cap_usd", "nonmodel_cap_usd", "all_in_worker_hourly_usd")
+    ]
+    if not all(type(x) in (int, float) and math.isfinite(x) and x > 0 for x in values):
+        raise ValueError("Phase 2 requires finite model and non-model cost approval")
+    total, nonmodel, hourly = values
+    start, stop = (
+        approval.get("authorized_start_unix"),
+        approval.get("stop_deadline_unix"),
+    )
+    if not all(type(x) in (int, float) and math.isfinite(x) for x in (start, stop)):
+        raise ValueError("Phase 2 requires absolute worker deadlines")
+    if (
+        approval.get("maximum_model_spend_usd") != model
+        or total < model + nonmodel
+        or not 0 < stop - start <= 72 * 3600
+        or hourly * (stop - start) / 3600 > nonmodel
+    ):
+        raise ValueError(
+            "Phase 2 approval does not cover the frozen model/worker ceilings"
+        )
+    if (
+        not approval.get("cost_estimate_evidence")
+        or approval.get("model_calls_allowed") is not True
+    ):
+        raise ValueError(
+            "Phase 2 requires explicit model authorization and cost evidence"
+        )
+    if any(
+        approval.get(k)
+        for k in (
+            "operational_repair_sha256",
+            "transport_recovery_sha256",
+            "queue_timing_correction_sha256",
+            "logging_recovery_sha256",
+        )
+    ):
+        raise ValueError(
+            "Historical recovery approvals cannot authorize a fresh Phase 2 study"
+        )
+
+
+def approved_job_indices(
+    spec: dict[str, Any], jobs: list[dict[str, Any]], approval: dict[str, Any]
+) -> list[int]:
+    if spec.get("study_kind") != "prospective_depth_withheld_v1":
+        return list(range(len(jobs)))
+    indices = approval.get("job_indices", list(range(len(jobs))))
+    if (
+        not isinstance(indices, list)
+        or not indices
+        or any(type(i) is not int or not 0 <= i < len(jobs) for i in indices)
+        or indices != sorted(set(indices))
+    ):
+        raise ValueError("Phase 2 requires ordered unique approved job indices")
+    selected = {jobs[i]["run_id"] for i in indices}
+    blocks = {jobs[i]["block"] for i in indices}
+    if selected != {j["run_id"] for j in jobs if j["block"] in blocks}:
+        raise ValueError("Phase 2 batches must include complete paired seed blocks")
+    return indices
+
+
+def approved_job(
+    spec: dict[str, Any],
+    jobs: list[dict[str, Any]],
+    approval: dict[str, Any],
+    index: int,
+) -> dict[str, Any]:
+    if index not in approved_job_indices(spec, jobs, approval):
+        raise ValueError("Job is outside this approved batch")
+    job = dict(jobs[index])
+    if (
+        spec.get("study_kind") == "prospective_depth_withheld_v1"
+        and job["model_cap_usd"]
+    ):
+        job["planned_model_cap_usd"] = job["model_cap_usd"]
+        job["model_cap_usd"] = approval.get(
+            "per_agent_model_cap_usd", job["model_cap_usd"]
+        )
+    return job
+
+
 def validate_launch(
     bundle: Path, repo: Path, approval: dict[str, Any]
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
@@ -47,6 +146,21 @@ def validate_launch(
         )
     spec, jobs = verify_bundle(bundle)
     extension = spec.get("study_kind") == "baseline_depth_continuation_v1"
+    phase2 = spec.get("study_kind") == "prospective_depth_withheld_v1"
+    repair_study = spec.get("study_kind") == "agent_crash_repair_v1"
+    bedrock_expansion = spec.get("study_kind") == "agent_bedrock_expansion_v1"
+    if bedrock_expansion:
+        from scripts.plan_bedrock_expansion import (
+            validate_approval as validate_bedrock_expansion,
+        )
+
+        validate_bedrock_expansion(spec, jobs, approval)
+    if repair_study:
+        from scripts.repair_searches import validate_approval as validate_repair
+
+        validate_repair(spec, jobs, approval)
+    if phase2:
+        validate_phase2_budget(spec, approval)
     if extension:
         from scripts.baseline_depth_extension import validate_approval
 
@@ -66,7 +180,13 @@ def validate_launch(
         approval.get("paid_launch") is not True
         or approval.get("science_dispatch_ready") is not True
         or approval.get("experiment_id") != spec["experiment_id"]
-        or (not extension and approval.get("total_cap_usd") != 550)
+        or (
+            not extension
+            and not phase2
+            and not repair_study
+            and not bedrock_expansion
+            and approval.get("total_cap_usd") != 550
+        )
         or approval.get("protocol_sha256")
         != digest(read_bytes(bundle / "protocol.json"))
         or approval.get("manifest_sha256")
@@ -137,9 +257,18 @@ def validate_launch(
                 or digest(read_bytes(path)) != expected
             ):
                 raise ValueError(f"Changed inherited scientific source: {name}")
-    if not extension and (
-        spec["agent"]["provider_route"] != spec["execution"]["provider_route"]
-        or spec["agent"]["provider_fallback_allowed"]
+    if phase2:
+        from scripts.run_deletion_baseline import verify_sources
+
+        verify_sources(bundle, repo)
+    if (
+        not extension
+        and not phase2
+        and not bedrock_expansion
+        and (
+            spec["agent"]["provider_route"] != spec["execution"]["provider_route"]
+            or spec["agent"]["provider_fallback_allowed"]
+        )
     ):
         raise ValueError("Unfrozen or fallback-enabled model route")
     return spec, jobs
@@ -179,14 +308,33 @@ def remaining_job_window(
 
 def transient_transport_error(error: dict[str, Any]) -> bool:
     """Never retry biological, numerical, input, or budget failures."""
-    return error.get("type") in {
-        "RateLimitError",
-        "Timeout",
-        "APIConnectionError",
-        "ServiceUnavailableError",
-    } or (
-        error.get("type") == "RuntimeError"
-        and error.get("message", "").startswith("ADK TimeoutError:")
+    msg = str(error.get("message", "")).lower()
+    return (
+        error.get("type")
+        in {
+            "RateLimitError",
+            "Timeout",
+            "APIConnectionError",
+            "ServiceUnavailableError",
+            "InternalServerError",
+            "ClientError",
+        }
+        or (
+            error.get("type") == "RuntimeError"
+            and error.get("message", "").startswith(
+                ("ADK TimeoutError:", "ADK RateLimitError:")
+            )
+        )
+        or any(
+            marker in msg
+            for marker in (
+                "throttlingexception",
+                "toomanyrequestsexception",
+                "serviceunavailableexception",
+                "modeltimeoutexception",
+                "internalserverexception",
+            )
+        )
     )
 
 
@@ -199,8 +347,9 @@ class CheckpointPolicy:
         bundle: Path,
         folder: Path,
         identities: dict[str, str],
-        model_cap: int,
+        model_cap: int | str,
         checkpoint_interval: int = 10,
+        bedrock: bool = False,
     ) -> None:
         self.policy, self.archive, self.tracked = policy, archive, tracked
         self.bundle, self.folder, self.identities, self.model_cap = (
@@ -210,8 +359,28 @@ class CheckpointPolicy:
             model_cap,
         )
         self.checkpoint_interval = checkpoint_interval
+        self.bedrock = bedrock
         self.last_count, self.last_time = 0, time.monotonic()
         self.stopped_for_budget = False
+
+    async def _read_spend(self) -> tuple[dict[str, Any], Any]:
+        from decimal import Decimal
+
+        if self.bedrock:
+            from yggdrisil_ecoli.bedrock import read_bedrock_usage
+
+            usage = read_bedrock_usage(self.folder / "bedrock-usage.jsonl")
+            spent = Decimal(usage["usage_usd_exact"])
+            if spent > Decimal(str(self.model_cap)):
+                raise RuntimeError(
+                    f"Bedrock run spend ${spent} exceeded cap ${self.model_cap}"
+                )
+            return usage, spent
+        from scripts.run_literature_ablation import check_key_budget, key_usage
+
+        usage = await asyncio.to_thread(key_usage)
+        spent = check_key_budget(usage, Decimal(self.model_cap))
+        return usage, spent
 
     def drain_interrupted_decisions(self) -> Any:
         drain = getattr(self.policy, "drain_interrupted_decisions", None)
@@ -223,9 +392,6 @@ class CheckpointPolicy:
         from yggdrisil import Decision
 
         from scripts.run_deletion_baseline import curves
-
-        if self.model_cap:
-            from scripts.run_literature_ablation import check_key_budget, key_usage
 
         rows = curves(graph, self.identities, 1030)
         progress = {
@@ -239,21 +405,24 @@ class CheckpointPolicy:
             "updated_at_unix": time.time(),
         }
         if self.model_cap:
-            usage = await asyncio.to_thread(key_usage)
-            spent = check_key_budget(usage, Decimal(self.model_cap))
+            usage, spent = await self._read_spend()
             save(self.folder / "model-usage.json", usage)
             with (self.folder / "provider-usage.jsonl").open("a") as handle:
                 handle.write(
                     json.dumps({"time_unix": time.time(), "usage": usage}) + "\n"
                 )
             progress["model_spend_usd"] = float(spent)
-            if Decimal(self.model_cap) - spent < Decimal("1.25"):
+            if Decimal(str(self.model_cap)) - spent < Decimal("1.25"):
                 self.stopped_for_budget = True
         if not self.model_cap:
             by_scale: dict[str, int] = {}
             by_length: dict[str, int] = {}
             for edge in graph.edges():
-                scale = str(edge.metadata["block_size"])
+                scale = (
+                    str(edge.metadata["block_size"])
+                    if "block_size" in edge.metadata
+                    else edge.metadata["stage"]
+                )
                 length = str(len(edge.action.genes))
                 by_scale[scale] = by_scale.get(scale, 0) + 1
                 by_length[length] = by_length.get(length, 0) + 1
@@ -337,9 +506,8 @@ class CheckpointPolicy:
                     raise
                 await asyncio.sleep(delays[attempt])
                 if self.model_cap:
-                    usage = await asyncio.to_thread(key_usage)
-                    spent = check_key_budget(usage, Decimal(self.model_cap))
-                    if Decimal(self.model_cap) - spent < Decimal("1.25"):
+                    _, spent = await self._read_spend()
+                    if Decimal(str(self.model_cap)) - spent < Decimal("1.25"):
                         self.stopped_for_budget = True
                         return [
                             Decision(role="budget", output={"reason": "model_budget"})
@@ -394,6 +562,13 @@ async def execute(
     from yggdrisil_ecoli.state import GenomeState
 
     extension = spec.get("study_kind") == "baseline_depth_continuation_v1"
+    phase2 = spec.get("study_kind") == "prospective_depth_withheld_v1"
+    repair_study = spec.get("study_kind") == "agent_crash_repair_v1"
+    bedrock_expansion = spec.get("study_kind") == "agent_bedrock_expansion_v1"
+    bedrock_mode = bool(job.get("agent_config")) and str(
+        job["agent_config"].get("model", "")
+    ).startswith("bedrock:")
+    key_cap = job.get("new_key_cap_usd", job["model_cap_usd"])
     transport = (
         json.loads(read_bytes(repo.parent / "transport-recovery.json"))
         if approval.get("transport_recovery_sha256")
@@ -428,7 +603,7 @@ async def execute(
         else None
     )
     retry = repair["retries"].get(job["run_id"]) if repair else None
-    tracking_id = job["run_id"] + (
+    tracking_id = job.get("execution_id", job["run_id"]) + (
         "-logging-resume1"
         if recovery
         else transport.get("tracking_suffix", "-transport-resume1")
@@ -454,16 +629,27 @@ async def execute(
         from litellm.responses.mcp.chat_completions_handler import acompletion_with_mcp
 
         assert callable(acompletion_with_mcp)
-        scoped = json.loads(read_bytes(credentials / (job["run_id"] + ".json")))
-        os.environ["OPENROUTER_API_KEY"] = scoped["OPENROUTER_API_KEY"]
-        usage = key_usage()
-        if (
-            check_key_budget(usage, Decimal(job["model_cap_usd"])) != 0
-            and not continuation
-        ) or usage["limit"] != job["model_cap_usd"]:
-            raise ValueError(
-                "New job requires an unused dedicated key with the exact frozen cap"
+        if bedrock_mode:
+            os.environ["YGGDRISIL_BEDROCK_USAGE_LOG"] = str(
+                folder / "bedrock-usage.jsonl"
             )
+            os.environ.setdefault("YGGDRISIL_RATE_LIMIT_RETRIES", "6")
+            os.environ.setdefault("YGGDRISIL_RECOVER_TRANSIENT_STEPS", "1")
+        else:
+            credential_id = job.get(
+                "credential_id", job.get("execution_id", job["run_id"])
+            )
+            scoped = json.loads(read_bytes(credentials / (credential_id + ".json")))
+            os.environ["OPENROUTER_API_KEY"] = scoped["OPENROUTER_API_KEY"]
+            usage = key_usage()
+            expected_usage = Decimal(job.get("key_usage_at_resume_usd", "0"))
+            if (
+                check_key_budget(usage, Decimal(key_cap)) != expected_usage
+                and not continuation
+            ) or Decimal(str(usage["limit"])) != Decimal(key_cap):
+                raise ValueError(
+                    "Dedicated key must match its exact frozen cap and prior usage"
+                )
     if job["live_literature"]:
         os.environ["YGGDRISIL_LITERATURE_CUTOFF"] = job["publication_cutoff"]
         os.environ["YGGDRISIL_LITERATURE_ARCHIVE"] = str(folder / "literature")
@@ -516,11 +702,14 @@ async def execute(
     launch = {
         "started_at_unix": started,
         "deadline_unix": min(
-            started + 21600,
+            started
+            + 21600
+            - (job["parent"]["prior_wall_time_s"] if repair_study else 0),
             approval["science_deadline_unix"],
             retry["original_deadline_unix"] if retry else float("inf"),
             continuation["deadline_unix"] if continuation else float("inf"),
             recovery["deadline_unix"] if recovery else float("inf"),
+            job.get("original_repair_deadline_unix", float("inf")),
         ),
         "wandb_id": hashlib.sha256(tracking_id.encode()).hexdigest()[:16],
     }
@@ -548,6 +737,8 @@ async def execute(
         "transport_continuation": continuation,
         "logging_recovery": recovery,
         "execution_time_accounting": timing,
+        "repair_parent": job.get("parent") if repair_study else None,
+        "execution_id": job.get("execution_id", job["run_id"]),
     }
     save(folder / "config.json", metadata)
     save(folder / "launch.json", launch)
@@ -610,6 +801,13 @@ async def execute(
             )
             metadata["parent_checkpoint"] = parent_proof
             save(folder / "config.json", metadata)
+        if repair_study:
+            from scripts.repair_searches import restore_parent
+
+            proof = restore_parent(bundle, folder, job, archive.s3)
+            save(folder / "parent-checkpoint.json", proof)
+            metadata["repair_checkpoint"] = proof
+            save(folder / "config.json", metadata)
         archive.checkpoint(bundle, folder)
         error, result, wrapped = None, None, None
         try:
@@ -639,17 +837,29 @@ async def execute(
                         goal=goal,
                     )
                 else:
-                    policy = BlockDeletionPolicy(
-                        gene_ids=list(genes.index),
-                        evaluator_ids=identities,
-                        initial_state=initial,
-                        kind=job["method"],
-                        seed=job["seed"],
-                        block_sizes=spec["baseline_policy"]["block_sizes"],
-                        neighborhood_size=spec["baseline_policy"][
-                            "greedy_neighborhood_size"
-                        ],
-                    )
+                    if phase2:
+                        from scripts.run_deletion_baseline import make_policy
+
+                        policy = make_policy(
+                            {"policy": spec["baseline_policy"]},
+                            {**job, "kind": job["baseline_kind"]},
+                            genes,
+                            identities,
+                            initial,
+                            modules,
+                        )
+                    else:
+                        policy = BlockDeletionPolicy(
+                            gene_ids=list(genes.index),
+                            evaluator_ids=identities,
+                            initial_state=initial,
+                            kind=job["method"],
+                            seed=job["seed"],
+                            block_sizes=spec["baseline_policy"]["block_sizes"],
+                            neighborhood_size=spec["baseline_policy"][
+                                "greedy_neighborhood_size"
+                            ],
+                        )
                 wrapped = CheckpointPolicy(
                     policy,
                     archive,
@@ -657,8 +867,11 @@ async def execute(
                     bundle,
                     folder,
                     identities,
-                    job["model_cap_usd"],
-                    checkpoint_interval=50 if extension else 10,
+                    key_cap,
+                    checkpoint_interval=50
+                    if extension or (phase2 and not job["agent_config"])
+                    else 10,
+                    bedrock=bedrock_mode,
                 )
                 result = await Runner(
                     EcoliProblem(
@@ -667,14 +880,23 @@ async def execute(
                     wrapped,
                     graph,
                     RunLimits(
-                        max_states=2001 if extension else 101,
-                        max_steps=2000 if extension else 750,
+                        max_states=job["max_states_including_root"]
+                        if phase2
+                        else 2001
+                        if extension
+                        else 101,
+                        max_steps=spec["search"]["max_steps"]
+                        if phase2
+                        else 2000
+                        if extension
+                        else 750,
                         max_wall_time_s=max(0, launch["deadline_unix"] - time.time()),
                     ),
                     evaluators=EvaluatorSuite(scorers),
                     run_id=job["run_id"],
                     metadata=metadata,
-                    resume=bool(recovery) or not extension,
+                    resume=bool(recovery)
+                    or (not extension and not phase2 and not bedrock_expansion),
                 ).run()
         except Exception as exc:
             error = {"type": type(exc).__name__, "message": str(exc)}
@@ -687,9 +909,15 @@ async def execute(
                 file=sys.stderr,
                 flush=True,
             )
-        usage = key_usage() if job["model_cap_usd"] else {"usage": 0}
-        if job["model_cap_usd"]:
-            check_key_budget(usage, Decimal(job["model_cap_usd"]))
+        if job["model_cap_usd"] and bedrock_mode:
+            from yggdrisil_ecoli.bedrock import read_bedrock_usage
+
+            usage = read_bedrock_usage(folder / "bedrock-usage.jsonl")
+        elif job["model_cap_usd"]:
+            usage = key_usage()
+            check_key_budget(usage, Decimal(key_cap))
+        else:
+            usage = {"usage": 0}
         save(folder / "model-usage.json", usage)
         reason = "exception" if error else result.stop_reason
         status = (
@@ -737,6 +965,28 @@ async def execute(
                 cumulative_cpu_hours=terminal["cpu_hours"]
                 + job["parent"]["prior_cpu_hours"],
             )
+        if repair_study:
+            terminal.update(
+                execution_id=job["execution_id"],
+                inherited_candidates=job["parent"]["completed_evaluations"],
+                new_model_spend_usd=float(
+                    Decimal(str(usage["usage"]))
+                    - Decimal(job.get("key_usage_at_resume_usd", "0"))
+                ),
+                cumulative_repair_key_spend_usd=terminal["model_spend_usd"],
+                prior_repair_key_spend_usd=job.get("key_usage_at_resume_usd", "0"),
+                prior_model_spend_usd=job["parent"]["prior_model_spend_usd"],
+                settled_prior_model_spend_usd=job["accounted_prior_model_spend_usd"],
+                model_spend_usd=float(
+                    Decimal(str(usage["usage"]))
+                    + Decimal(job["accounted_prior_model_spend_usd"])
+                ),
+                repair_wall_time_s=terminal["wall_time_s"],
+                wall_time_s=terminal["wall_time_s"]
+                + job["parent"]["prior_wall_time_s"],
+                repair_cpu_hours=terminal["cpu_hours"],
+                cpu_hours=terminal["cpu_hours"] + job["parent"]["prior_cpu_hours"],
+            )
         if recovery:
             from scripts.baseline_depth_logging_recovery import verify_preserved_rows
 
@@ -749,6 +999,10 @@ async def execute(
             )
         save(folder / "terminal.json", terminal)
         report = export_graph_report(bundle, index, folder / "graph.sqlite", terminal)
+        if repair_study:
+            from scripts.repair_searches import verify_preserved
+
+            verify_preserved(folder, report, job)
         save(folder / "run-report.json", report)
         checkpoint = archive.checkpoint(bundle, folder)
         member = next(x for x in checkpoint["files"] if x["path"] == "run-report.json")
@@ -796,7 +1050,7 @@ def main() -> None:
     spec, jobs = validate_launch(bundle, repo, approval)
     if not 0 <= args.job_index < len(jobs):
         raise ValueError("Invalid frozen job index")
-    job = jobs[args.job_index]
+    job = approved_job(spec, jobs, approval, args.job_index)
     folder = bundle / job["directory"]
     folder.mkdir(parents=True, exist_ok=True)
     with (folder / "run.lock").open("a+") as lock:

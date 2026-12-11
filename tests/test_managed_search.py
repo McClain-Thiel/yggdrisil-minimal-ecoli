@@ -480,6 +480,167 @@ async def test_research_delegation_is_bounded_per_turn(genes, tmp_path, adk_mode
     )
 
 
+@pytest.mark.parametrize("handoff", ["plain", "tool", "json"])
+async def test_plain_research_handoff_after_tool_exhaustion(
+    tmp_path, adk_model, monkeypatch, handoff
+):
+    import pandas as pd
+    from google.adk import Agent
+    from google.genai import types
+    from pydantic import BaseModel
+    from yggdrisil.agents.adk import AdkInvocation, UsageLimits
+
+    from yggdrisil_ecoli.research import make_research_agent
+
+    async def search(query, count):
+        return {"papers": [{"title": "Fixture", "source_url": "https://example.org"}]}
+
+    monkeypatch.setattr(literature, "search_literature", search)
+    phases = []
+
+    def respond(request):
+        phases.append(len(phases))
+        if len(phases) == 1:
+            return [call("research_literature", request="Find evidence")]
+        if len(phases) == 2:
+            return [call("search_literature", query="MG1655")]
+        if len(phases) == 3:
+            return [
+                call(
+                    "save_shared_memory",
+                    key="literature/fixture",
+                    content="Saved cited evidence",
+                    metadata={"source_url": "https://example.org"},
+                )
+            ]
+        if len(phases) == 4:
+            assert set(request.tools_dict) == {"set_model_response"}
+            if handoff == "tool":
+                return [call("set_model_response", note="Saved cited evidence")]
+            if handoff == "json":
+                return [answer({"note": "Saved cited evidence"})]
+            return [types.Part(text="Saved the evidence; the tool budget ended.")]
+        return [answer({"note": "Continue from the saved evidence"})]
+
+    model = adk_model(respond)
+
+    class Output(BaseModel):
+        note: str
+
+    genes = pd.DataFrame({"ko_ids": pd.Series(dtype=object)})
+    with SQLiteStateGraph(tmp_path / "graph.sqlite") as graph:
+        child = make_research_agent(
+            GeneTools(genes, modules(genes)),
+            AgentSearchConfig(model="vendor/model"),
+            graph.readonly(),
+            None,
+        )
+        assert child.output_schema is not None
+        assert child.output_key == "research_report"
+        manager = Agent(
+            name="navigator",
+            model=model,
+            sub_agents=[child],
+            output_schema=Output,
+            output_key="result",
+        )
+        invocation = AdkInvocation(
+            manager, usage_limits=UsageLimits(request_limit=8, tool_calls_limit=3)
+        )
+        assert await invocation.run("Research") == {
+            "note": "Continue from the saved evidence"
+        }
+    assert len(phases) == 5
+    assert any(
+        "user:documents" in event.get("state", {}) for event in invocation.last_trace
+    )
+
+
+def test_masked_manager_filters_automatic_feedback_without_mutating_it():
+    from yggdrisil import RunLimits
+    from yggdrisil.agents import NavigatorContext
+    from yggdrisil.limits import RunStatus
+
+    from yggdrisil_ecoli.agent_policy import _masked_navigator_prompt
+
+    records = [
+        {"evaluator": "essentiality", "metrics": {"n_essential_deleted": 987654}},
+        {"evaluator": "fba", "metrics": {"growth_rate": 1.0}},
+    ]
+    context = NavigatorContext(
+        goal="test",
+        status=RunStatus(
+            step=1, unique_states=2, edges=1, elapsed_s=0, limits=RunLimits(max_steps=2)
+        ),
+        unique_states=2,
+        edges=1,
+        frontier_ids=["child"],
+        summaries={},
+        recent=[{"state_id": "child", "created_step": 1, "evaluations": records}],
+        reports=[{"outcomes": [{"evaluations": records}]}],
+    )
+    prompt = _masked_navigator_prompt(context)
+    assert "987654" not in prompt and "essentiality" not in prompt
+    assert "growth_rate" in prompt
+    assert context.recent[0]["evaluations"] == records
+    assert len(context.reports[0]["outcomes"][0]["evaluations"]) == 2
+
+
+async def test_masked_manager_get_state_keeps_ground_truth_only_in_graph(
+    genes, tmp_path, adk_model
+):
+    from yggdrisil.limits import RunStatus
+
+    def respond(request):
+        assert "n_essential_deleted" not in str(request.contents)
+        if not returns(request):
+            return [call("get_state", state_id="root")]
+        assert "essentiality" not in returns(request)[-1].response["evaluations"]
+        return [answer({"plan": "Stop after inspecting evidence", "requests": []})]
+
+    adk_model(respond)
+    with SQLiteStateGraph(tmp_path / "graph.sqlite") as graph:
+        graph.save_run("masked", step=0, status="running")
+        graph.add_state("root", GenomeState(frozenset()))
+        for name, metrics in {
+            "fba": {"feasible": True, "growth_rate": 1.0},
+            "resource_allocation": {"feasible_at_growth_floor": True},
+            "essentiality": {"n_essential_deleted": 987654},
+        }.items():
+            graph.add_evaluation(
+                "root",
+                evaluator_id=name,
+                evaluator=name,
+                version="fixture",
+                config_hash="fixture",
+                result=EvaluationResult(metrics),
+            )
+        policy = make_agent_policy(
+            genes=genes,
+            modules=modules(genes),
+            config=AgentSearchConfig(
+                model="vendor/model",
+                mode="tool-rich",
+                orchestration="manager",
+                mask_essentiality=True,
+                session_path=tmp_path / "agents.sqlite",
+            ),
+            evaluator_ids={
+                n: n for n in ("fba", "resource_allocation", "essentiality")
+            },
+            graph=graph.readonly(),
+            run_id="masked",
+        )
+        context = policy._navigator_context(
+            graph.readonly(), RunStatus(0, 1, 0, 0, RunLimits(), run_id="masked")
+        )
+        assert (await policy.navigator.plan(context)).requests == []
+        assert (
+            graph.get_evaluation("root", "essentiality").metrics["n_essential_deleted"]
+            == 987654
+        )
+
+
 @pytest.mark.parametrize("assign_work", [False, True])
 async def test_manager_replans_after_empty_worker_and_can_explicitly_stop(
     genes, tmp_path, adk_model, assign_work

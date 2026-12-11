@@ -24,12 +24,20 @@ from scripts.run_deletion_baseline import (
     run_job,
     validate_approval,
 )
+from scripts.run_deletion_baseline import (
+    make_policy as make_job_policy,
+)
 from yggdrisil_ecoli.actions import DeleteGenes
 from yggdrisil_ecoli.baseline_storage import BaselineArchive, screen, sqlite_snapshot
 from yggdrisil_ecoli.data.io import atomic_json, file_sha256
-from yggdrisil_ecoli.policies import BlockDeletionPolicy
+from yggdrisil_ecoli.policies import (
+    BlockDeletionPolicy,
+    MinesweeperPolicy,
+    m9_allowed_genes,
+)
 from yggdrisil_ecoli.problem import EcoliProblem
 from yggdrisil_ecoli.scorers.base import active_evaluator_ids, scientific_evaluation
+from yggdrisil_ecoli.scorers.modules import ModuleEvaluator
 from yggdrisil_ecoli.state import GenomeState, genome_state_key
 
 
@@ -430,3 +438,317 @@ async def test_cancellation_waits_for_checkpoint_before_return(tmp_path, monkeyp
         with pytest.raises(asyncio.CancelledError):
             await task
         assert finished.is_set()
+
+
+def test_m9_filter_keeps_unknown_and_ambiguous_but_not_conditional_essentials():
+    genes = pd.DataFrame(
+        {
+            "classification": [
+                "essential",
+                "conditionally_essential",
+                "nonessential",
+                "ambiguous",
+                "unknown",
+            ]
+        },
+        index=[f"b{i:04}" for i in range(1, 6)],
+    )
+    assert m9_allowed_genes(genes) == frozenset({"b0003", "b0004", "b0005"})
+
+
+@pytest.mark.asyncio
+async def test_module_guard_steps_down_without_evaluating_broken_modules(tmp_path):
+    genes = pd.DataFrame(
+        {"ko_ids": [("K00001",), ("K00001",), ("K00002",), ()]},
+        index=["b0002", "b0003", "b0004", "b0005"],
+    )
+    modules = ModuleEvaluator(
+        registry=genes,
+        entries={
+            key: {"name": key, "definition": ko, "module_class": None}
+            for key, ko in [("M00001", "K00001"), ("M00002", "K00002")]
+        },
+        wt_complete_module_ids=("M00001", "M00002"),
+        parser_semantics_version="fixture",
+    )
+    initial = GenomeState(frozenset({"b0004"}))
+    scorers = [FixtureScorer("fba"), FixtureScorer("resource_allocation")]
+    policy = BlockDeletionPolicy(
+        gene_ids=list(genes.index),
+        evaluator_ids=active_evaluator_ids(scorers),
+        initial_state=initial,
+        kind="greedy_block_annotated_safe",
+        seed=17,
+        block_sizes=(4, 1),
+        allowed_genes=frozenset({"b0002", "b0003", "b9999"}),
+        module_guard=modules,
+    )
+    with SQLiteStateGraph(tmp_path / "guard.sqlite") as graph:
+        result = await Runner(
+            EcoliProblem(genes, initial_state=initial),
+            policy,
+            graph,
+            RunLimits(max_states=20, max_steps=30),
+            evaluators=EvaluatorSuite(scorers),
+        ).run()
+        assert result.stop_reason == "no_proposals"
+        assert len(graph) == 3  # Root plus two safe single-gene alternatives.
+        assert scorers[0].calls == 3
+        assert all(
+            modules.score_deleted(n.state.deleted_genes) == ("M00002",)
+            for n in graph.states()
+        )
+        assert all(e.metadata["block_size"] == 1 for e in graph.edges())
+        assert all(set(e.action.genes) <= {"b0002", "b0003"} for e in graph.edges())
+
+
+class SyntheticLethalScorer(FixtureScorer):
+    async def evaluate(self, state):
+        result = await super().evaluate(state)
+        if self.name == "resource_allocation":
+            return scientific_evaluation(
+                {
+                    "feasible_at_growth_floor": "b0001" not in state.deleted_genes
+                    and not {"b0003", "b0005"} <= state.deleted_genes,
+                }
+            )
+        return result
+
+
+def minesweeper_fixture(scorers, **kwargs):
+    genes = pd.DataFrame(
+        {"start": [i * 100 for i in range(1, 9)]},
+        index=[f"b{i:04}" for i in range(1, 9)],
+    )
+    return genes, MinesweeperPolicy(
+        genes=genes,
+        evaluator_ids=active_evaluator_ids(scorers),
+        initial_state=GenomeState(frozenset()),
+        seed=0,
+        segment_size=4,
+        min_split_size=1,
+        top_m=3,
+        block_sizes=(4, 2, 1),
+        **kwargs,
+    )
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("interruption_stage", ["split", "combine", "endgame"])
+async def test_minesweeper_stages_synthetic_lethality_and_reopen(
+    tmp_path, interruption_stage
+):
+    traces = []
+    for interrupted in [False, True]:
+        scorers = [
+            SyntheticLethalScorer("fba"),
+            SyntheticLethalScorer("resource_allocation"),
+        ]
+        genes, policy = minesweeper_fixture(scorers)
+        path = tmp_path / f"mine-{interrupted}.sqlite"
+        graph = SQLiteStateGraph(path)
+
+        class InterruptAtStage:
+            async def step(self, graph, status):
+                decisions = await policy.step(graph, status)
+                if decisions[0].metadata.get("stage") == interruption_stage:
+                    scorers[1].fail_on_call = scorers[1].calls + 1
+                return decisions
+
+        def runner(policy, resume):
+            return Runner(
+                EcoliProblem(genes, max_genes_per_action=4),
+                policy,
+                graph,
+                RunLimits(max_states=60, max_steps=100),
+                evaluators=EvaluatorSuite(scorers),
+                run_id="minesweeper-fixture",
+                resume=resume,
+            )
+
+        if interrupted:
+            with pytest.raises(RuntimeError, match="deliberate interruption"):
+                await runner(InterruptAtStage(), False).run()
+            graph.close()
+            graph = SQLiteStateGraph(path)
+            scorers = [
+                SyntheticLethalScorer("fba"),
+                SyntheticLethalScorer("resource_allocation"),
+            ]
+            genes, policy = minesweeper_fixture(scorers)
+        result = await runner(policy, interrupted).run()
+        assert result.stop_reason == "no_proposals"
+        edges = graph.edges()
+        assert {e.metadata["stage"] for e in edges} == {"split", "combine", "endgame"}
+        root = genome_state_key(GenomeState(frozenset()))
+        assert all(e.parent_id == root for e in edges if e.metadata["stage"] == "split")
+        assert any("/L" in e.metadata["segment_id"] for e in edges)
+        assert any("/R" in e.metadata["segment_id"] for e in edges)
+        combine = [e for e in edges if e.metadata["stage"] == "combine"]
+        assert any(
+            {"b0003", "b0005"} <= graph.get_state(e.child_id).state.deleted_genes
+            for e in combine
+        )
+        assert any(
+            {"b0002", "b0005"} <= graph.get_state(e.child_id).state.deleted_genes
+            for e in combine
+        )
+        assert any(
+            {"b0002", "b0003"} <= graph.get_state(e.child_id).state.deleted_genes
+            for e in combine
+        )
+        assert all(len(e.action.genes) <= 4 for e in edges)
+        events = graph.proposal_events(run_id="minesweeper-fixture")
+        # Interrupted batches retain skipped proposal events without a child.
+        # Compare actual evaluations, while keeping those attempts in the audit.
+        evaluated = [e for e in events if e.child_id is not None]
+        traces.append(
+            [(e.parent_id, e.action.genes, e.child_id, e.metadata) for e in evaluated]
+        )
+        assert len({e.child_id for e in evaluated}) == len(graph) - 1 == len(evaluated)
+        graph.close()
+    assert traces[0] == traces[1]
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("maximum", [1, 2, 5, 12])
+async def test_minesweeper_budget_includes_failed_states(tmp_path, maximum):
+    scorers = [
+        SyntheticLethalScorer("fba"),
+        SyntheticLethalScorer("resource_allocation"),
+    ]
+    genes, policy = minesweeper_fixture(scorers)
+    with SQLiteStateGraph(tmp_path / "budget.sqlite") as graph:
+        await Runner(
+            EcoliProblem(genes),
+            policy,
+            graph,
+            RunLimits(max_states=maximum, max_steps=40),
+            evaluators=EvaluatorSuite(scorers),
+        ).run()
+        assert len(graph) == maximum
+        assert scorers[0].calls == scorers[1].calls == maximum
+        assert all(
+            r["evaluation_complete"] for r in curves(graph, policy.identities, 0)
+        )
+
+
+@pytest.mark.asyncio
+async def test_minesweeper_coordinate_order_allowed_genes_and_seed(tmp_path):
+    scorers = [FixtureScorer("fba"), FixtureScorer("resource_allocation")]
+    genes = pd.DataFrame(
+        {"start": [40, 10, 30, 20]}, index=["b0001", "b0002", "b0003", "b0004"]
+    )
+    args = dict(
+        genes=genes,
+        evaluator_ids=active_evaluator_ids(scorers),
+        initial_state=GenomeState(frozenset()),
+        segment_size=4,
+        min_split_size=1,
+        allowed_genes=frozenset({"b0002", "b0003", "b0004"}),
+    )
+    policy = MinesweeperPolicy(**args, seed=0)
+    assert policy.segments == (("segment-0000", ("b0002", "b0004", "b0003")),)
+    assert MinesweeperPolicy(**args, seed=1).segments != policy.segments
+    with SQLiteStateGraph(tmp_path / "empty.sqlite") as graph:
+        await evaluated_root(graph, scorers)
+        empty = MinesweeperPolicy(**(args | {"allowed_genes": frozenset()}), seed=0)
+        decision = (await empty.step(graph.readonly(), status(graph)))[0]
+        assert decision.output["reason"] == "neighborhood_exhausted"
+        assert not decision.proposals
+
+
+@pytest.mark.parametrize(
+    "changes",
+    [
+        {"segment_size": 101},
+        {"min_split_size": 0},
+        {"top_m": 0},
+        {"genes": pd.DataFrame(index=["b0001"])},
+        {"genes": pd.DataFrame({"start": [float("nan")]}, index=["b0001"])},
+    ],
+)
+def test_invalid_minesweeper(changes):
+    args = dict(
+        genes=pd.DataFrame({"start": [1]}, index=["b0001"]),
+        evaluator_ids={"fba": "f", "resource_allocation": "r"},
+        initial_state=GenomeState(frozenset()),
+        seed=0,
+    )
+    with pytest.raises(ValueError):
+        MinesweeperPolicy(**(args | changes))
+
+
+def test_informed_job_policy_dispatch_and_root_module_count():
+    spec = json.loads(Path("benchmarks/deletion_baselines.json").read_text())
+    spec["policy"]["root_retained_modules"] = 0
+    spec["policy"]["minesweeper"] = dict(
+        segment_size=100, min_split_size=10, top_m=3, endgame_block_sizes=[25, 10, 5, 1]
+    )
+    genes = pd.DataFrame(
+        {
+            "classification": ["conditionally_essential", "nonessential"],
+            "start": [1, 10],
+        },
+        index=["b0001", "b0002"],
+    )
+    modules = SimpleNamespace(wt_complete_module_ids=(), score_deleted=lambda _: ())
+    for kind in [
+        "greedy_block_m9_nonessential",
+        "greedy_block_annotated_safe",
+        "minesweeper_blind",
+        "minesweeper_m9_nonessential",
+    ]:
+        policy = make_job_policy(
+            spec,
+            dict(kind=kind, seed=17),
+            genes,
+            {"fba": "f", "resource_allocation": "r"},
+            GenomeState(frozenset()),
+            modules,
+        )
+        assert isinstance(policy, MinesweeperPolicy) == kind.startswith("minesweeper")
+        assert ("b0001" in policy.allowed_genes) == (kind == "minesweeper_blind")
+        assert (policy.module_guard is modules) == (
+            kind == "greedy_block_annotated_safe"
+        )
+    spec["policy"]["root_retained_modules"] = 99
+    with pytest.raises(ValueError, match="retained modules"):
+        make_job_policy(
+            spec,
+            dict(kind="greedy_block_annotated_safe", seed=17),
+            genes,
+            {"fba": "f", "resource_allocation": "r"},
+            GenomeState(frozenset()),
+            modules,
+        )
+
+
+@pytest.mark.parametrize("budget, jobs", [(100, 20), (2000, 40)])
+def test_phase1_protocol_freezes_requested_job_matrix(tmp_path, budget, jobs):
+    spec = json.loads(Path(f"benchmarks/informed_baselines_{budget}.json").read_text())
+    validate_protocol(spec)
+    assert len(spec["seeds"]) == 10
+    assert spec["limits"]["new_evaluated_states"] == budget
+    assert spec["execution"]["new_model_calls"] == 0
+    spec["starting_genotype"].update(
+        deletion_count=0, deletion_set_sha256=hashlib.sha256(b"[]").hexdigest()
+    )
+    protocol, start = tmp_path / "protocol.json", tmp_path / "start.json"
+    atomic_json(protocol, spec)
+    atomic_json(start, {"deleted_gene_ids": []})
+    framework = tmp_path / "framework"
+    framework.mkdir()
+    (framework / "pyproject.toml").write_text("# fixture\n")
+    bundle = tmp_path / "bundle"
+    manifest = prepare(protocol, start, bundle, Path.cwd(), framework)
+    assert manifest["jobs"] == jobs
+    assert manifest["maximum_new_evaluated_states"] == jobs * budget
+    frozen = [load_bundle(bundle, i)[1] for i in range(jobs)]
+    assert len({j["run_id"] for j in frozen}) == jobs
+    assert {(j["kind"], j["seed"]) for j in frozen} == {
+        (method, seed) for method in spec["methods"] for seed in spec["seeds"]
+    }
+    for mutation in [[], ["unknown"], ["minesweeper_blind"] * 2]:
+        with pytest.raises(ValueError, match="supported non-LLM"):
+            validate_protocol(spec | {"methods": mutation})

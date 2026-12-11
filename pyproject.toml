@@ -58,8 +58,10 @@ rba = [
     "setuptools==80.10.2",
     "swiglpk==5.0.13",
 ]
+analysis = ["scipy>=1.13,<2"]
 tracking = ["wandb>=0.31,<1", "boto3>=1.35,<2"]
 dev = [
+    "scipy>=1.13,<2",
     "build>=1.2",
     "mypy>=1.13",
     "pytest>=8.0",

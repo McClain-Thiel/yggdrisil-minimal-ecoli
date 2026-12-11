@@ -19,6 +19,7 @@ from typing import Any
 from urllib.parse import urlparse
 
 from scripts.run_search_replication import (
+    approved_job_indices,
     save,
     transient_transport_error,
     validate_launch,
@@ -217,6 +218,8 @@ def search_files(bundle: Path, jobs: list[dict[str, Any]]) -> dict[str, Path]:
         "manifest.json",
         "source-manifest.json",
         "parent-protocol.json",
+        "parent-jobs.json",
+        "original-nominations.json",
         "runtime-manifest.json",
         "approval.json",
         "inputs/starting-genotype.json",
@@ -256,6 +259,7 @@ def search_files(bundle: Path, jobs: list[dict[str, Any]]) -> dict[str, Path]:
         "failure.json",
         "model-usage.json",
         "provider-usage.jsonl",
+        "bedrock-usage.jsonl",
         "progress.json",
         "controller.log",
         "transport-events.jsonl",
@@ -292,6 +296,12 @@ def main() -> None:
     approval = read(bundle / "approval.json")
     spec, jobs = validate_launch(bundle, repo, approval)
     extension = spec.get("study_kind") == "baseline_depth_continuation_v1"
+    phase2 = spec.get("study_kind") == "prospective_depth_withheld_v1"
+    repair_study = spec.get("study_kind") == "agent_crash_repair_v1"
+    bedrock_expansion = spec.get("study_kind") == "agent_bedrock_expansion_v1"
+    indices = approved_job_indices(spec, jobs, approval)
+    if (phase2 or repair_study or bedrock_expansion) and args.resume_operational_repair:
+        raise ValueError("A fresh Phase 2/expansion batch cannot reuse historical recovery")
     if extension and args.resume_operational_repair:
         raise ValueError(
             "Inspect continuation identities before designing a separate recovery"
@@ -333,13 +343,23 @@ def main() -> None:
         else None
     )
     study_suffix = (
-        transport.get("study_suffix", "-study-transport-recovery1")
+        f"-attempt-{spec['repair_attempt']}-study"
+        if repair_study and spec.get("repair_attempt", 1) > 1
+        else transport.get("study_suffix", "-study-transport-recovery1")
         if transport
         else "-study-dependency-retry1"
         if args.resume_operational_repair
         else "-study"
     )
-    max_concurrent = 2 if transport else 4
+    max_concurrent = (
+        approval.get("max_concurrent_jobs", 4)
+        if phase2 or repair_study or bedrock_expansion
+        else 2
+        if transport
+        else 4
+    )
+    if type(max_concurrent) is not int or not 1 <= max_concurrent <= 4:
+        raise ValueError("Invalid bounded job concurrency")
     children: dict[str, tuple[Any, Any]] = {}
     state = {
         "experiment_id": spec["experiment_id"],
@@ -351,6 +371,8 @@ def main() -> None:
             "start_ticks": Path(f"/proc/{os.getpid()}/stat").read_text().split()[21],
         },
         "started_at_unix": time.time(),
+        "approved_job_indices": indices,
+        "planned_study_jobs": len(jobs),
     }
 
     def persist() -> None:
@@ -407,7 +429,7 @@ def main() -> None:
                 search_files(bundle, []), archive, tracked, wandb, "initial", secrets
             )
             persist()
-            pending = [i for i in range(len(jobs)) if str(i) not in retained]
+            pending = [i for i in indices if str(i) not in retained]
             last_metadata_backup = time.monotonic()
             while pending or any(p.poll() is None for p, log in children.values()):
                 if time.time() >= approval["science_deadline_unix"]:
@@ -521,6 +543,30 @@ def main() -> None:
                 state["jobs"][label].update(
                     status="terminal_verified", completion=done, exit_code=p.returncode
                 )
+            if phase2:
+                # Later blocks remain unlaunched. No outcome-dependent expansion,
+                # automatic validation, or invented terminal reports for them.
+                state["status"] = "approved_batch_completed_pending_review"
+                state["validation_launch_authorized"] = False
+                persist()
+                state["search_final_backup"] = publish(
+                    search_files(bundle, [jobs[i] for i in indices]),
+                    archive,
+                    tracked,
+                    wandb,
+                    "search-final",
+                    secrets,
+                )
+                state["final_catalog_backup"] = publish(
+                    {"batch-progress.json": root / "batch-progress.json"},
+                    archive,
+                    tracked,
+                    wandb,
+                    "final-catalog",
+                    secrets,
+                )
+                persist()
+                return
             save(bundle / "nominations.json", collect(bundle))
             receipt = publish(
                 {"nominations.json": bundle / "nominations.json"},
@@ -539,7 +585,7 @@ def main() -> None:
                 "search-final",
                 secrets,
             )
-            if extension:
+            if extension or repair_study or bedrock_expansion:
                 state["status"] = "search_completed_pending_independent_review"
                 state["validation_launch_authorized"] = False
                 persist()
@@ -635,7 +681,8 @@ def main() -> None:
             for process, log in children.values():
                 if not log.closed:
                     log.close()
-            subprocess.run(["sudo", "shutdown", "-h", "+2"], check=True)
+            if approval.get("shutdown_on_exit", True):
+                subprocess.run(["sudo", "shutdown", "-h", "+2"], check=True)
 
 
 if __name__ == "__main__":

@@ -18,6 +18,7 @@ from importlib.metadata import distributions, version
 from pathlib import Path
 from typing import Any
 
+import pandas as pd
 import yggdrisil
 from yggdrisil import EvaluatorSuite, RunLimits, Runner, SQLiteStateGraph
 
@@ -28,9 +29,15 @@ from yggdrisil_ecoli.analysis import summarize_run
 from yggdrisil_ecoli.baseline_storage import BaselineArchive, configured_secrets, screen
 from yggdrisil_ecoli.data.evidence import load_genes
 from yggdrisil_ecoli.data.io import atomic_json, file_sha256
-from yggdrisil_ecoli.policies import BlockDeletionPolicy
+from yggdrisil_ecoli.policies import (
+    MINESWEEPER_KINDS,
+    BlockDeletionPolicy,
+    MinesweeperPolicy,
+    m9_allowed_genes,
+)
 from yggdrisil_ecoli.problem import EcoliProblem
 from yggdrisil_ecoli.scorers.base import active_evaluator_ids, passes_growth_gates
+from yggdrisil_ecoli.scorers.modules import ModuleEvaluator
 from yggdrisil_ecoli.state import GenomeState, genome_state_key
 
 
@@ -64,12 +71,67 @@ def load_bundle(bundle: Path, index: int) -> tuple[dict[str, Any], dict[str, Any
     if not 0 <= index < len(jobs):
         raise ValueError("Job index outside frozen plan")
     job = jobs[index]
+    if job["kind"] not in spec["methods"] or job["seed"] not in spec["seeds"]:
+        raise ValueError("Job method/seed is outside the frozen protocol")
     expected = (
         f"{spec['experiment_id']}-{job['kind'].replace('_', '-')}-seed-{job['seed']}"
     )
     if job["run_id"] != expected or job["directory"] != f"search/{expected}":
         raise ValueError("Unsafe job identity/path")
     return spec, job
+
+
+def make_policy(
+    spec: dict[str, Any],
+    job: dict[str, Any],
+    genes: pd.DataFrame,
+    identities: dict[str, str],
+    initial: GenomeState,
+    modules: ModuleEvaluator,
+) -> BlockDeletionPolicy:
+    kind = job["kind"]
+    allowed = (
+        m9_allowed_genes(genes)
+        if kind
+        in {
+            "greedy_block_m9_nonessential",
+            "greedy_block_annotated_safe",
+            "minesweeper_m9_nonessential",
+        }
+        else None
+    )
+    if kind in MINESWEEPER_KINDS:
+        config = spec["policy"]["minesweeper"]
+        return MinesweeperPolicy(
+            genes=genes,
+            evaluator_ids=identities,
+            initial_state=initial,
+            seed=job["seed"],
+            allowed_genes=allowed,
+            segment_size=config["segment_size"],
+            min_split_size=config["min_split_size"],
+            top_m=config["top_m"],
+            block_sizes=config["endgame_block_sizes"],
+            neighborhood_size=spec["policy"]["greedy_neighborhood_size"],
+        )
+    guard = modules if kind == "greedy_block_annotated_safe" else None
+    if guard is not None:
+        retained = len(guard.wt_complete_module_ids) - len(
+            guard.score_deleted(initial.deleted_genes)
+        )
+        if retained != spec["policy"]["root_retained_modules"]:
+            raise ValueError("Starting genotype retained modules differ from protocol")
+    return BlockDeletionPolicy(
+        gene_ids=list(genes.index),
+        evaluator_ids=identities,
+        initial_state=initial,
+        kind=kind,
+        seed=job["seed"],
+        block_sizes=spec["policy"]["block_sizes"],
+        neighborhood_size=spec["policy"]["greedy_neighborhood_size"],
+        allowed_genes=allowed,
+        module_guard=guard,
+    )
 
 
 def verify_sources(bundle: Path, repo: Path) -> dict[str, str]:
@@ -239,7 +301,6 @@ async def execute(
 
     from yggdrisil_ecoli.scorers.essentiality import EssentialityScorer
     from yggdrisil_ecoli.scorers.fba import FBAScorer
-    from yggdrisil_ecoli.scorers.modules import ModuleEvaluator
     from yggdrisil_ecoli.scorers.rba import RBAScorer
     from yggdrisil_ecoli.scorers.size import GenomeSizeScorer
 
@@ -253,19 +314,23 @@ async def execute(
     genes = load_genes(inputs["genes"])
     start = json.loads((bundle / "inputs/starting-genotype.json").read_text())
     initial = GenomeState(frozenset(start["deleted_gene_ids"]))
+    modules = ModuleEvaluator.from_json(inputs["modules"], genes)
     scorers = [
         GenomeSizeScorer(genes),
         EssentialityScorer(genes=genes, artifact_hash=file_sha256(inputs["genes"])),
-        ModuleEvaluator.from_json(inputs["modules"], genes),
+        modules,
         FBAScorer(genes=genes, model_path=inputs["fba_model"]),
         RBAScorer(genes=genes, artifact_dir=inputs["rba_manifest"].parent),
     ]
     identities = active_evaluator_ids(scorers)
     if identities != spec["evaluator_ids"]:
         raise ValueError("Evaluator identities differ from frozen agent experiment")
+    policy = make_policy(spec, job, genes, identities, initial, modules)
     metadata = {
         "job": job,
         "policy": job["kind"],
+        "policy_config": spec["policy"],
+        "limits": spec["limits"],
         "evaluators": identities,
         "protocol_sha256": file_sha256(bundle / "protocol.json"),
         "bundle_manifest_sha256": file_sha256(bundle / "manifest.json"),
@@ -362,15 +427,6 @@ async def execute(
             with SQLiteStateGraph[GenomeState, DeleteGenes](
                 folder / "graph.sqlite"
             ) as graph:
-                policy = BlockDeletionPolicy(
-                    gene_ids=list(genes.index),
-                    evaluator_ids=identities,
-                    initial_state=initial,
-                    kind=job["kind"],
-                    seed=job["seed"],
-                    block_sizes=spec["policy"]["block_sizes"],
-                    neighborhood_size=spec["policy"]["greedy_neighborhood_size"],
-                )
                 wrapped = CheckpointPolicy(
                     policy,
                     archive,
