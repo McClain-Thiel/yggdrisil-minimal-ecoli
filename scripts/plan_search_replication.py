@@ -331,6 +331,18 @@ def prepare(protocol: Path, root: Path, output: Path) -> dict[str, Any]:
 
 def verify_bundle(bundle: Path) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     manifest = json.loads(read_bytes(bundle / "manifest.json"))
+    if manifest.get("study_kind") == "agent_bedrock_expansion_v1":
+        from scripts.plan_bedrock_expansion import verify_bundle as verify_bedrock
+
+        return verify_bedrock(bundle)
+    if manifest.get("study_kind") == "agent_crash_repair_v1":
+        from scripts.repair_searches import verify_bundle as verify_repair
+
+        return verify_repair(bundle)
+    if manifest.get("study_kind") == "prospective_depth_withheld_v1":
+        from scripts.plan_phase2 import verify_bundle as verify_phase2
+
+        return verify_phase2(bundle)
     if "parent-protocol.json" in manifest.get("files", {}):
         from scripts.baseline_depth_extension import verify_bundle as verify_extension
 

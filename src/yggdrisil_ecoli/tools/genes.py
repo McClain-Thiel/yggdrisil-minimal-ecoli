@@ -23,6 +23,7 @@ class GeneTools:
     exposed_ids: set[str] | None = None
     max_bundle_size: int | None = None
     max_gene_inspections: int | None = None
+    mask_essentiality: bool = False
     _inspected_genes: set[str] = field(default_factory=set, init=False)
 
     @cached_property
@@ -147,23 +148,25 @@ class GeneTools:
     def inspect_gene_evidence(self, gene_id: str) -> dict[str, object]:
         """Inspect a table row, exposing only aggregate evidence for blinded IDs."""
         row = self.genes.loc[self.canonical(gene_id)]
-        columns = [
-            "classification",
-            "coverage",
-            "condition_disagreement",
-            "evidence_conflict",
-        ]
+        columns = (
+            []
+            if self.mask_essentiality
+            else [
+                "classification",
+                "coverage",
+                "condition_disagreement",
+                "evidence_conflict",
+            ]
+        )
         if self.aliases is None:
             columns += [
                 "symbol",
                 "name",
                 "description",
                 "ko_ids",
-                "lb_call_raw",
-                "lb_ecipkm",
-                "m9_call_raw",
-                "m9_ecipkm",
             ]
+            if not self.mask_essentiality:
+                columns += ["lb_call_raw", "lb_ecipkm", "m9_call_raw", "m9_ecipkm"]
         info = row.loc[columns].copy()
         info["gene_id"] = gene_id
         info["in_iml1515"] = pd.notna(row.iml1515_gene_id)
@@ -223,12 +226,15 @@ class GeneTools:
         result: dict[str, object] = {
             "proposed_gene_ids": gene_ids,
             "deleted_genes_total": len(deleted),
-            "essentiality": json.loads(rows.classification.value_counts().to_json()),
             "model_coverage": {"modeled": modeled, "unmodeled": len(deleted) - modeled},
             "ko_coverage": {"mapped": mapped, "unmapped": len(deleted) - mapped},
             "modules_complete": len(self.modules.wt_complete_module_ids) - len(broken),
             "modules_broken": len(broken),
         }
+        if not self.mask_essentiality:
+            result["essentiality"] = json.loads(
+                rows.classification.value_counts().to_json()
+            )
         if self.aliases is None:
             result.update(deleted_gene_ids=sorted(deleted), broken_module_ids=broken)
         return result

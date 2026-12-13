@@ -11,8 +11,9 @@ from pathlib import Path
 from typing import Any
 
 from yggdrisil_ecoli.data.io import atomic_json, file_sha256
+from yggdrisil_ecoli.policies import BLOCK_KINDS, MINESWEEPER_KINDS
 
-KINDS = ("randomized_block", "greedy_block")
+KINDS = BLOCK_KINDS + MINESWEEPER_KINDS
 
 
 def validate_protocol(spec: dict[str, Any]) -> None:
@@ -20,8 +21,9 @@ def validate_protocol(spec: dict[str, Any]) -> None:
         raise ValueError("Expected a version 1 unlaunched protocol")
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", spec["experiment_id"]):
         raise ValueError("Unsafe experiment ID")
-    if spec["methods"] != list(KINDS):
-        raise ValueError("Expected the two frozen non-LLM methods")
+    methods = spec["methods"]
+    if not methods or len(set(methods)) != len(methods) or set(methods) - set(KINDS):
+        raise ValueError("Expected distinct supported non-LLM methods")
     seeds = spec["seeds"]
     if (
         not seeds
@@ -49,6 +51,23 @@ def validate_protocol(spec: dict[str, Any]) -> None:
         or spec["policy"]["greedy_neighborhood_size"] < 2
     ):
         raise ValueError("Invalid block neighborhood")
+    if set(methods) & set(MINESWEEPER_KINDS):
+        config = spec["policy"]["minesweeper"]
+        if (
+            config["algorithm_version"] != "minesweeper-adapted-v1"
+            or type(config["segment_size"]) is not int
+            or not 1 <= config["segment_size"] <= 100
+            or type(config["min_split_size"]) is not int
+            or not 1 <= config["min_split_size"] <= config["segment_size"]
+            or type(config["top_m"]) is not int
+            or config["top_m"] < 1
+            or config["endgame_block_sizes"] != [25, 10, 5, 1]
+        ):
+            raise ValueError("Invalid adapted Minesweeper configuration")
+    if "greedy_block_annotated_safe" in methods:
+        count = spec["policy"]["root_retained_modules"]
+        if type(count) is not int or count < 0:
+            raise ValueError("Invalid root retained module count")
     for ref in spec["inputs"].values():
         p = Path(ref["path"])
         if p.is_absolute() or ".." in p.parts:
@@ -113,8 +132,10 @@ def prepare(
     if digest != spec["starting_genotype"]["deletion_set_sha256"]:
         raise ValueError("Starting genotype differs from frozen agent root")
     jobs = []
+    methods = spec["methods"]
     for i, seed in enumerate(spec["seeds"]):
-        for kind in KINDS[i % 2 :] + KINDS[: i % 2]:
+        offset = i % len(methods)
+        for kind in methods[offset:] + methods[:offset]:
             run_id = f"{spec['experiment_id']}-{kind.replace('_', '-')}-seed-{seed}"
             jobs.append(
                 {

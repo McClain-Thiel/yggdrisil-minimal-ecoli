@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this application or its protocols in your research, please cite this repository and the accompanying manuscript."
+title: "Yggdrisil E. coli K-12 genome-minimization application"
+version: 0.1.0
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/McClain-Thiel/yggdrisil-minimal-ecoli"
+authors:
+  - family-names: Thiel
+    given-names: McClain
+    email: ucbt042@ucl.ac.uk
+    affiliation: "Department of Cell and Developmental Biology, University College London"
+  - family-names: Barnes
+    given-names: Chris P.
+    email: christopher.barnes@ucl.ac.uk
+    affiliation: "Department of Cell and Developmental Biology, University College London"
+preferred-citation:
+  type: article
+  title: "Agentic deep genome reduction in Escherichia coli"
+  authors:
+    - family-names: Thiel
+      given-names: McClain
+    - family-names: Barnes
+      given-names: Chris P.
+  year: 2026

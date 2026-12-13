@@ -71,7 +71,7 @@ def configured_secrets(repo: Path, credential_dir: Path) -> list[bytes]:
 
 def screen(path: Path, secrets: list[bytes]) -> None:
     patterns = re.compile(
-        rb"sk-or-v1-[a-fA-F0-9]{32,}|(?:AKIA|ASIA)[A-Z0-9]{16}|\.platformv01\.[A-Za-z0-9_-]{30,}"
+        rb"sk-or-v1-[a-fA-F0-9]{32,}|(?<![A-Za-z0-9])(?:AKIA|ASIA)[A-Z0-9]{16}(?![A-Za-z0-9])|\.platformv01\.[A-Za-z0-9_-]{30,}"
     )
     overlap = max([256, *(len(x) for x in secrets)])
     tail = b""
@@ -192,6 +192,7 @@ class BaselineArchive:
                 "terminal.json",
                 "model-usage.json",
                 "provider-usage.jsonl",
+                "bedrock-usage.jsonl",
                 "proposal-accounting.json",
             ):
                 if (folder / name).exists():

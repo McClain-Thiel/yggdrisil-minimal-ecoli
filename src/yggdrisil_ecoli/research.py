@@ -213,6 +213,34 @@ def make_research_agent(
     class Report(BaseModel):
         note: str = Field(min_length=1)
 
+    def normalize_handoff(callback_context: Any, llm_response: Any) -> Any:
+        # The report is a prose note. Preserve the result tool and accept a
+        # plain-text final note without turning it into a JSON parsing failure.
+        # Empty responses, tool calls and invalid structured reports still fail.
+        parts = llm_response.content.parts if llm_response.content else []
+        if llm_response.error_code or any(p.function_call for p in parts or []):
+            return None
+        text = "".join(p.text or "" for p in parts or [] if not p.thought)
+        if not text.strip():
+            return None
+        try:
+            json.loads(text)
+        except json.JSONDecodeError:
+            logger.warning("Encoding plain-text literature handoff as a report note")
+            llm_response.content = types.Content(
+                role=llm_response.content.role,
+                parts=[
+                    *(p for p in parts if p.thought),
+                    types.Part(text=Report(note=text).model_dump_json()),
+                ],
+            )
+            llm_response.custom_metadata = {
+                **(llm_response.custom_metadata or {}),
+                "literature_plaintext_handoff_normalized": True,
+            }
+            return llm_response
+        return None
+
     tools: list[Callable[..., Any]] = [
         search_literature,
         read_literature,
@@ -280,12 +308,12 @@ def make_research_agent(
         mode="single_turn",
         description="Answer one focused literature question and save cited, resolved findings for the navigator and explorer.",
         model=make_model(
-            f"openrouter:{config.model}",
-            {**config.settings, "max_tokens": config.max_manager_output_tokens},
+            config.build_model(max_tokens=config.max_manager_output_tokens)
         ),
         instruction=instructions,
         tools=[retryable_tool(t) for t in tools],
         before_agent_callback=before_research,
+        after_model_callback=normalize_handoff,
         output_schema=Report,
         output_key="research_report",
         include_contents="none",

@@ -28,6 +28,10 @@ from yggdrisil.agents import (
     ToolInputError,
 )
 from yggdrisil.agents.adk import UsageLimits
+from yggdrisil.agents.navigator_explorer import (
+    NavigatorContext,
+    format_navigator_prompt,
+)
 from yggdrisil.exceptions import UnknownStateError
 from yggdrisil.types import EvaluationRecord
 
@@ -53,6 +57,7 @@ class AgentSearchConfig(BaseModel):
     orchestration: Literal["recoverable", "manager"] = "recoverable"
     edison: bool = False
     require_initial_research: bool = False
+    mask_essentiality: bool = False
     edison_cache_path: Path = Path("runs/edison.sqlite")
     session_path: Path = Path("runs/agents.sqlite")
     seed: int = 0
@@ -64,6 +69,8 @@ class AgentSearchConfig(BaseModel):
     provider_route: str | None = None
     provider_fallback_allowed: bool = True
     provider_max_price: dict[str, float] | None = None
+    aws_region: str | None = None
+    bedrock_service_tier: Literal["default", "flex", "priority"] | None = None
     bundle_size: int = Field(default=1, gt=0, le=100)
     max_actions: int = Field(default=2, gt=0)
     open_set: OpenSetConfig = OpenSetConfig()
@@ -89,10 +96,27 @@ class AgentSearchConfig(BaseModel):
     @field_validator("model")
     @classmethod
     def fixed_model(cls, model: str) -> str:
+        if model.startswith("bedrock:"):
+            bedrock_id = model.removeprefix("bedrock:").strip()
+            if not bedrock_id or any(ch.isspace() for ch in bedrock_id):
+                raise ValueError(
+                    "Bedrock model must be a non-empty model or inference profile id: bedrock:<id>"
+                )
+            return f"bedrock:{bedrock_id}"
         model = model.removeprefix("openrouter:")
         if "/" not in model or model in {"openrouter/auto", "openrouter/free"}:
             raise ValueError("model must be a fixed OpenRouter model id: vendor/model")
         return model
+
+    @property
+    def is_bedrock(self) -> bool:
+        return self.model.startswith("bedrock:")
+
+    @property
+    def bedrock_model_id(self) -> str:
+        if not self.is_bedrock:
+            raise ValueError(f"Model {self.model!r} is not a Bedrock model")
+        return self.model.removeprefix("bedrock:")
 
     @property
     def tool_names(self) -> tuple[str, ...]:
@@ -115,12 +139,25 @@ class AgentSearchConfig(BaseModel):
 
     @property
     def settings(self) -> dict[str, Any]:
-        settings: dict[str, Any] = {
+        if self.is_bedrock:
+            settings: dict[str, Any] = {
+                "max_tokens": self.max_output_tokens,
+                "aws_region_name": self.aws_region or "us-east-1",
+            }
+            if self.bedrock_service_tier is not None:
+                settings["service_tier"] = self.bedrock_service_tier
+            if self.reasoning_effort is not None:
+                settings["reasoning_effort"] = self.reasoning_effort
+            if self.temperature is not None:
+                settings["temperature"] = self.temperature
+            return settings
+        settings = {
             "max_tokens": self.max_output_tokens,
             "extra_body": {
                 "provider": {
                     "require_parameters": True,
                     "data_collection": "deny",
+                    "allow_fallbacks": self.provider_fallback_allowed,
                 },
                 "usage": {"include": True},
             },
@@ -132,7 +169,6 @@ class AgentSearchConfig(BaseModel):
                 {
                     "only": [self.provider_route],
                     "order": [self.provider_route],
-                    "allow_fallbacks": self.provider_fallback_allowed,
                 }
             )
         if self.provider_max_price is not None:
@@ -143,12 +179,30 @@ class AgentSearchConfig(BaseModel):
             settings["temperature"] = self.temperature
         return settings
 
+    def build_model(self, *, max_tokens: int | None = None) -> Any:
+        from yggdrisil.agents import adk
+
+        settings = dict(self.settings)
+        if max_tokens is not None:
+            settings["max_tokens"] = max_tokens
+        if self.is_bedrock:
+            from yggdrisil_ecoli.bedrock import BedrockBilledModel
+
+            return adk.make_model(
+                BedrockBilledModel(
+                    self.bedrock_model_id,
+                    **settings,
+                ),
+                None,
+            )
+        return adk.make_model(f"openrouter:{self.model}", settings)
+
     def metadata(self, genes: pd.DataFrame) -> dict[str, object]:
         aliases = _aliases(genes, self.seed) if self.mode == "closed-book" else None
         return {
             **self.model_dump(mode="json"),
-            "provider": "openrouter",
-            "prompt_version": 22,
+            "provider": "bedrock" if self.is_bedrock else "openrouter",
+            "prompt_version": 23,
             "scheduler_version": SCHEDULER_VERSION,
             "agent_runtime": "google-adk",
             "google_adk": version("google-adk"),
@@ -220,7 +274,9 @@ class _Explorer:
     last_trace: list[dict[str, Any]] = field(default_factory=list, init=False)
 
     @property
-    def model(self) -> str:
+    def model(self) -> Any:
+        if self.config.is_bedrock:
+            return self.config.build_model(max_tokens=self.config.max_output_tokens)
         return f"openrouter:{self.config.model}"
 
     def format_prompt(
@@ -392,11 +448,20 @@ def make_agent_policy(
     load_dotenv(Path.cwd() / ".env", override=False)
     load_dotenv(Path.home() / ".env", override=False)
     limits = config.usage_limits()
+    # Filter once before constructing either orchestration path. Ground truth
+    # remains in the evaluator suite and graph, but cannot rank or prompt agents.
+    if config.mask_essentiality:
+        evaluator_ids = {
+            name: identity
+            for name, identity in evaluator_ids.items()
+            if name != "essentiality"
+        }
     evidence = GeneTools(
         genes,
         modules,
         aliases=_aliases(genes, config.seed) if config.mode == "closed-book" else None,
         order=_gene_order(genes, config.seed),
+        mask_essentiality=config.mask_essentiality,
     )
     if config.orchestration == "manager":
         if graph is None or run_id is None:
@@ -439,7 +504,6 @@ def _make_managed_policy(
     from yggdrisil.agents.adk import (
         AdkInvocation,
         AdkNavigator,
-        make_model,
         retryable_tool,
     )
 
@@ -565,10 +629,7 @@ def _make_managed_policy(
     ]
     manager = Agent(
         name="navigator",
-        model=make_model(
-            f"openrouter:{config.model}",
-            {**config.settings, "max_tokens": config.max_manager_output_tokens},
-        ),
+        model=config.build_model(max_tokens=config.max_manager_output_tokens),
         instruction=instructions,
         include_contents="none",
         output_schema=Plan,
@@ -586,7 +647,8 @@ def _make_managed_policy(
             session_path=config.session_path,
             user_id=run_id,
             usage_limits=config.usage_limits(),
-        )
+        ),
+        prompt=_masked_navigator_prompt if config.mask_essentiality else None,
     )
     return NavigatorExplorerPolicy(
         navigator,
@@ -594,6 +656,33 @@ def _make_managed_policy(
         goal=goal
         or "Minimize MG1655 from its full reference genome for aerobic M9 glucose at 37 C; extend beyond published reductions.",
         max_requests=config.open_set.parents_per_step,
+    )
+
+
+def _masked_navigator_prompt(context: NavigatorContext) -> str:
+    """Hide stored labels in automatic recent-state and worker-report feedback."""
+
+    def visible(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        return [record for record in records if record["evaluator"] != "essentiality"]
+
+    return format_navigator_prompt(
+        replace(
+            context,
+            recent=[
+                {**item, "evaluations": visible(item["evaluations"])}
+                for item in context.recent
+            ],
+            reports=[
+                {
+                    **report,
+                    "outcomes": [
+                        {**outcome, "evaluations": visible(outcome["evaluations"])}
+                        for outcome in report["outcomes"]
+                    ],
+                }
+                for report in context.reports
+            ],
+        )
     )
 
 
