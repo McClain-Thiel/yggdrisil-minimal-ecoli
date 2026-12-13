@@ -1,5 +1,6 @@
 # Research changelog
 
+2026-12-11: Prepared local Cell Systems author-review files from paper revision `d7a79e61d75f`, including Table S5. Checked the 14 primary S3 object digests and recorded the remaining release and submission work in [[PUBLICATION]].
 2026-12-09: Retroactively mapped the 14 completed study campaigns (`EXP-001`–`EXP-014`), 2 pooled manuscript analysis experiments (`EXP-015`–`EXP-016`), 4 cross-experiment findings, and 8 provisional claims (`C1`–`C8`) into `lab-notebook/` on branch `research-notebook`. Preserved existing `experiments/records/*.json`, `methods/*`, and `../yggdrisil-paper/draft.md` unchanged.
 2026-12-08: Reconciled and verified the complete `N = 30` dataset, statistical power/hypothesis tests, and Tables S1–S4 in `../yggdrisil-paper/analysis/verify_manuscript.py` (`EXP-015`, `EXP-016`).
 2026-12-06: Completed `vecoli-crash-repair-finalists-20261206` (`EXP-014`); repaired `orig5` live-literature seeds `103` (2/3/3), `461` (8/5/6), and `587` (20/20/20) with 0 solver recoveries, finalizing `N = 30` Phase 2 agents at 16/30 (53.3%) 20-division survival.

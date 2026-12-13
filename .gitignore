@@ -21,3 +21,5 @@ runs/
 __marimo__/
 
 .marimo.toml
+.paper-audit/
+.licenses/

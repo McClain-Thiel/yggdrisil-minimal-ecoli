@@ -1,13 +1,14 @@
 # Publication plan
 
-**Last updated**: 2026-12-09
-**Status**: Complete `Cell Systems` Research Article draft (`../yggdrisil-paper/draft.md`) verified against the `N = 30` dataset; awaiting human claim-promotion review (`C1`–`C8`) and graphical abstract replacement before building a submission packet.
+**Last updated**: 2026-12-11
+**Status**: A local author-review packet is ready. Submission depends on the separate manuscript audit, author approval and tested reviewer access to the release.
 
 ## Paper: Agentic deep genome reduction in *Escherichia coli*
 
 **Paper key**: `cell-systems-2026`
 **Manuscript**: `../yggdrisil-paper/draft.md (serving as manuscript)` (supported by `../yggdrisil-paper/supplemental_information.md`, `../yggdrisil-paper/analysis/`, `../yggdrisil-paper/figures/`)
-**Target venue**: *Cell Systems* (Research Article; deadline: rolling / open submission; verified against manuscript format rules in `../yggdrisil-paper/analysis/verify_manuscript.py`)
+**Target venue**: *Cell Systems*, Research Article.
+**Packets**: Local author-review PDFs and Tables S1–S5 are in `~/Documents/ChatGPT/yggdrisil/yggdrisil-paper-worktrees/submission-prep/author-review/`. Built from paper revision `d7a79e61d75f` on 2026-12-11. The adjacent `submission-checklist.md` tracks the data deposit, software release, author declarations and portal proof.
 
 ### Headline result
 
@@ -22,17 +23,17 @@ Claims `C1`–`C8` in [[CLAIMS]]:
 | Issue | Severity | State | Action |
 |---|---|---|---|
 | Human review gate on claim promotion (`C1`–`C8`) | Required gate | Open (ready since 2026-12-09) | Author review of direct `registered` vs. `found` evidence and wording before changing `provisional` to `supported` in [[CLAIMS]] |
-| Graphical abstract placeholder in `draft.md` | Submission blocker | Open (ready since 2026-12-08) | Replace `*[Graphical abstract placeholder]*` in `../yggdrisil-paper/draft.md` |
-| Venue submission packet | Submission step | Not created yet | Freeze clean submission packet only after manuscript review and graphical abstract are complete |
+| Data and software access | Peer review | Selection and rights review open | Freeze the necessary artifacts, issue versioned links and test signed-out access to both data and code. |
+| Author declarations and submission files | Initial submission | Author-review copies staged | Confirm author and funding metadata, AI tool disclosures, permissions and the outcome of the separate audit. Rebuild and approve the portal proof. |
+| Graphical abstract | Artwork decision | Candidate on the LaTeX branch | Authors verify the artwork’s provenance and journal specifications before including it. The local review PDF omits the placeholder. |
 
 ### Readiness notes
 
-- **Urgency**: High — manuscript prose, Figures 1–6, Supplemental Tables S1–S4, and `verify_manuscript.py` checks are already synchronized on `N = 30`.
-- **Gate**: Human approval of `CLAIMS.md` promotion (`C1`–`C8`) and graphical abstract insertion.
-- **Ready since**: 2026-12-09
+- The author-review packet includes six figures, Table 1, Notes S1–S3, Tables S1–S5 and a cover letter.
+- The 14 primary objects in the locally corrected campaign ledger passed full SHA-256 verification. Bulk archive selection and destination verification are pending.
 
 ### Venues
 
 | Venue | Deadline | Format limit | Fit | Source checked |
 |---|---|---|---|---|
-| *Cell Systems* (Research Article) | Rolling submission | Checked via `verify_manuscript.py` (`draft.md` rule checks) | Primary target | `../yggdrisil-paper/draft.md`, 2026-12-08 |
+| *Cell Systems* (Research Article) | Recheck live portal | Seven main display items in the published final-format checklist | Primary target | [Journal checklist](https://els-jbs-prod-cdn.jbs.elsevierhealth.com/pb-assets/journals/research/cell-systems/do-not-delete/CSformatting-1622660466557.pdf) and [reviewer-access guidance](https://crosstalk.cell.com/blog/please-provide-data-and-code-at-submission), 2026-12-11 |

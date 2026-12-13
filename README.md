@@ -187,3 +187,7 @@ uv run mypy src
 Yggdrisil's revision and the numerical solver versions are pinned in
 `pyproject.toml`. Search graphs record input identities and settings so a
 run can be traced to its inputs. Independent experiments use separate graph paths.
+
+## License
+
+Original application software uses PolyForm Noncommercial 1.0.0. Original text, figures and research data use CC BY-NC 4.0 where the authors hold rights. See the [license scope and third-party exceptions](LICENSE).
